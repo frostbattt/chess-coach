@@ -1,3 +1,8 @@
+import Coach from './Coach'
+import {plan} from './daily'
+import type {Daily,Progress} from './storage'
+import {lines} from './openings'
+import {positions} from './phaseData'
 import BestMove from './BestMove'
 import Fullscreen from './Fullscreen'
 import Profile from './Profile'
@@ -13,7 +18,7 @@ import {Chess} from 'chess.js'
 import {BookOpen, Puzzle, ChartNoAxesColumn, Flame, Zap, Moon, Sun, ArrowRight, ChevronRight, Clock3, Check, Grid2X2, Shield, Crown, Target, RotateCcw, Lightbulb, Download, Upload, ArrowLeft, Settings, Settings2, Trophy, CalendarDays, GraduationCap, X} from 'lucide-react'
 import GameReview from './GameReview'
 import Board from './Board'
-import Scene from './Scene'
+
 import {useProgress,download,readBackup,activePlayer} from './storage'
 import a from '../content/basics/1.json'
 import b from '../content/basics/2.json'
@@ -34,6 +39,7 @@ function App(){
  const [direct,setDirect]=useState(false)
  const [p,save]=useProgress(),[course,openCourse]=useState(-1),italian=course>=0
  const [page,go]=useState(0),[list,queue]=useState<Item[]>([]),[done,finish]=useState(false),[hint,hints]=useState(0),[error,wrong]=useState(''),[theme,filter]=useState(-1),[difficulty,level]=useState(0),[settings,configure]=useState(false),[secs,seconds]=useState(duration),[summary,end]=useState(false)
+ const [run,setRun]=useState<Daily>()
  const [,tick]=useState(0)
  useEffect(()=>{const t=setInterval(()=>tick(x=>x+1),15000);return ()=>clearInterval(t)},[])
  const item=list[0], completed=(x:Item)=>p.completed.includes(x.id)
@@ -47,7 +53,7 @@ function App(){
    if(!xs.length)return
    reset();hints(p.revealed?.[xs[0].id]||0);queue(xs);save(old=>({...old,current:xs[0].id}))
  }
- function navigate(i:number){setPhase('');setDirect(false);openCourse(-1);reset();queue([]);go(i);configure(false)}
+ function navigate(i:number){setRun(undefined);setPhase('');setDirect(false);openCourse(-1);reset();queue([]);go(i);configure(false)}
  useEffect(()=>{
   if((!item&&!italian&&!phase)||settings)return
   const t=setInterval(()=>{if(document.visibilityState==='visible'){const s=duration()+1;localStorage.setItem(key(),String(s));seconds(s)}},1000)
@@ -72,7 +78,7 @@ function App(){
    const gap=(Date.parse(today)-Date.parse(old.lastDay))/86400000,freeze=correct&&Math.round(gap)===2&&old.freeze>0
    const revealed={...old.revealed}
    if(correct)delete revealed[item.id]
-   return {...old,revealed,due,current:correct?'':item.id,completed:correct&&fresh?[...old.completed,item.id]:old.completed,
+   return {...old,daily:correct&&run?afterStep(run):old.daily,revealed,due,current:correct?'':item.id,completed:correct&&fresh?[...old.completed,item.id]:old.completed,
     attempts:[...old.attempts,{id:item.id,time:now,move:move.san,correct,hints:hint}],
     xp:old.xp+(correct&&fresh?(first&&clean?10:4):0),lastDay:correct?today:old.lastDay,
     streak:!correct||today===old.lastDay?old.streak:Math.round(gap)===1||freeze?old.streak+1:1,freeze:old.freeze-Number(freeze)}
@@ -82,7 +88,59 @@ function App(){
   if(list.length===1){reset();queue([]);end(true)}
   else start(list.slice(1))
  }
- const resume=()=>start(due.includes(current)?due:inModule(current.i).slice(current.j).filter(x=>completed(current)||!completed(x)))
+ const today=p.daily?.date===day()?p.daily:{date:day(),steps:plan(p,all),index:0}
+ const focus=today.steps[today.index]
+ const step=run?.steps[run.index]
+ function afterStep(path:Daily){return {...path,opening:undefined,index:path.index+1}}
+ function launch(path:Daily){
+  const x=path.steps[path.index]
+  navigate(0)
+  if(!x)return
+  if(x.kind!=='opening')path={...path,opening:undefined}
+  setRun(path)
+  if(p.sound!==false)prepareAudio()
+  save(old=>{
+   if(x.kind==='opening'){
+    const route=Number(x.id),prev=path.opening??old.opening
+    const resume=prev&&prev.route===route&&prev.side===x.side&&!prev.mixed&&prev.mode===x.mode&&prev.ply<lines[route].length
+    return {...old,daily:{...path,opening:resume?prev:{route,side:x.side,mode:x.mode!,assisted:false,ply:0}}}
+   }
+   if(x.kind!=='puzzle'){
+    const d=old.drills?.[x.id]
+    const finished=d&&d.ply===positions.find(pos=>pos.id===x.id)!.moves.length
+    const drill=d&&!finished?d:{ply:0,hints:0,played:d?.played,recall:old.completed.includes('drill-'+x.id)}
+    return {...old,daily:path,drills:{...old.drills,[x.id]:drill}}
+   }
+   return {...old,daily:path}
+  })
+  if(x.kind==='puzzle')start([all.find(item=>item.id===x.id)!])
+  else if(x.kind==='opening'){setDirect(true);openCourse(courses.findIndex(c=>c.indexes.includes(Number(x.id))))}
+  else setPhase(x.kind)
+ }
+ function view(old:Progress):Progress{
+  if(step?.kind==='opening'&&old.daily?.opening)return {...old,opening:old.daily.opening}
+  const d=step&&old.drills?.[step.id]
+  if(step&&d?.played)return {...old,drills:{...old.drills,[step.id]:{...d,played:undefined}}}
+  return old
+ }
+ function trainerSave(fn:(old:Progress)=>Progress){
+  save(old=>{
+   const updated=fn(view(old))
+   if(!step||!run)return updated
+   const complete=step.kind==='opening'?updated.opening?.ply===lines[Number(step.id)].length:
+    updated.drills?.[step.id]?.ply===positions.find(pos=>pos.id===step.id)?.moves.length
+   if(step.kind==='opening'){
+    const manual=old.opening
+    const same=manual&&manual.route===Number(step.id)&&manual.side===step.side&&!manual.mixed&&manual.mode===step.mode
+    return {...updated,opening:same?updated.opening:manual,daily:{...(complete?afterStep(run):run),opening:updated.opening}}
+   }
+   const played=old.drills?.[step.id]?.played
+   if(played&&updated.drills)updated.drills={...updated.drills,[step.id]:{...updated.drills[step.id],played}}
+   return complete?{...updated,daily:afterStep(run)}:updated
+  })
+ }
+ const dailyNext=run?<button className="primary daily-next" onClick={()=>launch(afterStep(run))}>{run.index+1===run.steps.length?'Finish daily path':'Next exercise'}<ArrowRight size={17}/></button>:undefined
+ const track=(path:Daily)=><div className="daily-track" aria-hidden="true">{path.steps.map((_,i)=><span key={i} className={i<path.index?'filled':i===path.index?'here':''}/>)}</div>
  const pct=Math.min(100,secs/(p.minutes*60)*100)
  const session=<section className="card session"><div className="line"><h3>Daily goal</h3><button className="icon" aria-label="Session settings" onClick={()=>configure(true)}><Settings2/></button></div>
  <div className="row"><div className="ring" style={{background:'conic-gradient(var(--primary) '+pct+'%,var(--line) 0)'}}><div><Clock3 size={27}/></div></div><div><strong>{Math.floor(secs/60)} <small>/ {p.minutes} min</small></strong><p>{pct===100?'Goal reached!':secs?'Keep going at your pace.':'Ready when you are.'}</p></div></div></section>
@@ -100,16 +158,17 @@ function App(){
  <nav>{tabs.map((name,i)=>{const Icon=[BookOpen,Puzzle,Target,ChartNoAxesColumn][i];return <button key={name} className={page===i?'selected':''} onClick={()=>navigate(i)}><Icon size={19}/>{name}</button>})}</nav>
  <div className="stats"><span title="Day streak"><Flame color="#ea792c" fill="#ffb356" size={21}/>{p.streak}</span><span><Zap color="#dc9d18" fill="#ffc451" size={19}/>{p.xp} XP</span><Fullscreen/><button aria-label="Toggle dark mode" className="icon" onClick={()=>save(x=>({...x,dark:!x.dark}))}>{p.dark?<Sun/>:<Moon/>}</button><button aria-label="Quick settings" title="Quick settings" className="icon" onClick={()=>configure(true)}><Settings/></button></div></div></header>
  <main>{location.hostname==='coach.invalid'&&page===0&&!item&&!summary&&!p.displayName&&!p.attempts.length&&!p.observation&&!p.opening&&!p.drills&&<Players welcome/>}<div hidden={page!==2||!!item||summary}><GameReview titles={modules.map(m=>m.title)} train={i=>start(inModule(i))}/></div>
- {phase==='decisions'?<BestMove p={p} save={save} exit={()=>navigate(1)}/>:phase==='observation'?<ObservationTrainer p={p} save={save} exit={()=>navigate(1)}/>:phase?<PhaseTrainer phase={phase} p={p} save={save} paused={settings} exit={()=>navigate(1)}/>:italian?<Italian direct={direct} course={course} paused={settings} p={p} save={save} exit={()=>navigate(1)}/>:item?<><div className="line top"><button onClick={()=>navigate(page)}><ArrowLeft size={18}/>{tabs[page]}</button><b>{modules[item.i].title}</b><small>{item.j+1} / 5</small></div>
+ {run&&step&&<section className="daily-strip"><b>Daily path · {run.index+1} of {run.steps.length}</b>{track(run)}<span>{step.kind==='puzzle'?'Puzzle':step.kind[0].toUpperCase()+step.kind.slice(1)} · {step.reason}</span></section>}
+ {phase==='decisions'?<BestMove p={p} save={save} exit={()=>navigate(1)}/>:phase==='observation'?<ObservationTrainer p={p} save={save} exit={()=>navigate(1)}/>:phase?<PhaseTrainer key={step?.id} dailyId={step?.id} dailyNext={dailyNext} phase={phase} p={view(p)} save={trainerSave} paused={settings} exit={()=>navigate(run?0:1)}/>:italian?<Italian direct={direct} course={course} dailyNext={dailyNext} paused={settings} p={view(p)} save={trainerSave} exit={()=>navigate(run?0:1)}/>:item?<><div className="line top"><button onClick={()=>navigate(page)}><ArrowLeft size={18}/>{tabs[page]}</button><b>{modules[item.i].title}</b><small>{item.j+1} / 5</small></div>
  <div className="study"><div><Board fen={done?item.after:item.fen} flip={item.fen.includes(' b ')} disabled={done} onMove={attempt} highlight={hint?item.reply.slice(0,2):undefined} arrow={hint>=2||done?item.reply.slice(0,4):undefined}/></div>
  <section className="card notes"><span className="eyebrow">{done?'Solved':(item.fen.includes(' b ')?'Black':'White')+' to move'}</span>
  <h2>{done?item.move+' · Well played!':item.task}</h2>
- {done?<><h3>Why?</h3><p>{item.why}</p><small>{item.move} = {item.hint.replace("Look at your ","").slice(0,-1)} to {item.reply.slice(2,4)}{item.reply.endsWith("q")?" (promote to queen)":""}</small><small>{item.label} · {item.source}</small><small>Stockfish 19 Lite · depth 14 · {item.evaluation} for the mover</small>
- <button className="primary" onClick={next}>{list.length===1?'Finish session':'Next exercise'}<ArrowRight/></button></>:<>
- <p>{modules[item.i].lesson}</p>
+ {done?<><h3>Why?</h3><Coach>{item.why}</Coach><small>{item.move} = {item.hint.replace("Look at your ","").slice(0,-1)} to {item.reply.slice(2,4)}{item.reply.endsWith("q")?" (promote to queen)":""}</small><small>{item.label} · {item.source}</small><small>Stockfish 19 Lite · depth 14 · {item.evaluation} for the mover</small>
+ {dailyNext??<button className="primary" onClick={next}>{list.length===1?'Finish session':'Next exercise'}<ArrowRight/></button>}</>:<>
+ {!hint&&<Coach>{modules[item.i].lesson}</Coach>}
  {item.i<2&&<div className="legend">{Object.entries({k:'King',q:'Queen',r:'Rook',b:'Bishop',n:'Knight',p:'Pawn'}).map(([id,name])=><span key={id}><img alt="" src={'/pieces/'+(item.fen.includes(' b ')?'b':'w')+id+'.svg'}/>{name}</span>)}</div>}
  <small>Last move · {item.last} &nbsp; / &nbsp; Tap or drag to move</small>
- <div aria-live="polite">{error&&<p className="error">{error}</p>}{hint>0&&<p className="hint">{hint===1?item.hint:'Follow the arrow to '+item.reply.slice(2,4)+(item.reply.endsWith('q')?' and choose a queen':'')+'.'}</p>}</div>
+ <div aria-live="polite">{error&&<p className="error">{error}</p>}{hint>0&&<Coach>{hint===1?item.hint:'Follow the arrow to '+item.reply.slice(2,4)+(item.reply.endsWith('q')?' and choose a queen':'')+'.'}</Coach>}</div>
  <button className="secondary" disabled={hint>=2} onClick={()=>{hints(hint+1);save(old=>({...old,revealed:{...old.revealed,[item.id]:hint+1}}))}}><Lightbulb/>{hint?'Show the move':'Get a hint'}</button></>}
  <a href={'https://lichess.org/training/'+item.id} target="_blank" rel="noreferrer">Lichess #{item.id} ↗</a>
  <details><summary>Rules &amp; notation</summary><p>K king · Q queen · R rook · B bishop · N knight. A pawn has no letter. × or x means capture, + means check and # means mate.</p>
@@ -117,10 +176,12 @@ function App(){
  <p>En passant lets a pawn capture an adjacent enemy pawn immediately after it advances two squares from home, as if it had advanced one. Your king must remain safe.</p>
  <p>A dead position is drawn if neither side can ever give mate by legal play. Only the player to move can claim a draw for three occurrences of the same position or 50 moves by each side without a pawn move or capture. The claim can also be made before playing a declared move that would reach either condition. Repetition requires the same side to move, piece placement and possible moves, including castling and en passant rights. Five occurrences or 75 such moves automatically draw the game, with checkmate on the last move taking precedence.</p>
  <a href="https://handbook.fide.com/chapter/E012023" target="_blank">General · FIDE articles 3, 5, 9 and Appendix C</a></details>
- </section></div></>:summary?<section className="card center"><Trophy size={48}/><h1>Session complete</h1><p>{total} of 25 exercises solved · {p.xp} XP earned so far</p><button className="primary" onClick={()=>navigate(0)}>Back to Learn</button></section>:page===0?<><section className="hero"><Scene/><div className="copy"><div className="badge"><GraduationCap size={17}/>Level 1 · First steps</div>
- <h1>{total===25?'First steps complete':modules[current.i].title}</h1>
- <p>{total===25?'Revisit a lesson or practice your skills.':modules[current.i].subtitle+' · Lesson '+(current.i+1)+' of 5'}</p>
- <button className="primary" onClick={resume}>Continue training<ArrowRight size={19}/></button></div></section>
+ </section></div></>:summary?<section className="card center"><Trophy size={48}/><h1>Session complete</h1><p>{total} of 25 exercises solved · {p.xp} XP earned so far</p><button className="primary" onClick={()=>navigate(0)}>Back to Learn</button></section>:page===0?<><section className="hero daily-card">
+ <Coach><b>{focus?focus.reason:'All '+today.steps.length+' steps finished'}</b>
+ <h1>{focus?focus.title:'Daily path complete'}</h1>
+ <p>{!focus?'You covered all three phases of the game. Take a break or explore Practice.':focus.kind==='opening'?'Let’s play your line together. I’ll handle the other side.':focus.kind==='puzzle'?(focus.reason==='Scheduled review'?'Let’s revisit this one. What changed after the last move?':'Start with one puzzle. I’ll guide you through the next steps.'):'Take a moment to find a plan before moving.'}</p></Coach>
+ <div className="daily-action"><b>Today · {today.index} of {today.steps.length} steps</b>{track(today)}
+ <button className="primary" onClick={()=>focus?launch(today):navigate(1)}>{focus?'Continue training':'Explore practice'}<ArrowRight size={19}/></button></div></section>
  <div className="layout">{learning}<aside>{session}<section className="card review"><h3><RotateCcw size={19}/>Review queue</h3><p>{due.length?due.length+' exercises ready to revisit.':Object.keys(p.due).length?'Your next review is scheduled.':'Missed exercises will appear here for another try.'}</p>
  {due.length>0&&<button className="secondary" onClick={()=>start(due)}>Start review</button>}</section></aside></div></>:page===1?<><div className="line phase-top"><h1>Practice</h1><div className="phase-links"><button className="secondary" onClick={()=>{reset();setPhase('decisions')}}><Puzzle size={18}/>Best move <ChevronRight size={16}/></button><button className="secondary" onClick={()=>{reset();setPhase('observation')}}><Grid2X2 size={18}/>Observation <ChevronRight size={16}/></button>{(['middlegame','endgame'] as const).map((name,i)=><button key={name} className="secondary" onClick={()=>{reset();setPhase(name)}}>{i?<Crown size={18}/>:<Target size={18}/>}{i?'Endgame':'Middlegame'} <ChevronRight size={16}/></button>)}</div></div>
  <Roadmap p={p} launch={(i,opening)=>{

@@ -16,7 +16,7 @@ foreach($d in @('app/assets','app/engine','app/pieces','licenses','runtimes/win-
 foreach($file in 'index.html','manifest.webmanifest','icon-192.png','icon-512.png','notices.txt'){
  Copy-Item "dist/$file" "$out/app"
 }
-Copy-Item dist/assets/*.js,dist/assets/*.css "$out/app/assets"
+Copy-Item dist/assets/*.js,dist/assets/*.css,dist/assets/*.png "$out/app/assets"
 Copy-Item dist/pieces/*.svg,dist/pieces/LICENSE,dist/pieces/SOURCE.txt "$out/app/pieces"
 if($Personal){Copy-Item dist/sounds "$out/app" -Recurse}
 else{

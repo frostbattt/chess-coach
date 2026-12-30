@@ -2,6 +2,7 @@
  const wait=async f=>{for(let i=0;i<200;i++){if(f())return;await new Promise(r=>setTimeout(r,80))}throw Error(document.body.innerText.slice(0,400))}
  function click(txt){const a=[...document.querySelectorAll('button')].find(x=>x.innerText.trim()===txt);if(!a)throw Error(txt);a.click()}
  await wait(()=>document.querySelector('nav'))
+ await wait(()=>document.querySelector('.coach img')?.naturalWidth>0)
  if(!document.querySelector('.stats').innerText.includes('0 XP'))throw Error('Fresh player expected')
  await wait(()=>document.querySelector('[aria-label="Enter fullscreen"]'))
  document.querySelector('[aria-label="Enter fullscreen"]').click()

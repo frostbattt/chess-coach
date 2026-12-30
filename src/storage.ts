@@ -1,3 +1,4 @@
+import {validStep,type Step} from './daily'
 import {validObservation,type Observation} from './observation'
 import {positions} from './phaseData'
 import {Chess} from 'chess.js'
@@ -13,7 +14,9 @@ export type Opening = {
   assisted:boolean
 }
 export type Drill = {ply:number,hints:number,plan?:"retry"|"ready",played?:string[],recall?:boolean,missed?:boolean,mate?:string}
+export type Daily={date:string,steps:Step[],index:number,opening?:Opening}
 export type Progress = {
+  daily?:Daily
   displayName?:string
   observation?:Observation
   drills?:Record<string,Drill>
@@ -110,6 +113,7 @@ export function decodeBackup(input: unknown): Progress {
       drills[key]=drill
     }
   }
+  function readOpening(data:Record<string,unknown>){
   let opening:Opening|undefined
   if(data.opening!==undefined){
     if(!record(data.opening))invalid()
@@ -118,6 +122,9 @@ export function decodeBackup(input: unknown): Progress {
     if(!count(route)||route>=lines.length||!count(ply)||ply>lines[route].length||(mode!=='recall'&&mode!=='guide')||typeof assisted!=='boolean')invalid()
     opening={route,ply,mode,assisted,side,mixed}
   }
+  return opening
+  }
+  const opening=readOpening(data)
   const revealed: Record<string,number> = {}
   if(data.revealed!==undefined){
     if(!record(data.revealed)) invalid()
@@ -139,7 +146,17 @@ export function decodeBackup(input: unknown): Progress {
     return { id: key, time, move, correct, hints }
   })
   if(data.sound!==undefined&&typeof data.sound!=='boolean')invalid()
-  return { displayName, observation, drills, sound:data.sound, opening, appTheme, boardTheme, coordinates, legalMoves, revealed, dark, minutes, current, attempts: history, completed: [...new Set(completed)],
+  let daily:Daily|undefined
+  if(data.daily!==undefined){
+    const d=data.daily
+    if(!record(d)||!validDay(d.date)||!Array.isArray(d.steps)||d.steps.length<4||d.steps.length>6||
+       !d.steps.every(validStep)||!count(d.index)||d.index>d.steps.length)invalid()
+    const saved=readOpening(d)
+    const line=d.steps[d.index]?.kind==='opening'?d.steps[d.index]:d.steps[d.index-1]
+    if(saved&&(line?.kind!=='opening'||String(saved.route)!==line.id||line.side!==saved.side||line.mode!==saved.mode||saved.mixed))invalid()
+    daily={date:d.date,steps:d.steps,index:d.index,opening:saved}
+  }
+  return { daily, displayName, observation, drills, sound:data.sound, opening, appTheme, boardTheme, coordinates, legalMoves, revealed, dark, minutes, current, attempts: history, completed: [...new Set(completed)],
     due: dates, xp, streak, lastDay, freeze }
 }
 

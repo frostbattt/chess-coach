@@ -2,6 +2,14 @@
 
 Open **release/Chess Coach/Chess Coach.exe**. Send friends only **release/Chess-Coach-Windows-x64.zip**. See [desktop instructions](desktop/README.md).
 
+## Your daily path
+
+Open Learn and press **Continue training**. Your illustrated dog coach introduces the next exercise. Solve the position, read the explanation and choose **Next exercise**. You can leave through Learn and resume the same day. The last step finishes the session.
+
+The 10, 20 and 30 minute goals give you four, five and six steps respectively. They are pacing guides. Every path includes a basic puzzle, an opening, a middlegame position and an ending. Longer paths add puzzles. Due reviews come first. The coach favors unfinished work and moves from guided play toward recall. Finishing a step with help advances the path without awarding clean recall credit.
+
+The list stays fixed once started and refreshes on the next local day. Each profile saves its own path with progress and backups. Practice remains available for exploring on your own. The illustration ships in both editions. No photos, online coaching service or network requests are needed for training.
+
 ## Browser edition
 
 

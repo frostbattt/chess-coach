@@ -1,3 +1,4 @@
+import Coach from './Coach'
 import {useEffect,useMemo,useRef,useState} from 'react'
 import {Chess} from 'chess.js'
 import {ArrowLeft,ArrowRight,Check,ChevronRight,Map,Lightbulb,RotateCcw,Swords} from 'lucide-react'
@@ -9,17 +10,17 @@ import {evaluations as engine} from './evaluations'
 import './phases.css'
 const table:Record<string,{result:string,after:Record<string,string>}>=exact
 const score=(n:number)=>Math.abs(n)>90000?(n>0?'Mate in ':'Opponent mates in ')+(100000-Math.abs(n)):(n>0?'+':'')+(n/100).toFixed(2)
-type Props={phase:'middlegame'|'endgame',p:Progress,save:(fn:(old:Progress)=>Progress)=>void,exit:()=>void,paused:boolean}
+type Props={dailyNext?:React.ReactNode,dailyId?:string,phase:'middlegame'|'endgame',p:Progress,save:(fn:(old:Progress)=>Progress)=>void,exit:()=>void,paused:boolean}
 const empty:Drill={ply:0,hints:0}
 const key=(id:string)=>'drill-'+id
 
-export default function PhaseTrainer({phase,p,save,exit,paused}:Props){
+export default function PhaseTrainer({dailyNext,dailyId,phase,p,save,exit,paused}:Props){
  const path=paths[phase]
  const list=path.flatMap(s=>s.ids.map(x=>positions.find(pos=>pos.id===x)!))
  const [selected,preview]=useState<number|null>(null)
  const primary=useRef<HTMLButtonElement>(null)
  const title=phase==='middlegame'?'Middlegame':'Endgame'
- const [index,select]=useState(-1),[feedback,report]=useState(''),[animation,animate]=useState('')
+ const [index,select]=useState(()=>dailyId?list.findIndex(x=>x.id===dailyId):-1),[feedback,report]=useState(''),[animation,animate]=useState('')
  const pos=list[Math.max(0,index)],{id,setup,moves}=pos
  const {goal,why,title:name}=notes[id]
  const drill=p.drills?.[id]??empty
@@ -161,7 +162,7 @@ export default function PhaseTrainer({phase,p,save,exit,paused}:Props){
  const nextIndex=later<0?pending:later
  const nextStage=nextIndex>=0?stageOf(list[nextIndex].id):-1
  const result=game.isCheckmate()?(game.turn()===(flip?'b':'w')?'Computer wins by checkmate':'You win by checkmate'):game.isStalemate()?'Draw by stalemate':game.isInsufficientMaterial()?'Draw by insufficient material':game.isThreefoldRepetition()?'Draw by repetition':game.isDraw()?'Draw by the 50-move rule':'Practice limit reached'
- return <div className="phase"><div className="line top"><button onClick={()=>enter(-1)}><ArrowLeft size={16}/> {title}</button><b>{drill.recall&&!finished?'Memory practice':name}</b><small>{index+1} / {list.length}</small></div>
+ return <div className="phase"><div className="line top"><button onClick={()=>dailyNext?exit():enter(-1)}><ArrowLeft size={16}/> {dailyNext?'Pause':title}</button><b>{drill.recall&&!finished?'Memory practice':name}</b><small>{index+1} / {list.length}</small></div>
  <div className="study"><div>
  <Board fen={game.fen()} flip={flip} onMove={lan=>play(lan)} disabled={planning||opponent||finished||over} animate={animation}
   highlight={!free&&!finished&&hints?next.lan.slice(0,2):undefined} arrow={!free&&!finished&&hints===2?next.lan.slice(0,4):undefined}/>
@@ -173,33 +174,33 @@ export default function PhaseTrainer({phase,p,save,exit,paused}:Props){
  <section className="card notes"><span className="eyebrow">{free?'Free play':finished?'Solved':planning?'Choose a plan':lesson?'Apply your plan':'Puzzle'} · {opponent?'Opponent to move':over||finished?color:color+' to move'}</span>
  <h2>{free?(over?result:'Play against the computer'):finished?'Line complete':planning?lesson.question:drill.recall?'Find the strongest continuation':goal}</h2>
  {planning?<div className="plan-quiz">
- <small>Position after {setup.san} · Study the board first</small>
+ <Coach>Study the board first. What changed after {setup.san}?</Coach>
  {(index%3===0||index%5===0?[lesson.answer,lesson.trap]:[lesson.trap,lesson.answer]).map(choice=>
   <button key={choice} disabled={drill.plan==='retry'&&choice===lesson.trap} className="secondary" onClick={()=>choose(choice)}>{choice}</button>)}
  {drill.plan==='retry'&&<p className="hint" role="status">{lesson.feedback} Try the other plan.</p>}
  </div>:free?<p>You play {color}. The local opponent calculates each reply and can make mistakes. Free play is unscored.</p>:<>
  <small>Position after {setup.san} · {Math.ceil(ply/2)} of {(moves.length+1)/2} moves found</small>
- {lesson&&!drill.recall&&!ply&&<div className="reason" role="status"><b>Your plan · {lesson.answer}</b><p>{lesson.feedback}</p></div>}
+ {lesson&&!drill.recall&&!ply&&<div className="reason" role="status"><b>Your plan · {lesson.answer}</b><Coach>{lesson.feedback}</Coach></div>}
  {lesson&&(finished||!drill.recall)&&<details className="principle" open={finished||undefined}><summary>{finished?'What to remember':'Review the idea'}</summary><p>{lesson.lesson}</p></details>}
  {moves.slice(Math.max(0,ply-(ply%2?1:2)),ply).map((m,j,arr)=>{
   const k=ply-arr.length+j,rows=engine[m.before],alt=k===moves.length-1&&drill.mate,san=alt||m.san,v=rows.find(r=>r.san===san)!
-  return <div className={k%2?'reply':'reason'} key={k}><b>{k%2?'Puzzle reply':'Why?'} · {san}</b><p>{alt?'Checkmate. The king cannot escape, capture the checking piece or block the check. The puzzle also gives '+m.san+'.':why[k]}</p>
+  return <div className={k%2?'reply':'reason'} key={k}><b>{k%2?'Puzzle reply':'Why?'} · {san}</b><Coach>{alt?'Checkmate. The king cannot escape, capture the checking piece or block the check. The puzzle also gives '+m.san+'.':why[k]}</Coach>
   {table[m.before]&&k%2===0&&<small>Endgame tablebase · Only move that keeps the win</small>}
   <small>Stockfish 19 Lite · depth {v.depth} · {score(v.score)} for the mover</small>
   {rows[0].score-v.score>30&&<small>Stockfish prefers {rows[0].san} here.</small>}</div>
  })}
  {finished&&<>
  {drill.recall&&<p>{drill.missed?'Try again for a clean recall.':'Recalled without hints.'}</p>}
- {nextStage>=0&&stageOf(id)!==nextStage&&<p>Up next · Stage {nextStage+1} · {path[nextStage].name}</p>}
+ {dailyNext??<>{nextStage>=0&&stageOf(id)!==nextStage&&<p>Up next · Stage {nextStage+1} · {path[nextStage].name}</p>}
  <button className="primary" onClick={()=>enter(nextIndex)}>{pending<0?'View roadmap':'Next position'} <ArrowRight size={18}/></button>
- <button className="secondary" onClick={()=>update({...empty,recall:true})}>Replay from memory</button></>}
+ <button className="secondary" onClick={()=>update({...empty,recall:true})}>Replay from memory</button></>}</>}
  {!finished&&!opponent&&drill.recall&&<button className="secondary" onClick={()=>update(empty)}>Return to guided practice</button>}
  {!finished&&!opponent&&!drill.recall&&<><button className="secondary" disabled={hints>=2} onClick={()=>update({...drill,hints:hints+1})}><Lightbulb/>{hints?'Show the move':'Get a hint'}</button>
- {hints>0&&<p className="hint">{hints===1?'Start with the piece on '+next.lan.slice(0,2)+'.':next.san+' · '+why[ply]}</p>}</>}
+ {hints>0&&<Coach>{hints===1?'Start with the piece on '+next.lan.slice(0,2)+'.':next.san+' · '+why[ply]}</Coach>}</>}
  </>}
  {free&&last&&<small>Last move · {last}</small>}
  {feedback&&<p className="hint" role="status">{feedback}</p>}
- {free?<button className="secondary" onClick={()=>update({...drill,played:undefined})}>Return to puzzle</button>:<>
+ {dailyNext?null:free?<button className="secondary" onClick={()=>update({...drill,played:undefined})}>Return to puzzle</button>:<>
  {!game.isGameOver()&&ply>0&&<button className="secondary" onClick={()=>update({...drill,played:game.history()})}>Play on from here</button>}
  <button className="secondary" onClick={()=>update({...drill,played:[]})}><Swords size={17}/>Free play from start</button></>}
  {table[setup.after]&&<details className="principle"><summary>How do we know this wins?</summary><p>The endgame tablebase records the result with perfect play. Each of your turns in this puzzle has exactly one winning move. A different move can draw or lose. These results are saved offline for the puzzle line. Free play uses the local computer.</p><small>Lichess · Syzygy tablebase</small></details>}
