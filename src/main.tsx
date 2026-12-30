@@ -1,4 +1,4 @@
-import Coach from './Coach'
+import Coach,{CoachSettings} from './Coach'
 import {plan} from './daily'
 import type {Daily,Progress} from './storage'
 import {lines} from './openings'
@@ -163,13 +163,13 @@ function App(){
  <div className="study"><div><Board fen={done?item.after:item.fen} flip={item.fen.includes(' b ')} disabled={done} onMove={attempt} highlight={hint?item.reply.slice(0,2):undefined} arrow={hint>=2||done?item.reply.slice(0,4):undefined}/></div>
  <section className="card notes"><span className="eyebrow">{done?'Solved':(item.fen.includes(' b ')?'Black':'White')+' to move'}</span>
  <h2>{done?item.move+' · Well played!':item.task}</h2>
- {done?<><h3>Why?</h3><Coach>{item.why}</Coach><small>{item.move} = {item.hint.replace("Look at your ","").slice(0,-1)} to {item.reply.slice(2,4)}{item.reply.endsWith("q")?" (promote to queen)":""}</small><small>{item.label} · {item.source}</small><small>Stockfish 19 Lite · depth 14 · {item.evaluation} for the mover</small>
+ {done?<><h3>Why?</h3><Coach mood="happy">{item.why}</Coach><small>{item.move} = {item.hint.replace("Look at your ","").slice(0,-1)} to {item.reply.slice(2,4)}{item.reply.endsWith("q")?" (promote to queen)":""}</small><small>{item.label} · {item.source}</small><small>Stockfish 19 Lite · depth 14 · {item.evaluation} for the mover</small>
  {dailyNext??<button className="primary" onClick={next}>{list.length===1?'Finish session':'Next exercise'}<ArrowRight/></button>}</>:<>
- {!hint&&<Coach>{modules[item.i].lesson}</Coach>}
+ {!hint&&!error&&<Coach>{modules[item.i].lesson}</Coach>}
  {item.i<2&&<div className="legend">{Object.entries({k:'King',q:'Queen',r:'Rook',b:'Bishop',n:'Knight',p:'Pawn'}).map(([id,name])=><span key={id}><img alt="" src={'/pieces/'+(item.fen.includes(' b ')?'b':'w')+id+'.svg'}/>{name}</span>)}</div>}
  <small>Last move · {item.last} &nbsp; / &nbsp; Tap or drag to move</small>
- <div aria-live="polite">{error&&<p className="error">{error}</p>}{hint>0&&<Coach>{hint===1?item.hint:'Follow the arrow to '+item.reply.slice(2,4)+(item.reply.endsWith('q')?' and choose a queen':'')+'.'}</Coach>}</div>
- <button className="secondary" disabled={hint>=2} onClick={()=>{hints(hint+1);save(old=>({...old,revealed:{...old.revealed,[item.id]:hint+1}}))}}><Lightbulb/>{hint?'Show the move':'Get a hint'}</button></>}
+ <div aria-live="polite">{error&&<Coach mood="retry"><span className="error">{error}</span></Coach>}{!error&&hint>0&&<Coach mood="thinking">{hint===1?item.hint:'Follow the arrow to '+item.reply.slice(2,4)+(item.reply.endsWith('q')?' and choose a queen':'')+'.'}</Coach>}</div>
+ <button className="secondary" disabled={hint>=2} onClick={()=>{wrong('');hints(hint+1);save(old=>({...old,revealed:{...old.revealed,[item.id]:hint+1}}))}}><Lightbulb/>{hint?'Show the move':'Get a hint'}</button></>}
  <a href={'https://lichess.org/training/'+item.id} target="_blank" rel="noreferrer">Lichess #{item.id} ↗</a>
  <details><summary>Rules &amp; notation</summary><p>K king · Q queen · R rook · B bishop · N knight. A pawn has no letter. × or x means capture, + means check and # means mate.</p>
  <p>To castle, the king and chosen rook must never have moved. The space between them must be clear. The king moves two squares toward the rook and the rook crosses to the square beside it. The king cannot start, pass or finish in check.</p>
@@ -177,7 +177,7 @@ function App(){
  <p>A dead position is drawn if neither side can ever give mate by legal play. Only the player to move can claim a draw for three occurrences of the same position or 50 moves by each side without a pawn move or capture. The claim can also be made before playing a declared move that would reach either condition. Repetition requires the same side to move, piece placement and possible moves, including castling and en passant rights. Five occurrences or 75 such moves automatically draw the game, with checkmate on the last move taking precedence.</p>
  <a href="https://handbook.fide.com/chapter/E012023" target="_blank">General · FIDE articles 3, 5, 9 and Appendix C</a></details>
  </section></div></>:summary?<section className="card center"><Trophy size={48}/><h1>Session complete</h1><p>{total} of 25 exercises solved · {p.xp} XP earned so far</p><button className="primary" onClick={()=>navigate(0)}>Back to Learn</button></section>:page===0?<><section className="hero daily-card">
- <Coach><b>{focus?focus.reason:'All '+today.steps.length+' steps finished'}</b>
+ <Coach mood={!focus?'celebrate':focus.reason==='Scheduled review'?'thinking':today.index?'happy':'ready'}><b>{focus?focus.reason:'All '+today.steps.length+' steps finished'}</b>
  <h1>{focus?focus.title:'Daily path complete'}</h1>
  <p>{!focus?'You covered all three phases of the game. Take a break or explore Practice.':focus.kind==='opening'?'Let’s play your line together. I’ll handle the other side.':focus.kind==='puzzle'?(focus.reason==='Scheduled review'?'Let’s revisit this one. What changed after the last move?':'Start with one puzzle. I’ll guide you through the next steps.'):'Take a moment to find a plan before moving.'}</p></Coach>
  <div className="daily-action"><b>Today · {today.index} of {today.steps.length} steps</b>{track(today)}
@@ -198,6 +198,7 @@ function App(){
  <aside>{session}<section className="card"><h3><CalendarDays size={20}/> {p.streak} day streak</h3><p>{p.freeze} automatic streak freeze left</p><p>{total===25?'🏆 First steps complete':total?'★ First solve earned':'Solve an exercise for your first star.'}</p><button className="secondary" onClick={()=>configure(true)}>Settings &amp; backup</button></section></aside></div></>}
  </main>
  {settings&&<dialog role="dialog" ref={el=>{if(el && !el.open)el.showModal()}} aria-label="Settings" className="overlay" onCancel={()=>configure(false)} onClick={()=>configure(false)}><section className="card dialog" onClick={ev=>ev.stopPropagation()}><div className="line"><h3>Quick settings</h3><button className="icon" aria-label="Close" onClick={()=>configure(false)}><X/></button></div>
+ <CoachSettings/>
  <div className="preferences">
  <div>App theme</div>
  <div className="palettes" role="group" aria-label="App theme">{(['Forest','Coast','Plum'] as const).map(color=><button key={color} data-palette={color} aria-pressed={(p.appTheme??'Forest')===color} onClick={()=>save(x=>({...x,appTheme:color}))}><span/>{color}</button>)}</div>

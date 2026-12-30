@@ -2,6 +2,10 @@
 
 Open **release/Chess Coach/Chess Coach.exe**. Send friends only **release/Chess-Coach-Windows-x64.zip**. See [desktop instructions](desktop/README.md).
 
+## Name your coach
+
+Open the gear icon and edit **Coach name**. Changes save automatically for this player and travel with their progress backup. Use **Reset to Sheik** to restore the default. Sheik tilts their head for hints, encourages retries, smiles at success and gives a high five when the daily path is complete. These reactions run locally in both editions.
+
 ## Your daily path
 
 Open Learn and press **Continue training**. Your illustrated dog coach introduces the next exercise. Solve the position, read the explanation and choose **Next exercise**. You can leave through Learn and resume the same day. The last step finishes the session.

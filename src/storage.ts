@@ -17,6 +17,7 @@ export type Drill = {ply:number,hints:number,plan?:"retry"|"ready",played?:strin
 export type Daily={date:string,steps:Step[],index:number,opening?:Opening}
 export type Progress = {
   daily?:Daily
+  coachName?:string
   displayName?:string
   observation?:Observation
   drills?:Record<string,Drill>
@@ -81,6 +82,8 @@ export function decodeBackup(input: unknown): Progress {
       (current !== '' && !id(current)) || !Array.isArray(attempts) ||
       !Array.isArray(completed) || !completed.every(id) || !record(due) ||
       !count(xp) || !count(streak) || !validDay(lastDay) || !count(freeze)) invalid()
+  const coachName=data.coachName
+  if(coachName!==undefined&&(typeof coachName!=='string'||coachName.length>24))invalid()
   const displayName=data.displayName
   if(displayName!==undefined&&(typeof displayName!=='string'||displayName.length>32))invalid()
   const observation=data.observation
@@ -156,7 +159,7 @@ export function decodeBackup(input: unknown): Progress {
     if(saved&&(line?.kind!=='opening'||String(saved.route)!==line.id||line.side!==saved.side||line.mode!==saved.mode||saved.mixed))invalid()
     daily={date:d.date,steps:d.steps,index:d.index,opening:saved}
   }
-  return { daily, displayName, observation, drills, sound:data.sound, opening, appTheme, boardTheme, coordinates, legalMoves, revealed, dark, minutes, current, attempts: history, completed: [...new Set(completed)],
+  return { daily, coachName, displayName, observation, drills, sound:data.sound, opening, appTheme, boardTheme, coordinates, legalMoves, revealed, dark, minutes, current, attempts: history, completed: [...new Set(completed)],
     due: dates, xp, streak, lastDay, freeze }
 }
 

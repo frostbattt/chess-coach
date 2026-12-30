@@ -1,3 +1,4 @@
+import Coach from './Coach'
 import {useState} from 'react'
 import {Chess} from 'chess.js'
 import {ArrowLeft,ArrowRight,Lightbulb,RotateCcw} from 'lucide-react'
@@ -53,14 +54,14 @@ export default function BestMove({p,save,exit}:Props){
  </div><section className="card notes">
  <span className="eyebrow">{side} {move?'played '+move.san:'to move'} · {index+1} / {positions.length}</span>
  <h2 role="status">{compare?feedback===''?'Best move · '+choices[0].san:'Compare the moves':move?'Good move · '+move.san:title}</h2>
- {compare?<><p>{gap<=30?'These moves are close. Stockfish slightly prefers the first.':'Both score well. Compare what each move achieves.'} Select a move to see it on the board.</p>
+ {compare?<><Coach mood={feedback?'thinking':'celebrate'}>{gap<=30?'These moves are close. Stockfish slightly prefers the first.':'Both score well. Compare what each move achieves.'} Select a move to see it on the board.</Coach>
  {choices.map((x,i)=><button className="secondary candidate" key={x.san} aria-pressed={i===choice} onClick={()=>show(i)}>
  <strong>{i===0?'Best':'Good'} · {x.san} · {fmt(x.score)}</strong><span>{why[i]}</span></button>)}
  <small>Stockfish 19 Lite · depth 18 · scores in pawns for {side}. This ranking can change with deeper analysis.</small>
  <button className="secondary" onClick={()=>start(index)}><RotateCcw size={16}/>Retry position</button></>:
- move?<><p>{why[choice]}</p><p>This counts as a correct answer. Try to find the move Stockfish ranks higher.</p>
+ move?<><Coach mood="happy">{why[choice]}</Coach><p>This counts as a correct answer. Try to find the move Stockfish ranks higher.</p>
  <button className="primary" onClick={()=>show(-1)}>Find the best move</button></>:
- <><p>Think of two moves. Imagine the strongest reply to each, then play your favorite. Both top moves count as correct.</p>
+ <><Coach mood={feedback?'retry':hints?'thinking':'ready'}>Think of two moves. Imagine the strongest reply to each, then play your favorite. Both top moves count as correct.</Coach>
  {feedback&&<p className="hint" role="alert">{feedback}</p>}
  {hints>0&&hints<3&&<p className="hint">{hints===1?hint:'Look at the piece on '+choices[0].lan.slice(0,2)+'.'}</p>}
  {hints<2&&<button className="secondary" onClick={()=>help(hints+1)}><Lightbulb size={17}/>{hints?'Show the piece':'Get a hint'}</button>}</>}

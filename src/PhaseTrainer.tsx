@@ -174,17 +174,17 @@ export default function PhaseTrainer({dailyNext,dailyId,phase,p,save,exit,paused
  <section className="card notes"><span className="eyebrow">{free?'Free play':finished?'Solved':planning?'Choose a plan':lesson?'Apply your plan':'Puzzle'} · {opponent?'Opponent to move':over||finished?color:color+' to move'}</span>
  <h2>{free?(over?result:'Play against the computer'):finished?'Line complete':planning?lesson.question:drill.recall?'Find the strongest continuation':goal}</h2>
  {planning?<div className="plan-quiz">
- <Coach>Study the board first. What changed after {setup.san}?</Coach>
+ <Coach mood={drill.plan==='retry'?'retry':'thinking'}>Study the board first. What changed after {setup.san}?</Coach>
  {(index%3===0||index%5===0?[lesson.answer,lesson.trap]:[lesson.trap,lesson.answer]).map(choice=>
   <button key={choice} disabled={drill.plan==='retry'&&choice===lesson.trap} className="secondary" onClick={()=>choose(choice)}>{choice}</button>)}
  {drill.plan==='retry'&&<p className="hint" role="status">{lesson.feedback} Try the other plan.</p>}
  </div>:free?<p>You play {color}. The local opponent calculates each reply and can make mistakes. Free play is unscored.</p>:<>
  <small>Position after {setup.san} · {Math.ceil(ply/2)} of {(moves.length+1)/2} moves found</small>
- {lesson&&!drill.recall&&!ply&&<div className="reason" role="status"><b>Your plan · {lesson.answer}</b><Coach>{lesson.feedback}</Coach></div>}
+ {lesson&&!drill.recall&&!ply&&<div className="reason" role="status"><b>Your plan · {lesson.answer}</b><Coach mood="happy">{lesson.feedback}</Coach></div>}
  {lesson&&(finished||!drill.recall)&&<details className="principle" open={finished||undefined}><summary>{finished?'What to remember':'Review the idea'}</summary><p>{lesson.lesson}</p></details>}
  {moves.slice(Math.max(0,ply-(ply%2?1:2)),ply).map((m,j,arr)=>{
   const k=ply-arr.length+j,rows=engine[m.before],alt=k===moves.length-1&&drill.mate,san=alt||m.san,v=rows.find(r=>r.san===san)!
-  return <div className={k%2?'reply':'reason'} key={k}><b>{k%2?'Puzzle reply':'Why?'} · {san}</b><Coach>{alt?'Checkmate. The king cannot escape, capture the checking piece or block the check. The puzzle also gives '+m.san+'.':why[k]}</Coach>
+  return <div className={k%2?'reply':'reason'} key={k}><b>{k%2?'Puzzle reply':'Why?'} · {san}</b><Coach mood={k%2?'ready':finished&&drill.recall&&!drill.missed?'celebrate':'happy'}>{alt?'Checkmate. The king cannot escape, capture the checking piece or block the check. The puzzle also gives '+m.san+'.':why[k]}</Coach>
   {table[m.before]&&k%2===0&&<small>Endgame tablebase · Only move that keeps the win</small>}
   <small>Stockfish 19 Lite · depth {v.depth} · {score(v.score)} for the mover</small>
   {rows[0].score-v.score>30&&<small>Stockfish prefers {rows[0].san} here.</small>}</div>
@@ -196,10 +196,10 @@ export default function PhaseTrainer({dailyNext,dailyId,phase,p,save,exit,paused
  <button className="secondary" onClick={()=>update({...empty,recall:true})}>Replay from memory</button></>}</>}
  {!finished&&!opponent&&drill.recall&&<button className="secondary" onClick={()=>update(empty)}>Return to guided practice</button>}
  {!finished&&!opponent&&!drill.recall&&<><button className="secondary" disabled={hints>=2} onClick={()=>update({...drill,hints:hints+1})}><Lightbulb/>{hints?'Show the move':'Get a hint'}</button>
- {hints>0&&<Coach>{hints===1?'Start with the piece on '+next.lan.slice(0,2)+'.':next.san+' · '+why[ply]}</Coach>}</>}
+ {hints>0&&<Coach mood="thinking">{hints===1?'Start with the piece on '+next.lan.slice(0,2)+'.':next.san+' · '+why[ply]}</Coach>}</>}
  </>}
  {free&&last&&<small>Last move · {last}</small>}
- {feedback&&<p className="hint" role="status">{feedback}</p>}
+ {feedback&&<div role="status"><Coach mood={feedback.includes('also strong')?'happy':'retry'}>{feedback}</Coach></div>}
  {dailyNext?null:free?<button className="secondary" onClick={()=>update({...drill,played:undefined})}>Return to puzzle</button>:<>
  {!game.isGameOver()&&ply>0&&<button className="secondary" onClick={()=>update({...drill,played:game.history()})}>Play on from here</button>}
  <button className="secondary" onClick={()=>update({...drill,played:[]})}><Swords size={17}/>Free play from start</button></>}

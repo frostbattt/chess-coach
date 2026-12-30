@@ -1,10 +1,10 @@
 .coach{display:flex;align-items:flex-start;gap:12px;margin:14px 0;line-height:1.45}
-.coach img{width:clamp(54px,6vw,80px);height:auto;flex:none}
+.coach .portrait{width:clamp(54px,6vw,80px);height:auto;flex:none}
 .coach>div{background:var(--soft);border-radius:4px 16px 16px;padding:12px 15px;position:relative;min-width:0;overflow-wrap:anywhere}
 .coach>div:before{content:"";position:absolute;top:17px;left:-9px;border:5px solid transparent;border-right-color:var(--soft)}
 .daily-card{display:flex;gap:30px;align-items:center;padding:32px 42px;justify-content:center}
 .daily-card .coach{margin:0;align-items:center;gap:18px;max-width:570px}
-.daily-card .coach img{width:clamp(100px,14vw,165px)}
+.daily-card .coach .portrait{width:clamp(100px,14vw,165px)}
 .daily-card .coach>div{background:#ffffffed;color:#173b30;padding:20px;border-radius:20px}
 .daily-card .coach>div:before{border-right-color:#ffffffed;top:45%;border-width:10px;left:-19px}
 .daily-card h1{font-size:clamp(22px,2.4vw,32px);line-height:1.15;margin:7px 0}
@@ -21,9 +21,25 @@
 @media(max-width:820px){
 .daily-card{display:block;padding:18px}
 .daily-card .coach{gap:12px;max-width:none}
-.daily-card .coach img{width:22%;max-width:110px}
+.daily-card .coach .portrait{width:22%;max-width:110px}
 .daily-card .coach>div{padding:14px}
 .daily-action{margin-top:16px}
 .daily-card p{font-size:14px}
 .daily-card h1{font-size:21px}
 }
+
+.coach .portrait{display:block;aspect-ratio:1;overflow:hidden}
+.coach .portrait img{display:block;max-width:none;width:200%;height:200%}
+.coach[data-mood=ready] .portrait img{width:100%;height:100%;object-fit:contain}
+.coach[data-mood=thinking] img{transform:translateX(-50%)}
+.coach[data-mood=retry] img{transform:translateY(-50%)}
+.coach[data-mood=celebrate] img{transform:translate(-50%,-50%)}
+.coach-name{display:block;font-size:13px;font-weight:750;color:var(--primary);margin-bottom:3px}
+.daily-card .coach-name{color:#246448;display:inline}
+.daily-card .coach-name+b{font-size:14px;font-weight:500}
+.daily-card .coach-name+b:before{content:' · '}
+.coach-settings{display:flex;align-items:center;gap:14px;margin:16px 0;padding:12px;background:var(--soft);border-radius:16px}
+.coach-settings>div{flex:1;min-width:0}
+.coach-settings label{font-weight:650;font-size:14px}
+.dialog .coach-settings input{display:block;position:static;opacity:1;font:inherit;width:100%;box-sizing:border-box;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:8px;margin:5px 0}
+.coach-settings button{color:var(--primary);font-size:13px;padding:4px 0;font-weight:600}

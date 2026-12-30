@@ -1,3 +1,4 @@
+import Coach from './Coach'
 import {useState} from 'react'
 import {ArrowLeft,ArrowRight,FlipVertical2,Eye} from 'lucide-react'
 import type {Progress} from './storage'
@@ -50,11 +51,12 @@ export default function ObservationTrainer({p,save,exit}:{p:Progress,save:(fn:(o
  <div className="obs-pad">{[...files].map(f=><button type="button" key={f} aria-pressed={typed[0]===f} onClick={()=>type(f)}>{f}</button>)}
  {[...ranks].map(r=><button type="button" key={r} disabled={!files.includes(typed[0]??'!')} onClick={()=>guess(typed[0]+r)}>{r}</button>)}</div>
  </form>}
- {wrong&&<p role="status" className="hint">You chose {wrong}. {wrong[0]===target[0]?'Right file. Check the row.':wrong[1]===target[1]?'Right rank. Check the column.':'Follow the highlighted column and row to their crossing.'}</p>}
+ {wrong&&!solved&&<div role="status"><Coach mood="retry">You chose {wrong}. {wrong[0]===target[0]?'Right file. Check the row.':wrong[1]===target[1]?'Right rank. Check the column.':'Follow the highlighted column and row to their crossing.'}</Coach></div>}
+ {solved&&<Coach mood={done?'celebrate':'happy'}>{done?'Round complete. Take a breather!':'You found '+target+'.'}</Coach>}
  {done?<>{missed.length>0&&<><p>Practise again · {missed.join(', ')}</p><button className="primary" onClick={()=>update(round(o,true))}>Review missed squares</button></>}
  <button className={missed.length?'secondary':'primary'} onClick={()=>update(round(o))}>New round</button></>:
  solved?<button className="primary" autoFocus onClick={()=>update({at:at+1,solved:false})}>Next square <ArrowRight size={17}/></button>:
- <p>Read the letter first. It names a column, called a <b>file</b>. The number names a row, called a <b>rank</b>. {flip?'From Black’s side, a1 is at the top right.':'From White’s side, a1 is at the bottom left.'}</p>}
+ <>{!wrong&&<Coach mood="thinking">Read the letter first. It names a column, called a <b>file</b>. The number names a row, called a <b>rank</b>. {flip?'From Black’s side, a1 is at the top right.':'From White’s side, a1 is at the bottom left.'}</Coach>}</>}
  <div className="obs-modes">{(['Find','Name','Mixed'] as const).map(m=><button key={m} disabled={solved&&!done} aria-pressed={m===mode} onClick={()=>update({mode:m})}>{m}</button>)}</div>
  <small>Mixed alternates finding and naming. Hide labels to practise from memory. They return for feedback.</small>
  {o.total>0&&<small>All rounds · {o.clean} / {o.total} correct first time</small>}

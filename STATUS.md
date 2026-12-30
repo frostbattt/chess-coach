@@ -9,4 +9,4 @@ Read this first. English, Windows computer, 20–30+ minutes daily. Beginner lea
 - Opening stages 9–11 add Philidor, Petrov and deeper Sicilian and French lines. Existing IDs 0–53 stay fixed. See docs/reports/DEFENSES.md.
 - Last full release passed 12 content checks, ten browser suites, offline WebView2, ZIP integrity and unchanged personal profile fingerprints. Isolated automation fixture passed.
 
-- Daily plans use src/daily.ts and per-profile optional daily state. Learn starts a fixed 4/5/6-step path. Both builds include src/coach.png only, never the source photos.
+- Daily plans use src/daily.ts and per-profile optional daily state. Learn starts a fixed 4/5/6-step path. Both builds use coach.png and expressions.png offline. Optional coachName is per profile, default Sheik. Keep original photos local.

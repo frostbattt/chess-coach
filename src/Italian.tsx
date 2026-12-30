@@ -123,7 +123,7 @@ export default function Italian({dailyNext,direct,p,save,exit,course,paused}:Pro
  </div><section className="card notes">
  <span className="eyebrow">{complete?'Line complete':theirs?'Opponent is moving…':who+' to move · '+(guided?'Guided':'Recall')}</span>
  {prior&&prior.color!==side&&<div className="reply"><b>Opponent · {label(ply-1,prior.san)}</b><p>{reason(route,prior)}</p><Evaluation m={prior}/></div>}
- {complete?<><h2>{info.title}</h2><Coach>{info.plan}</Coach>{dailyNext??<><p>{guided?'Now try playing the line without arrows.':state.assisted?'Try again without help for a recall check.':'Recalled without help ✓'}</p>
+ {complete?<><h2>{info.title}</h2><Coach mood={!guided&&!state.assisted?'celebrate':'happy'}>{info.plan}</Coach>{dailyNext??<><p>{guided?'Now try playing the line without arrows.':state.assisted?'Try again without help for a recall check.':'Recalled without help ✓'}</p>
  {direct&&!guided&&!state.assisted?<button className="primary" onClick={exit}>Continue roadmap <ArrowRight size={17}/></button>:<button className="primary" onClick={()=>start(route,'recall')}>Play from memory</button>}
  {direct&&(guided||state.assisted)&&<button className="secondary" onClick={exit}>Back to roadmap</button>}
  <button className="secondary" onClick={()=>start(indexes[0],'recall',0,true)}><Shuffle size={16}/>Mixed practice</button>
@@ -131,9 +131,9 @@ export default function Italian({dailyNext,direct,p,save,exit,course,paused}:Pro
  {related&&extension===undefined&&<button className="secondary" onClick={()=>start(related.i,'guide',related.at)}>Compare {routes[related.i].title} from move {Math.floor(related.at/2)+1}</button>}
  {nextRoute!==undefined&&nextRoute!==extension&&<button className="secondary" onClick={()=>start(nextRoute)}>Next variation <ArrowRight size={16}/></button>}</>}</>
  :theirs?null:reveal?<><h2>{label(ply,move.san)} · {move.from} → {move.to}</h2>
- <h3>Why?</h3><Coach>{reason(route,move)}</Coach><Evaluation m={move}/>
+ <h3>Why?</h3><Coach mood={feedback?feedback.includes('engine prefers')?'retry':'thinking':hint?'thinking':ply>1?'happy':'ready'}>{reason(route,move)}</Coach><Evaluation m={move}/>
  {!dailyNext&&branches.length>0&&<div className="fork"><b>Other branches here</b>{branches.map(i=><button key={i} onClick={()=>start(i,'guide',ply)}>{lines[i][ply].san} · {routes[i].title}<ChevronRight size={16}/></button>)}</div>}
- </>:<><h2>What comes next?</h2><Coach>Play {mixed?'a move from this course':'the next move in this variation'} for {who}.</Coach><button className="secondary" onClick={()=>{setHint(true);save(old=>({...old,opening:{...state,assisted:true}}))}}><Lightbulb/>Show hint</button></>}
+ </>:<><h2>What comes next?</h2><Coach mood={feedback?.includes('engine prefers')?'retry':'thinking'}>Play {mixed?'a move from this course':'the next move in this variation'} for {who}.</Coach><button className="secondary" onClick={()=>{setHint(true);save(old=>({...old,opening:{...state,assisted:true}}))}}><Lightbulb/>Show hint</button></>}
  <div aria-live="polite">{feedback&&<p className="hint">{feedback}</p>}</div>
  {prior&&<details><summary>Moves &amp; reasons</summary>{line.slice(0,ply).map((m,i)=><p key={i}><b>{label(i,m.san)}</b> {reason(route,m)}</p>)}</details>}
  <details><summary>Line &amp; source</summary><p>{info.name} · {info.eco}</p><small>General · Lichess chess-openings, CC0 · {guided||complete?info.pgn:'Full line available in guided mode'}</small>
