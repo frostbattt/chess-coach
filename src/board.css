@@ -1,0 +1,29 @@
+﻿.coach-board {
+  width:100%; aspect-ratio:1; position:relative; isolation:isolate; display:grid;
+  grid-template:repeat(8,1fr)/repeat(8,1fr); overflow:hidden; border-radius:10px;
+  container-type:inline-size; touch-action:none; user-select:none;
+  box-shadow:0 1px 3px #16281726;
+}
+.coach-board button {
+  position:relative; border:none; border-radius:0; display:grid; place-items:center;
+  padding:0; margin:0; min-width:0; min-height:0; background:#f2efdc; color:#4f6b57;
+  cursor:pointer; font:700 2cqw/1 system-ui,sans-serif; -webkit-tap-highlight-color:transparent;
+}
+.coach-board .dark-square {background:#789783;color:#fffde9}
+.coach-board button[aria-disabled=true] {cursor:default}
+.coach-board .in-check {background-image:radial-gradient(#ef6d4a 25%,transparent 73%)}
+.coach-board .cue {box-shadow:inset 0 0 0 .58cqw #d98022; background-image:linear-gradient(#ffca5455,#ffca5455)}
+.coach-board button[aria-pressed=true] {background:#ebd777;box-shadow:inset 0 0 0 .53cqw #735523}
+.coach-board button:focus-visible {outline:.55cqw solid #1452aa;outline-offset:-.55cqw;z-index:1}
+.coach-board img {position:absolute;width:94%;height:94%;pointer-events:none;filter:drop-shadow(0 .15cqw .12cqw #192b2430)}
+.board-rank,.board-file {position:absolute;pointer-events:none}
+.board-rank {top:.4cqw;left:.45cqw}
+.board-file {bottom:.4cqw;right:.45cqw}
+.board-dot,.board-ring {position:absolute;pointer-events:none;border-radius:50%;box-sizing:border-box}
+.board-dot {width:27%;height:27%;background:#102e2580}
+.board-ring {width:96%;height:96%;border:.75cqw solid #143a2f88}
+.board-arrow {position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:#d36a12;opacity:.88;z-index:2}
+.coach-board .board-drag {width:12.5%;height:12.5%;transform:translate(-50%,-50%);z-index:3}
+.board-promotion {position:absolute;inset:0;z-index:4;background:#0e261c77;display:flex;align-items:center;justify-content:center}
+.board-promotion button {width:16%;aspect-ratio:1;font-size:7cqw;color:#233f34}
+.board-promotion button:hover {background:#ebd777}

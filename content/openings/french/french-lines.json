@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Pressure on d4",
+    "eco": "C02",
+    "name": "French Defense: Advance Variation, Milner-Barry Gambit, Main Line",
+    "pgn": "1. e4 e6 2. d4 d5 3. e5 c5 4. c3 Nc6 5. Nf3 Qb6 6. Bd3 cxd4 7. cxd4 Bd7 8. O-O",
+    "plan": "Follow the attacks on the pawn that holds up the center. See how White can offer it to castle quickly."
+  },
+  {
+    "title": "Keep the center closed",
+    "eco": "C06",
+    "name": "French Defense: Tarrasch Variation, Closed Variation, Main Line",
+    "pgn": "1. e4 e6 2. d4 d5 3. Nd2 Nf6 4. e5 Nfd7 5. Bd3 c5 6. c3 Nc6 7. Ne2 cxd4 8. cxd4",
+    "plan": "Leave c3 available for a pawn. Watch how the two white knights find places around the pawn chain."
+  },
+  {
+    "title": "Open the center",
+    "eco": "C09",
+    "name": "French Defense: Tarrasch Variation, Open System, Main Line",
+    "pgn": "1. e4 e6 2. d4 d5 3. Nd2 c5 4. exd5 exd5 5. Ngf3 Nc6 6. Bb5 Bd6 7. dxc5 Bxc5 8. O-O Ne7 9. c3",
+    "plan": "Exchange pawns and look for the one left without a neighboring pawn to protect it."
+  },
+  {
+    "title": "Trade a bishop for a knight",
+    "eco": "C18",
+    "name": "French Defense: Winawer Variation, Advance Variation, with Bd3",
+    "pgn": "1. e4 e6 2. d4 d5 3. Nc3 Bb4 4. e5 c5 5. a3 Bxc3+ 6. bxc3 Ne7 7. Bd3 Qc7",
+    "plan": "See how a check changes the white pawns. Find what White gets in return for two pawns on the same file."
+  }
+]

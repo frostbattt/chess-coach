@@ -1,0 +1,29 @@
+.phase-links,.phase-top,.phase .line{display:flex;flex-wrap:wrap;gap:12px}
+.phase .back{margin-bottom:20px}
+.phase .reason{margin-top:16px}
+.phase .notation span{background:var(--soft);padding:4px 8px;border-radius:6px}
+.phase .notes .secondary{margin:6px 0}
+.phase .lesson{gap:10px}
+.phase .lesson .tile{flex-shrink:0}
+@media(max-width:730px){.phase-links{gap:8px}.phase-links button{padding:10px 11px;font-size:14px;gap:5px}.phase .line.top b{order:3;width:100%}.phase .lesson>small{display:none}.phase .lesson{padding-inline:3px}}
+.phase .stages{grid-template-columns:repeat(10,minmax(0,1fr))}
+.phase .stages button{min-width:0;text-align:center;justify-content:flex-start}
+.phase .stages button small{margin-top:auto}
+.phase .plan-quiz .secondary{white-space:normal;line-height:1.45;text-align:left;justify-content:flex-start;padding:12px;height:auto}
+.phase .plan-quiz small{margin-bottom:10px}
+.phase .principle{margin:14px 0;padding:14px;background:var(--soft);border-radius:12px}
+.phase .principle summary{cursor:pointer;font-weight:700;color:var(--primary)}
+.phase .principle p{margin-bottom:0}
+@media(max-width:1120px){
+ .phase .stages{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:14px}
+ .phase .stages:before{display:none}
+ .phase .stages b{display:block;font-size:12px;overflow-wrap:anywhere}
+}
+
+@media(max-width:600px){.phase .stages b{display:none}.phase .stages button{padding-inline:1px}}
+.decision .candidate{align-items:flex-start;flex-direction:column;text-align:left;white-space:normal;line-height:1.45;gap:6px;padding:14px}
+.decision .candidate span{font-size:15px;font-weight:400}
+.decision .candidate[aria-pressed=true]{background:var(--soft);border-color:var(--primary)}
+.decision .filters{justify-content:center;gap:6px}
+.decision .filters button{padding:9px 12px}
+.decision .filters button[aria-pressed=true]{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--primary)}

@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Keep the Spanish bishop",
+    "eco": "C78",
+    "name": "Ruy Lopez: Morphy Defense",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O b5 6. Bb3 d6",
+    "plan": "Save the bishop from two pawn attacks. Watch its target change from the knight on c6 to the pawn on f7."
+  },
+  {
+    "title": "Trade with check",
+    "eco": "C65",
+    "name": "Ruy Lopez: Berlin Defense, Anti-Berlin Variation, Anderssen Variation",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 Nf6 4. d3 d6 5. Bxc6+",
+    "plan": "Protect e4 first. See why moving the black d-pawn turns a bishop capture into check."
+  },
+  {
+    "title": "Use a pin in the center",
+    "eco": "C62",
+    "name": "Ruy Lopez: Steinitz Defense, Nimzowitsch Attack",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bb5 d6 4. d4 Bd7 5. Nc3 Nf6 6. Bxc6",
+    "plan": "Look for the moment when the knight on c6 cannot move. See how Black frees it while White builds a pawn center."
+  }
+]

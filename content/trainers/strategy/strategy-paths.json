@@ -1,0 +1,10 @@
+{
+ "middlegame":[
+  {"name":"King safety","goal":"Read the attack before you react. Compare blocking a line, moving the king and bringing a defender into play.","ids":["0pX3b","05x7b","08Ag8"]},
+  {"name":"Assess trades","goal":"Picture the board after the exchanges. Weigh material against the activity of the remaining pieces and the safety of each king.","ids":["0l8sE","0iL9Y","0CIT3"]}
+ ],
+ "endgame":[
+  {"name":"Opposition","goal":"When kings face each other with one square between them, the side to move may have to give way. Find the route that controls the entry squares.","ids":["09iFa","0jYpY","0DtPK"]},
+  {"name":"Edge play","goal":"Compare rook pawns on the a-file with a g-pawn one file in. Which squares can the king use to shelter or support the pawn?","ids":["05EX9","0U5gJ","0t5Y2"]}
+ ]
+}

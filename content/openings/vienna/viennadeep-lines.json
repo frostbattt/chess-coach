@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Escape a queen check",
+    "eco": "C29",
+    "name": "Vienna Game: Vienna Gambit, Wurzburger Trap",
+    "pgn": "1. e4 e5 2. Nc3 Nf6 3. f4 d5 4. fxe5 Nxe4 5. d3 Qh4+ 6. g3 Nxg3 7. Nf3 Qh5 8. Nxd5",
+    "plan": "Trace the diagonal opened by the f-pawn. Watch for threats to the rook while White drives away the queen."
+  },
+  {
+    "title": "Recover the central pawn",
+    "eco": "C27",
+    "name": "Vienna Game: Stanley Variation, Alekhine Variation",
+    "pgn": "1. e4 e5 2. Nc3 Nf6 3. Bc4 Nxe4 4. Qh5 Nd6 5. Bb3 Be7 6. Nf3 Nc6 7. Nxe5",
+    "plan": "Return to the attack on f7. See what changes when Black brings out the bishop before the knight."
+  },
+  {
+    "title": "A knight for open lines",
+    "eco": "C25",
+    "name": "Vienna Game: Hamppe-Muzio, Dubois Variation",
+    "pgn": "1. e4 e5 2. Nc3 Nc6 3. f4 exf4 4. Nf3 g5 5. Bc4 g4 6. O-O gxf3 7. Qxf3 Ne5 8. Qxf4 Qf6",
+    "plan": "Explore a risky sacrifice. Count the material White gives up to bring the rook and queen into the attack."
+  }
+]

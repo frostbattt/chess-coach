@@ -1,0 +1,95 @@
+{
+  "05ya7": {
+    "title": "Give the lead rook protection",
+    "goal": "Use the open h-file to reach the first rank with check.",
+    "why": [
+      "The rook from a8 slides behind its partner. Now the front rook can travel all the way to h1 and still have protection.",
+      "White brings a rook next to the king. From g2 it guards h2, but it cannot take a rook on h1.",
+      "The rook checks from h1. The king cannot take it because the rook on h8 guards it down the open file.",
+      "The king has only one legal move. Leaving g1 clears the entire first rank between the two opposing rooks.",
+      "Your rook takes the rook on a1. The check forced the king to uncover it."
+    ],
+    "lesson": "When you put two rooks on an open file, pick an entry square first. Then look sideways from that square. Here the king and a loose rook line up on the same rank.",
+    "question": "How can Black make the h-file more useful?",
+    "answer": "Back up the front rook so it can check right next to the king.",
+    "trap": "Leave the rooks on separate files to cover more ground.",
+    "feedback": "The king guards h1. A second rook on the h-file makes that square safe for the first rook and gives it access to a1."
+  },
+  "0E0b2": {
+    "title": "Support the queen from behind",
+    "goal": "Bring a rook across the sixth rank to help capture the bishop on g2.",
+    "why": [
+      "The rook lines up behind the queen. Once the queen moves down the g-file, the rook will protect it all the way to g2.",
+      "White moves the king off the g-file, freeing the bishop to move on a later turn. The bishop is still on g2.",
+      "The queen takes the bishop and checks along the diagonal to f1. The rook on g6 keeps the king from taking the queen."
+    ],
+    "lesson": "A rook can help an attack even when your own queen blocks its view. Picture the board after the queen captures. If the file behind her is clear, the rook will guard her landing square.",
+    "question": "What does Black need before taking the bishop beside the king?",
+    "answer": "A defender for the queen on g2.",
+    "trap": "A second attack on the bishop from another direction.",
+    "feedback": "The white king can take an unsupported queen on g2. The rook can guard the queen from behind as soon as she leaves g5."
+  },
+  "0M6ky": {
+    "title": "Swing the rook toward the king",
+    "goal": "Save the attacked rook while creating a mating threat on h7.",
+    "why": [
+      "The rook escapes the knight on d4 and lines up behind the queen. The queen now threatens mate on h7 with the rook's support.",
+      "Black puts a bishop between the rook and queen. This cuts off the queen's support, and the black queen on d8 guards the bishop.",
+      "The rook takes the bishop. Your queen on h5 guards h4, so count both captures before worrying about losing the rook.",
+      "Black takes the rook with the queen, bringing her onto the square your queen guards.",
+      "Your queen takes Black's queen. You gave up a rook for a bishop and a queen."
+    ],
+    "lesson": "When a rook comes under attack, look along its rank for a move that creates a threat. If the opponent blocks the line, count every piece that can capture on the blocking square.",
+    "question": "Where can White move the threatened rook with the most effect?",
+    "answer": "Behind the queen to threaten mate.",
+    "trap": "Back to the first rank to keep it near the king.",
+    "feedback": "Black has no h-pawn. A rook behind the queen gives her the protection she needs to reach h7, forcing Black to address the threat."
+  },
+  "0Zuz6": {
+    "title": "Close the bishop's exits",
+    "goal": "Use the space your pawns control to trap the bishop on e6.",
+    "why": [
+      "The pawn attacks the bishop from f5. Your e4-pawn guards f5, both c4 and e4 cover d5, and the knight on d2 guards c4. Black's own pieces block the other exits.",
+      "Black checks with the other bishop. It travels from g7 to d4 and attacks your king along the diagonal through e3 and f2.",
+      "The king steps off the diagonal. Your pawns and knight still cover the trapped bishop's escape squares.",
+      "The knight attacks e4 and clears d7 for the bishop. Black needs another turn to use that escape square.",
+      "Take the bishop before it can retreat. The pawn on e6 now attacks f7 as well."
+    ],
+    "lesson": "A bishop can look active while having very few safe squares. Check both diagonals before pushing a pawn. Count squares blocked by the opponent's own pieces as well as those your pieces control.",
+    "question": "Why can White gain more than space with a pawn advance?",
+    "answer": "The bishop has no safe retreat once the pawn attacks it.",
+    "trap": "The advance opens the f-file completely for the rook.",
+    "feedback": "The pawn stays on the f-file when it advances. Its strength comes from attacking the bishop while the other white pieces cover the exits."
+  },
+  "01V4g": {
+    "title": "Use the edge to trap the queen",
+    "goal": "Attack the queen with a protected pawn and cover her routes back to the center.",
+    "why": [
+      "The pawn attacks a5 from b4, where the a3-pawn protects it. Your bishop on d3 covers b5 and a6, while the c5-pawn covers b6 and the f4-bishop covers c7.",
+      "The queen moves to b5. That square lies on the diagonal from d3 through c4.",
+      "The bishop takes the queen. Even if Black recaptures the bishop, you have traded it for a queen."
+    ],
+    "lesson": "A queen near the edge has fewer ways out. Trace each open line until you reach a blocker. Here Black's own pawns block the a-file, and White's two bishops cover different escape routes.",
+    "question": "How can White exploit the queen's position on a5?",
+    "answer": "Push a protected pawn to attack the queen and guard c5.",
+    "trap": "Recapture on a4 to recover a pawn.",
+    "feedback": "Recapturing on a4 gives Black time to move. Advancing to b4 attacks the queen while your a3-pawn protects the attacking pawn."
+  },
+  "0XUWV": {
+    "title": "A pawn blocks its own queen",
+    "goal": "Use the pawn on a4 to help trap White's queen on the edge.",
+    "why": [
+      "The b-pawn attacks a5 and guards c5. The a7-pawn protects it, and the bishop on c4 covers both b5 and a6. White's own pawns block a4 and b4.",
+      "White takes the bishop, removing a guard of a6. The queen is still on a5, and it is your turn.",
+      "The pawn takes the queen. White picked up a bishop, but you won a queen in return."
+    ],
+    "lesson": "After an enemy pawn advances, check whether it blocks a retreat. Here the move from a2 to a4 cuts off the queen below a5. Your rook on a8 guards the pawn at the other end of the file.",
+    "question": "How can Black use the crowded queenside?",
+    "answer": "Attack the queen with a pawn that also cuts off c5.",
+    "trap": "Move the bishop away from the rook immediately.",
+    "feedback": "The bishop covers two queen exits. Keeping it there long enough to attack the queen makes the bishop a worthwhile trade."
+  }
+}
+
+
+

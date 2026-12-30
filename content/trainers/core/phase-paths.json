@@ -1,0 +1,18 @@
+{
+  "middlegame": [
+    {"name":"Forcing moves","goal":"Look at checks and captures first. Follow the opponent’s reply before deciding which piece you can win.","ids":["0r7l4","0oj3U","0njYx"]},
+    {"name":"Active defense","goal":"When your king is in check, look for a block that also attacks the checking piece.","ids":["0WwQ3","0tvKj","0qe34"]},
+    {"name":"Lines and pins","goal":"Trace the line behind a piece. Ask what becomes vulnerable if that piece moves.","ids":["0EMw5","0d4en","0u8VR"]},
+    {"name":"Hidden attacks","goal":"Look behind the piece you are about to move. A rook, bishop or queen may gain a new target.","ids":["0QzKs","0VCp7","0OM6j"]},
+    {"name":"Mating nets","goal":"Count the defenders on the back rank. Work out who gets the final capture before you start the sequence.","ids":["0RSHC","0BQS5","0bc8H"]},
+    {"name":"Mixed challenge","goal":"Choose between winning material, finishing an attack and stopping a dangerous pawn. Check the opponent’s threat after each move.","ids":["0wInZ","0eeZ4","0Yl9r"]}
+  ],
+  "endgame": [
+    {"name":"King and pawn","goal":"Compare the distance to promotion with the route of the opposing king. Decide whether to run or bring your king closer.","ids":["0xVZ4","03mv2","0hL8c"]},
+    {"name":"Passed pawns","goal":"Count the turns to promotion for both sides. Look for a king move that blocks a pawn or protects its path.","ids":["0NXCn","08vmA","0jcW1"]},
+    {"name":"Simplification","goal":"Imagine the position after the last trade. Which king gets there first, and which pawns can still advance?","ids":["0CnxQ","0nwdm","0U0cT"]},
+    {"name":"Rook endings","goal":"Watch for checks from the side. Compare protecting the pawn with trading the rooks and racing.","ids":["0lLSj","0PMEr","0u23h"]},
+    {"name":"Promotion races","goal":"Count the moves left for each pawn. A check or queen trade can change which side gets the next turn to advance.","ids":["0SOAL","0mi1o","0m0Cp"]},
+    {"name":"Final challenge","goal":"Look for checks that could interrupt a promotion. Calculate a safe route for the king and a way through for the pawn.","ids":["0f1F2","0z0t2","0AEXb"]}
+  ]
+}

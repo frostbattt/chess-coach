@@ -1,0 +1,50 @@
+{
+  "0oCl4": {
+    "title": "A crowded center",
+    "hint": "Which pieces could get in the way of a rook on an open file?",
+    "why": [
+      "The check gives White time to move the attacked rook from a1 to d1 after the king retreats. The knight on d7 also blocks a black rook on d8 from protecting the knight on d4.",
+      "White saves the rook from the bishop and attacks the knight on d4. Black can answer with Rd8, so when the knight jumps away with check, the two rooks face each other."
+    ]
+  },
+  "0kSqr": {
+    "title": "One step from promotion",
+    "hint": "Look at both kings and the pawn on a7. Who will have time to give the next check?",
+    "why": [
+      "Black gives up a rook for the bishop to draw the f2 pawn away from the king. After White recaptures in the engine line, Black can immediately check on b1 along the same rank as the rook on h1.",
+      "The check draws the king to g2, and Black can still take the bishop. The difference is that after White checks on f8 and recaptures on e3, the king is already off the first rank."
+    ]
+  },
+  "09d1B": {
+    "title": "Shelter for the king",
+    "hint": "Trace the diagonal from the bishop on b7. Which pawn near the white king is in danger?",
+    "why": [
+      "The pawn cuts off the queen and bishop on the diagonal to g2. White can leave the queen on e3 for now, where it also guards d3.",
+      "The queen protects g2 and keeps the pawns around the king in place. Black can push the f-pawn to f4 and make the queen move again."
+    ]
+  },
+  "0jXDv": {
+    "title": "A race on the kingside",
+    "hint": "Count the pawn moves needed to reach promotion after an exchange. How quickly can White bring a piece back?",
+    "why": [
+      "After White takes on h4, Black recaptures with the g-pawn. That leaves a passed pawn with no white pawn in its way, and it can reach h3 while White brings the bishop back.",
+      "The rook checks and can then attack the knight from c7. White gets to block the check with the bishop on e4 and bring it to d3 before Black starts the pawn race."
+    ]
+  },
+  "0OTCK": {
+    "title": "Two exposed kings",
+    "hint": "Look for checks against White as well as threats near the black king.",
+    "why": [
+      "Trading queens removes the danger of a check on f2. After Black recaptures with the rook, White can swing the rook to h5 and attack g5.",
+      "White develops the bishop and keeps the queen near the black king. The price is a series of checks starting with Black taking the pawn on f2."
+    ]
+  },
+  "0ZjNU": {
+    "title": "An exposed king and three queenside pawns",
+    "hint": "Look at what the queen can attack after Black replies. Which pawns are closest to promotion?",
+    "why": [
+      "The queen checks along the diagonal to c1 and attacks b4 at the same time. When the rook blocks on d2, White can take the b-pawn and attack the pawn on a3.",
+      "White can keep checking as the king moves from c1 to d2 and then e3. Black can eventually block on d3 with the rook, with both advanced pawns still on the board."
+    ]
+  }
+}

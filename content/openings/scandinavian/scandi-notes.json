@@ -1,0 +1,22 @@
+{
+  "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 e4": "White takes central space, controls d5 and opens the diagonal for the bishop on f1.",
+  "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1 d5": "Black challenges the e4 pawn immediately and opens the diagonal for the bishop on c8.",
+  "rnbqkbnr/ppp1pppp/8/3p4/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2 exd5": "White captures the attacking pawn. Black must decide how to recover the pawn on d5.",
+  "rnbqkbnr/ppp1pppp/8/3P4/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 2 Qxd5": "The queen wins back the pawn, but White can bring out a knight with an attack on the queen.",
+  "rnb1kbnr/ppp1pppp/8/3q4/8/8/PPPP1PPP/RNBQKBNR w KQkq - 0 3 Nc3": "White develops the knight and attacks the queen at the same time. Black has to spend another move on the queen to keep it safe.",
+  "rnb1kbnr/ppp1pppp/8/3q4/8/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 3 Qa5": "The queen escapes along the fifth rank. Look down the diagonal from a5 to the white king and notice the knight on c3 and pawn on d2 in the way.",
+  "rnb1kbnr/ppp1pppp/8/q7/8/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 4 d4": "White takes central space and frees the bishop on c1. Moving the pawn leaves the knight on c3 pinned to the king by the queen on a5.",
+  "rnb1kbnr/ppp1pppp/8/q7/3P4/2N5/PPP2PPP/R1BQKBNR b KQkq - 0 4 Nf6": "The knight controls e4 and d5. Moving it from g8 brings Black a step closer to castling.",
+  "rnb1kb1r/ppp1pppp/5n2/q7/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 1 5 Nf3": "White brings out the knight to support d4 and help control e5.",
+  "rnb1kb1r/ppp1pppp/5n2/q7/3P4/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 2 5 Bf5": "Black develops the bishop while its diagonal is clear. The bishop and knight now both control e4.",
+  "rnb1kbnr/ppp1pppp/8/3q4/8/2N5/PPPP1PPP/R1BQKBNR b KQkq - 1 3 Qd6": "The queen steps out of the knight’s reach and still watches d5. A white knight on b5 would attack her again.",
+  "rnb1kbnr/ppp1pppp/3q4/8/8/2N5/PPPP1PPP/R1BQKBNR w KQkq - 2 4 d4": "White claims space and opens a path for the bishop on c1. The white queen protects the pawn on d4 from the black queen.",
+  "rnb1kbnr/ppp1pppp/3q4/8/3P4/2N5/PPP2PPP/R1BQKBNR b KQkq - 0 4 Nf6": "The knight joins the queen in controlling d5. It also controls e4.",
+  "rnb1kb1r/ppp1pppp/3q1n2/8/3P4/2N5/PPP2PPP/R1BQKBNR w KQkq - 1 5 Nf3": "The knight adds a defender to d4 and helps the pawn control e5.",
+  "rnb1kb1r/ppp1pppp/3q1n2/8/3P4/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 2 5 a6": "Black guards b5 with a pawn. This makes it risky for the knight on c3 to jump there and attack the queen on d6.",
+  "rnbqkbnr/ppp1pppp/8/3P4/8/8/PPPP1PPP/RNBQKBNR b KQkq - 0 2 Nf6": "Black develops a knight and attacks the pawn on d5, keeping the queen at home.",
+  "rnbqkb1r/ppp1pppp/5n2/3P4/8/8/PPPP1PPP/RNBQKBNR w KQkq - 1 3 d4": "White lets Black recover the extra pawn in exchange for time to occupy the center and free the bishop on c1.",
+  "rnbqkb1r/ppp1pppp/5n2/3P4/3P4/8/PPP2PPP/RNBQKBNR b KQkq - 0 3 Nxd5": "The knight wins back the pawn and controls c3 and e3. The queen protects it along the d-file.",
+  "rnbqkb1r/ppp1pppp/8/3n4/3P4/8/PPP2PPP/RNBQKBNR w KQkq - 0 4 c4": "White attacks the knight and gains space with two pawns side by side. Both pawns control squares on the fifth rank.",
+  "rnbqkb1r/ppp1pppp/8/3n4/2PP4/8/PP3PPP/RNBQKBNR b KQkq - 0 4 Nb4": "The knight escapes the pawn attack and eyes c2. A knight on c2 would attack both the king and rook, but the white queen guards that square."
+}

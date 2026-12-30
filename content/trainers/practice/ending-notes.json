@@ -1,0 +1,132 @@
+{
+  "03mv2": {
+    "title": "Keep the pawn in reach",
+    "goal": "Escape the pawn check and stay close enough to capture on g5.",
+    "why": [
+      "The pawn attacks f4. On f5 the white king is safe and attacks g5 while still guarding its own pawn on g4.",
+      "The black king steps back to h3. It still attacks g4 but can no longer protect g5.",
+      "White takes the last black pawn. The king now stands directly in front of its own pawn, protecting it."
+    ]
+  },
+  "0hL8c": {
+    "title": "Step onto a guarded square",
+    "goal": "Find a safe answer to the pawn check that also attacks the checking pawn.",
+    "why": [
+      "Black steps off the pawn’s attack. The black pawn on c4 guards d3, so the white king cannot follow onto that square.",
+      "White moves to c5 and attacks c4. From there the king is two ranks away from its own pawn on c3.",
+      "Black takes the undefended pawn on c3. The king now protects c4 and clears the white pawn from its path."
+    ]
+  },
+  "08vmA": {
+    "title": "Escort the c-pawn",
+    "goal": "Use the king to protect the pawn as it approaches c1.",
+    "why": [
+      "The black king protects c3 and c2 from d3. The pawn can advance without losing its escort.",
+      "White occupies c1, the square where the black pawn wants to promote.",
+      "Black pushes to c2. The white king is next to the pawn but cannot capture it because the black king guards it.",
+      "The white king steps to b2. It still attacks c2 and controls c1.",
+      "From d2 the black king protects both the pawn on c2 and its promotion square on c1. Notice that White still controls c1 for now."
+    ]
+  },
+  "0jcW1": {
+    "title": "Make room for a queen",
+    "goal": "Keep the g-pawn protected and bring the king close enough to guard g8.",
+    "why": [
+      "White pushes to g5, where the king on h6 can protect the pawn.",
+      "Black pushes the d-pawn. It needs three more moves to reach d1.",
+      "The white pawn reaches g6 beside its king. It now needs only two moves to promote.",
+      "Black approaches on f6. The white king on h6 prevents the black king from capturing on g6.",
+      "White pushes to g7, still protected by the king. The pawn now attacks f8 and h8.",
+      "The black king reaches f7 and controls g8. White needs a way to challenge that control.",
+      "The white king steps to h7. It guards both g7 and g8, so a new queen on g8 would be protected."
+    ]
+  },
+  "0CnxQ": {
+    "title": "Bring the king to f4’s defense",
+    "goal": "Trade bishops and protect the f-pawn with the king.",
+    "why": [
+      "White takes the bishop on f5. The black king can recapture, so look at which white pawn it will attack next.",
+      "Black takes the bishop and attacks f4. With both bishops gone, the kings must do the defending.",
+      "White steps to e3 to guard f4. The black king cannot take the pawn without moving next to the white king."
+    ]
+  },
+  "0nwdm": {
+    "title": "Clear a path on the b-file",
+    "goal": "Draw the white c-pawn away from the queenside before pushing the b-pawn.",
+    "why": [
+      "Black exchanges bishops on d5. Notice that the white pawn on c4 can recapture there.",
+      "White takes back with the c-pawn. It no longer attacks b5, and the black king on d6 blocks its advance.",
+      "Black pushes the b-pawn to b5. No white pawn remains on the a-, b- or c-file to stand in its way."
+    ]
+  },
+  "0PMEr": {
+    "title": "Trade rooks and run",
+    "goal": "Answer check with a rook trade, then count the steps to b8.",
+    "why": [
+      "White takes the checking rook and gives check along the e-file. The black king is right beside the white rook.",
+      "Black recaptures on e4. Both rooks are gone, and the white b-pawn now has a clear path.",
+      "White advances to b4. The black king is far away on e4 and no black pawn can challenge the b-pawn.",
+      "Black pushes to e5. The black king on e4 now stands directly in front of its own pawn.",
+      "White reaches b5, three steps from b8. Black still needs to move the king aside and make four pawn moves to promote."
+    ]
+  },
+  "0u23h": {
+    "title": "Protect the corner square",
+    "goal": "Advance the h-pawn against the rook and use the king to guard h1.",
+    "why": [
+      "Black advances to h3 under the protection of the king on g3. Only two steps remain to h1.",
+      "The white rook moves to f5. From there it can swing across to the h-file.",
+      "The pawn reaches h2. The black king guards it, but from g3 the king still cannot protect h1.",
+      "The white rook moves behind the pawn and attacks it down the h-file. The king on g3 keeps h2 safe.",
+      "The king steps to g2, covering h2 and h1. If the rook captures a new queen on h1, the king can take the rook."
+    ]
+  },
+  "0f1F2": {
+    "title": "Dodge the knight checks",
+    "goal": "Escape two checks while keeping the king near c8.",
+    "why": [
+      "The king steps out of check to d7. It attacks the knight on e8 and protects the pawn on c7.",
+      "The knight escapes to f6 with another check. White must answer it before pushing the pawn.",
+      "White moves to d8, where the king protects c8. The black king on b7 also controls c8, so that protection matters.",
+      "Black captures the pawn on b6. From b6 the king no longer controls the promotion square on c8.",
+      "White promotes on c8. The new queen stands beside its king, and the knight on f6 cannot capture it."
+    ]
+  },
+  "0z0t2": {
+    "title": "Promote beside the king",
+    "goal": "Keep control of d8 even when the bishop checks.",
+    "why": [
+      "The white king moves to e7. It protects the pawn on d7 and the promotion square on d8.",
+      "The bishop checks from d6 along the diagonal to e7. White must move the king before the pawn can advance.",
+      "The king escapes to e8 and still guards d8. The black king on c7 cannot safely capture a queen there.",
+      "Black advances to h3. That pawn still needs two moves to promote, while White needs just one.",
+      "White promotes with check. The new queen attacks the black king on c7 diagonally and is protected by the king on e8."
+    ]
+  },
+  "0AEXb": {
+    "title": "Promote with a capture",
+    "goal": "Use a rook check to lure a white piece onto the pawn’s capture square.",
+    "why": [
+      "The black rook checks along the first rank from d1. The pawn on e2 protects the rook and is ready to capture on d1.",
+      "The white rook takes the checking rook. It now occupies the square the black pawn attacks.",
+      "The pawn captures the rook and becomes a queen. The queen checks along the first rank, and White’s own pawns block the king’s escape to f2, g2 and h2. Checkmate."
+    ]
+  },
+  "0m0Cp": {
+    "title": "Block check and trade queens",
+    "goal": "Escape check by offering a queen trade. Then compare the distances to a8 and g1.",
+    "why": [
+      "White blocks the diagonal from c3 to a5 and gives check along the fourth rank. The king on a5 protects the queen on b4.",
+      "Black takes the white queen and gives check from b4, right next to the white king.",
+      "White recaptures. Both queens are gone and the king has cleared a5 for the white pawn.",
+      "Black advances to g5. Both pawns now need four steps to promote, and White moves next.",
+      "White pushes to a5. The white king on b4 guards the pawn, which needs three more moves to reach a8.",
+      "Black moves the king to h3 instead of advancing the pawn. The g-pawn still needs four moves.",
+      "White reaches a6. Only a7 and a8 remain on the way to promotion.",
+      "Black pushes to g4. The g-pawn needs three more steps to reach g1.",
+      "White reaches a7. The black king on h3 is too far away to guard a8.",
+      "Black advances to g3. The pawn is two steps from promotion, and White can promote immediately.",
+      "White makes a queen on a8. The new queen already controls g2 along the long diagonal, directly in front of the black pawn."
+    ]
+  }
+}

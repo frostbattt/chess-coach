@@ -1,0 +1,13 @@
+Chess Coach board sounds
+
+Source supplied by the user: freesound_community-chess-pieces-60890.mp3
+SHA-256 624503520e0b47724ae261b16a607e2fe95869712fc218ffd039adf755a1f1d6
+No redistribution license was supplied. Verify rights before publishing.
+
+Decoded locally in Edge. WAV files are mono 44.1 kHz 16-bit PCM.
+Move excerpts start at 1.190, 8.164 and 16.352 seconds, each 250 ms long.
+Capture cues layer a quieter strike from 2.616, 14.520 or 12.247 seconds
+with the matching move delayed by 73, 84 or 95 ms.
+Each strike includes about 5 ms of lead-in and fades to zero.
+First 100 ms RMS matched at 0.038 before layering. Maximum absolute
+sample across final clips measured below 0.462 of full scale.

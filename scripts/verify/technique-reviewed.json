@@ -1,0 +1,9 @@
+{
+  "data/sources/technique.csv": "399ca2e9910f70fb6f229d078928bb4105c5e9bf188114c210afe37c5e568449",
+  "data/evaluations/technique-evals.json": "23721a181d1e43c00646134d2dd54b727bea78f854f4b41c584500c9c161faac",
+  "content/trainers/technique/end.json": "a7bb166ffe3e187f26c50a83f6201579484b586a2520485701fa3181b70fcaa7",
+  "content/trainers/technique/middle.json": "c1a79e4afd7c39c825b6bf914b4f9adea9d4e91d578c54aea7c8c9200bfedc9a",
+  "content/trainers/technique/paths.json": "da80d30361c2cbd67a104f45dfa553891fdfd3315d2bc46b02fb459c3c694756",
+  "content/trainers/technique/positions.json": "a55165d4cec70f58bef53aae83f53f24a1b145687814b82a7bca47e32ecb9d8e",
+  "content/trainers/technique/tablebase.json": "e04a1c5f5e79ead9abc74034d3bf82b5fd25f1f78e1f2c67c0425ad859a8671d"
+}

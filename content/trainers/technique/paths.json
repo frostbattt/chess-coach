@@ -1,0 +1,10 @@
+{
+ "middlegame":[
+  {"name":"Rook activity","goal":"Decide which file leads to the king. Look for an open route for a second attacker, even if your first move gives no check.","ids":["05ya7","0E0b2","0M6ky"]},
+  {"name":"Pawn space","goal":"Before pushing a pawn, map the escape squares of the piece it will attack. Find out which exits your other pieces already cover.","ids":["0Zuz6","01V4g","0XUWV"]}
+ ],
+ "endgame":[
+  {"name":"Active defense","goal":"Decide whether the king can approach the passed pawn or the rook needs to give checks from a distance. After each check, look for a second target.","ids":["0julM","0HADi","0RwoN"]},
+  {"name":"Rook placement","goal":"Find a job for the rook while the king escorts a pawn. Can it screen a check, lure a defender away or stop the other pawn?","ids":["0L2xO","0KFE3","0HwEu"]}
+ ]
+}

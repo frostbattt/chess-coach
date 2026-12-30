@@ -1,0 +1,23 @@
+[Event "rated blitz game"]
+[Site "https://lichess.org/game/lUevCD37"]
+[Date "2022.12.20"]
+[Round "-"]
+[White "Renmay"]
+[Black "XZT"]
+[Result "0-1"]
+[GameId "lUevCD37"]
+[UTCDate "2022.12.20"]
+[UTCTime "15:00:34"]
+[WhiteElo "2101"]
+[BlackElo "1970"]
+[WhiteRatingDiff "-10"]
+[BlackRatingDiff "+9"]
+[Variant "Standard"]
+[TimeControl "300+0"]
+[ECO "A09"]
+[Opening "Réti Opening"]
+[Termination "Normal"]
+
+1. Nf3 d5 2. c4 Bg4 3. Ne5 Qc8 4. Nxg4 Qxg4 5. Qb3 Qxc4 6. Qxb7 Qxc1# 0-1
+
+

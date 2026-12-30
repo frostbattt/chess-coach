@@ -1,0 +1,9 @@
+{
+  "name":"Chess Coach", "short_name":"Chess Coach",
+  "display":"standalone", "start_url":"/", "scope":"/",
+  "theme_color":"#184e3d", "background_color":"#184e3d",
+  "icons":[
+    {"src":"/icon-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"/icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}

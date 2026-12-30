@@ -1,0 +1,122 @@
+{
+  "0njYx": {
+    "title": "Fork the king and queen",
+    "goal": "Use a knight check to win back the queen.",
+    "why": [
+      "The knight takes the bishop and checks the king on g1. From e2 it also attacks the queen on d4.",
+      "White moves the king out of check. The queen is still within the knight’s reach.",
+      "The knight takes the queen on d4. The check gave Black time to make this second capture."
+    ]
+  },
+  "0wInZ": {
+    "title": "Find the fork as White",
+    "goal": "Answer the loss of a bishop with a forcing move.",
+    "why": [
+      "The knight captures a bishop with check. Its new square d6 also puts the black queen on c4 under attack.",
+      "The king steps off the knight’s attack. The queen is still exposed.",
+      "The knight takes the queen before she can escape. Notice how the knight used the check to gain a turn."
+    ]
+  },
+  "0WwQ3": {
+    "title": "Block a check with tempo",
+    "goal": "Block the queen’s check and attack her at the same time.",
+    "why": [
+      "The rook steps between the queen and king. It attacks the queen on c7 while the black king guards d7.",
+      "White takes the blocking rook with check. The queen is now next to the king.",
+      "The king captures the queen on d7 safely. Black has given up a rook to remove a queen."
+    ]
+  },
+  "0tvKj": {
+    "title": "Defend with a bishop",
+    "goal": "Use a bishop to interrupt a diagonal check.",
+    "why": [
+      "The bishop blocks the line from e4 through d3 and c2 to b1. It also attacks the checking queen.",
+      "The queen takes the bishop, giving check again. On c2 it is within reach of the white king.",
+      "The king takes the queen safely. The blocking bishop drew the queen onto a square the king could use."
+    ]
+  },
+  "0RSHC": {
+    "title": "Two rooks on one file",
+    "goal": "Checkmate in two moves using the open route down the e-file.",
+    "why": [
+      "The front rook captures on e1 with check. The other rook stays behind it on the same file.",
+      "White takes the checking rook. The queen now sits on the same file as Black’s remaining rook.",
+      "The second rook takes the queen with check. The white king is trapped on the back rank with no legal reply."
+    ]
+  },
+  "0bc8H": {
+    "title": "Remove two defenders",
+    "goal": "Deliver checkmate in three moves. Count the heavy pieces on the e-file.",
+    "why": [
+      "The front rook takes the white rook on e1 with check. The queen and the other rook are lined up behind it.",
+      "The bishop takes the checking rook. It now stands on the square Black wants to use.",
+      "The queen takes the bishop with check and clears the e-file for the last rook.",
+      "White’s queen captures the checking queen. The queen now stands on e1 in the path of the last rook.",
+      "The rook takes the queen on e1 with checkmate. The king cannot escape, capture or block."
+    ]
+  },
+  "0xVZ4": {
+    "title": "Run the passed pawn",
+    "goal": "Advance the b-pawn before the enemy king catches it.",
+    "why": [
+      "The pawn advances toward b8. Black’s king is several files away, so every turn counts.",
+      "The black king comes closer to the b-file. White needs to keep the race moving.",
+      "The pawn reaches b5, protected by its king on a6. The enemy king cannot reach it on the next move."
+    ]
+  },
+  "0NXCn": {
+    "title": "Stop a dangerous pawn",
+    "goal": "Catch the d-pawn and bring your king toward the remaining pawns.",
+    "why": [
+      "The king steps beside the passed pawn and controls d7. Now it can meet the next advance.",
+      "The pawn reaches d7, one step from promotion. The black king is in range.",
+      "The king captures the pawn before it can promote. The immediate danger is gone.",
+      "White takes the c-pawn, leaving one pawn on each side.",
+      "The king moves toward the g-file. From e6 it is closer to the remaining pawns than the white king on c5."
+    ]
+  },
+  "0lLSj": {
+    "title": "Escape the rook check",
+    "goal": "Get out of check and turn the g-pawn into a queen.",
+    "why": [
+      "The king steps off the sixth rank and guards g8. This prepares a protected promotion.",
+      "The rook moves down the e-file. It does not check the white king or occupy the promotion square.",
+      "The pawn becomes a queen on g8. The king on f7 protects the new queen."
+    ]
+  },
+  "0U0cT": {
+    "title": "Trade into a pawn race",
+    "goal": "Exchange rooks and support the advanced g-pawn.",
+    "why": [
+      "The rook takes White’s rook with check. This offers a trade that removes White’s long-range defender.",
+      "The king takes back on e4. Both rooks are gone, so the pawns must be stopped by the king or other pawns.",
+      "The h-pawn now protects the pawn on g3. The white g-pawn on g2 blocks it, so keeping the two black pawns together matters."
+    ]
+  },
+  "0SOAL": {
+    "title": "Trade queens before promoting",
+    "goal": "Escape check and clear the way for the a-pawn.",
+    "why": [
+      "The queen blocks the diagonal to b7 and attacks the black queen on e4. The white king protects the blocking square.",
+      "Black takes the queen on c6 and checks again. The black queen is now next to White’s king.",
+      "The king takes the black queen. White still has a pawn one step from a8.",
+      "The black king still guards g3. White can promote first.",
+      "The pawn becomes a queen on a8. White has regained a queen while Black has only a king and pawn."
+    ]
+  },
+  "0mi1o": {
+    "title": "Win a race with check",
+    "goal": "Escape check, then race to the last rank. Watch which king the new queen attacks.",
+    "why": [
+      "The king steps off the f-pawn’s attack. From g6 it can protect the h-pawn when it reaches h5.",
+      "The black pawn advances to f5. Both sides are racing toward promotion.",
+      "White pushes to h5, where the king on g6 protects the pawn.",
+      "Black advances again. The f-pawn needs three more moves to reach f1.",
+      "The pawn reaches h6, still beside its king. White is now two steps from promotion.",
+      "Black reaches f3. Both passed pawns are now two steps from promotion and White moves first.",
+      "The pawn reaches h7, one move from becoming a queen.",
+      "Black reaches f2 and threatens to promote on the next move.",
+      "The new queen checks the king on e5 along the h8–e5 diagonal. Black must answer that check before promoting."
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Build a firm center",
+    "eco": "C45",
+    "name": "Scotch Game: Classical Variation, Blackburne Attack",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Bc5 5. Be3 Qf6 6. c3 Nge7 7. Qd2",
+    "plan": "Count the attackers and defenders of the knight on d4. Use the bishop and c-pawn to help the queen hold that square."
+  },
+  {
+    "title": "Drive the knight back",
+    "eco": "C45",
+    "name": "Scotch Game: Mieses Variation",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. d4 exd4 4. Nxd4 Nf6 5. Nxc6 bxc6 6. e5",
+    "plan": "Exchange knights on c6, then push the threatened e-pawn forward to attack the knight on f6."
+  }
+]

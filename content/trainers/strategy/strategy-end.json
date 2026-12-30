@@ -1,0 +1,92 @@
+{
+  "09iFa": {
+    "title": "Walk across the sixth rank",
+    "goal": "Win the a-pawn and keep Black on the back rank as you approach g6.",
+    "why": [
+      "Taking the pawn leaves Black with just one legal move. Your king covers a7 and b7.",
+      "Black must step to b8 because the g-pawn is blocked.",
+      "Face the black king across b7. Black must move sideways first.",
+      "Black heads toward the g-pawns along the back rank.",
+      "Match Black on the c-file to keep b7, c7 and d7 out of reach.",
+      "Black keeps moving toward the kingside but still cannot come down a rank.",
+      "Take the opposition again on the d-file. Your king is closer to g6 and Black still has to step aside."
+    ],
+    "lesson": "Kings facing each other with one square between them are in opposition. When neither side can move a pawn, the king that moves first must give way. You can repeat this pattern to travel across the board.",
+    "question": "How can White reach the blocked g-pawns first?",
+    "answer": "Keep Black on the back rank while crossing.",
+    "trap": "Take the shortest diagonal through the center.",
+    "feedback": "A diagonal shortcut gives Black room to come down. Staying on the sixth rank shuts off the squares directly in front of Black."
+  },
+  "0jYpY": {
+    "title": "Make the guard leave",
+    "goal": "Force White away from b3 while keeping b4 safe.",
+    "why": [
+      "From c3 your king attacks b3 and guards b4. White can only move to the fifth rank.",
+      "White stays close to your pawn but can no longer protect b3.",
+      "Take the blocker. Your king now leads the b-pawn toward b1 and still protects it."
+    ],
+    "lesson": "When two pawns block each other, look for a square where your king attacks theirs and protects yours. If the other king must leave its post, you win the pawn.",
+    "question": "What should Black achieve before taking the pawn?",
+    "answer": "Attack the blocker while guarding Black’s pawn.",
+    "trap": "Circle behind White’s king to cut off its retreat.",
+    "feedback": "White has no pawn move to spare. Allowing the king to retreat helps Black because both exits leave b3 undefended."
+  },
+  "0DtPK": {
+    "title": "Stop one passer and save another",
+    "goal": "Stop the b-pawn from promoting and get back in time to defend d4.",
+    "why": [
+      "Remove the pawn one step from promotion. Your king can still return to the center.",
+      "Black attacks d4 immediately, giving your king just one move to defend it.",
+      "Reach c3 to guard d4 from the side.",
+      "Black blocks the d-pawn and keeps attacking it.",
+      "Stand behind d4 to defend it and cover c4 and e4. Black’s only king moves now lead back to the sixth rank."
+    ],
+    "lesson": "Count the steps to your next job before sending your king after a pawn. A diagonal step can bring the king back to the center in time to protect a second target.",
+    "question": "Which threat sets White’s timetable?",
+    "answer": "Stop the b-pawn first, then protect the d-pawn.",
+    "trap": "Start a promotion race with the d-pawn.",
+    "feedback": "Black is one step from promotion. White needs four pawn moves, but the white king can remove the threat immediately."
+  },
+  "05EX9": {
+    "title": "Keep the corner out of reach",
+    "goal": "Clear the a-file and block the black king’s route to a8.",
+    "why": [
+      "Take the pawn blocking yours. Now your king needs to get out of the pawn’s way.",
+      "Black moves diagonally toward a8, aiming to get in front of the pawn.",
+      "From b6 your king frees the a-file and denies Black c5, c6 and c7. Black must give way."
+    ],
+    "lesson": "A rook pawn runs along the a-file or h-file. A defending king that reaches its promotion corner can often draw because there is no space to go around it. Use your king on the neighboring file to keep the defender out.",
+    "question": "Where will White’s king be most useful after clearing the blocker?",
+    "answer": "Beside the pawn’s path, cutting off the defender.",
+    "trap": "Directly on the pawn’s path, leading it to the corner.",
+    "feedback": "The b-file lets White cover the approaches from the center while leaving the a-file clear for the pawn."
+  },
+  "0U5gJ": {
+    "title": "Use the edge to win a pawn",
+    "goal": "Escape check while keeping g5 safe and attacking g6.",
+    "why": [
+      "From f6 your king guards g5 and attacks g6. Your pawn covers h6, so Black has to retreat.",
+      "Black attacks g5 from below but has lost contact with g6.",
+      "Take g6. Your king still protects g5 and now stands ahead of the pawn."
+    ],
+    "lesson": "A king on the edge has fewer escape squares. Count which squares your pawn controls before moving your king. Together they can force the defending king away from its pawn.",
+    "question": "How can White use Black’s limited space?",
+    "answer": "Keep both pawns within the white king’s reach.",
+    "trap": "Retreat behind the white pawn to guard it.",
+    "feedback": "From f4 the king guards g5 but is too far away to take g6 after Black retreats. From f6 the king guards g5 and can take g6 on the next move."
+  },
+  "0t5Y2": {
+    "title": "Escort the pawn through checks",
+    "goal": "Escape the rook checks while guarding both a7 and a8.",
+    "why": [
+      "Step beside the promotion square. Your king protects a7 even though the rook now attacks it.",
+      "Black checks along the eighth rank and covers a8.",
+      "On b7 your king still guards a7 and a8. The rook cannot take a promoted piece on a8 without allowing your king to take it back."
+    ],
+    "lesson": "When a pawn is one step from promotion, look for king squares that protect both the pawn and its destination. Against side checks, you can often switch between two such squares without leaving the pawn exposed.",
+    "question": "What matters most as White escapes check?",
+    "answer": "Stay close enough to protect the pawn and its destination.",
+    "trap": "Move toward the checking rook to chase it away.",
+    "feedback": "The rook is far away and already attacks along the pawn’s rank. Moving toward it leaves the a-pawn unguarded."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "content/openings/scotch/scotch-lines.json": "3ebabf8be144bcc4595f833ded9c067ac7e0d1f83c2e54d69a9120557dff07c7",
+  "content/openings/scotch/scotch-notes.json": "93e6e67d14163f0babe4438ce61c6721cdc175eb0bf8040f4ce1f61e9e56b0fd",
+  "content/openings/scandinavian/scandi-lines.json": "3c61008d44e9572c4a127a5eb0fdfe399725567716d459f3d7d03b7023b974e0",
+  "content/openings/scandinavian/scandi-notes.json": "4dc07c51d795b410f43df84ac80502bc1bdc41fc6b328472bc1a57eb10ae5493",
+  "content/openings/italian/piano-lines.json": "2b0923158b22dd0a6c01d62a35a330b1470d346701d5caf396a6e7f0f52a313f",
+  "content/openings/italian/piano-notes.json": "7f6e9519f78fd6efd203de6a61f8ffe194c6854f013af399c191085d0e62ce5f",
+  "content/openings/caro-kann/classical-lines.json": "c010fbeea6001f3a80c621cf4ec69802ae073cb530a8e6279f17f482c95ae36c",
+  "content/openings/caro-kann/classical-notes.json": "70afa1eda83ea19224be04458b29f3aafd8d25d2323c0f5bb91a21b7b8afad0e",
+  "content/openings/sicilian/dragon-lines.json": "c29cea4d518f7ff434546f15eb25631e1b4a165dd7dda6cd3690c1c5e8a627c3",
+  "content/openings/sicilian/dragon-notes.json": "05a850cb5510c527ff18c4e6cbf2d7ddd7c50347209c9e680dd9162742fa1431",
+  "content/openings/french/advance-lines.json": "6fc6415d3b54f7d17bd9e9792e1873b5a73911e103d03f5d2cc7548bb1b0574c",
+  "content/openings/french/advance-notes.json": "a385ebec1c1bfa16b89fc03b99d3ac7c11ca251380fbc61c3f3d3ecc6aeab0d6",
+  "content/openings/queens-gambit/slav-lines.json": "ac9bf39855309d4514cb7ce7083f6aa92f476e61a4942cb72ef6a82b7e2b35b2",
+  "content/openings/queens-gambit/slav-notes.json": "4c08ddea82425580120f53442fe10eb56347f1429a821ba239ce7cbc5499add4",
+  "content/decisions/positions.json": "bdee5e78453b4c8d5b4766bc268933ca720f61a6b7485160035d4e697e30a648",
+  "content/decisions/notes.json": "d8253ef886da6396e645361bf91ed7e882fc8276641b13885779a22f787ac245",
+  "data/evaluations/decision-scores.json": "bdcef503af4912c59d2618c16461bf9ccbf215ad0308993cc311c2449baf6019",
+  "data/evaluations/branches-evals.json": "c4963abea65bad26685522219789122ed414aa8de16c1b15c5e3e057845e4712"
+}

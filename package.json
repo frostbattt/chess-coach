@@ -1,0 +1,36 @@
+{
+  "name": "chess-coach",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node scripts/pipeline.cjs verify --full",
+    "dev": "vite",
+    "build": "node scripts/pipeline.cjs build",
+    "start": "node serve.cjs",
+    "qa": "node scripts/qa.cjs",
+    "find": "node scripts/find.cjs",
+    "verify-content": "node scripts/pipeline.cjs verify",
+    "check": "node scripts/pipeline.cjs check",
+    "release": "node scripts/pipeline.cjs release",
+    "add-opening": "node scripts/content/author.cjs opening",
+    "add-puzzles": "node scripts/content/author.cjs puzzles",
+    "brief": "node scripts/brief.cjs",
+    "test-tools": "node tests/automation.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "chess.js": "^1.4.0",
+    "lucide-react": "^1.96.0",
+    "playwright": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "stockfish": "^19.0.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

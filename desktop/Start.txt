@@ -1,0 +1,9 @@
+Chess Coach for 64-bit Windows
+
+Extract the complete folder, then open Chess Coach.exe. Keep app, runtimes and the DLLs beside it. Windows needs .NET Framework 4.8 and Microsoft Edge WebView2 Runtime. If the runtime is missing, use the x64 Evergreen Standalone Installer from https://developer.microsoft.com/microsoft-edge/webview2/ before going offline.
+
+The board, lessons, sounds, free play and Stockfish game review run locally. Only external source links need the internet. This build is unsigned.
+
+Progress is saved in the current Windows user's Local AppData under Chess Coach. To bring over previous training, export from the original app via Progress, Settings & backup, Export progress. Use Import as new player in this app. Keep the backup private. This copies progress once and leaves the original intact. Profiles on one Windows login are switchable by anyone with access to that login.
+
+Keep the full ZIP together when sharing. The ZIP does not include player data. Do not send your backup file. Stockfish is an independent program using the UCI protocol. Its license and corresponding source are included. Other software credits are in app/notices.txt and licenses.

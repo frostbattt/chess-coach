@@ -1,0 +1,112 @@
+{
+  "0r7l4": {
+    "title": "Take the checking rook",
+    "goal": "Check whether the black rook has any protection on h2.",
+    "why": [
+      "The white king can take the rook. No black piece attacks h2, so the king is safe there.",
+      "Black takes the rook on e3. The black queen has landed directly in front of the white queen.",
+      "White takes the queen on e3. Count the exchange from the first check. Black lost a rook and queen for a pawn and rook."
+    ]
+  },
+  "0qe34": {
+    "title": "Block with a threat",
+    "goal": "Stop the diagonal check and attack the queen at the same time.",
+    "why": [
+      "The bishop blocks the line from g4 to e2. From f3 it attacks the queen, and the white king guards it.",
+      "Black takes the bishop with check. Look along the diagonal from the black bishop on c6. The white knight on d5 blocks its path to f3.",
+      "The king can safely take the queen on f3. The knight on d5 still blocks the distant bishop."
+    ]
+  },
+  "0EMw5": {
+    "title": "Turn a check around",
+    "goal": "Find a square where the bishop can shield the king and threaten the checking piece.",
+    "why": [
+      "The bishop steps onto the diagonal from c5 to g1. It blocks the check on d4 and attacks the black queen on c5.",
+      "The black bishop retreats from h4 to f6. The queen remains on c5, one diagonal step from the white bishop.",
+      "White takes the queen on c5. The bishop that protected the king has made the winning capture."
+    ]
+  },
+  "0oj3U": {
+    "title": "See both diagonals",
+    "goal": "Give check with a bishop that can also reach the corner rook.",
+    "why": [
+      "The bishop takes the pawn on c3. It checks the king along d2 and attacks the rook on a1 through the empty b2 square.",
+      "The king steps to e2 to escape the check. The rook is still on the other diagonal.",
+      "Black takes the rook on a1. The check gave White no time to move the rook away."
+    ]
+  },
+  "0d4en": {
+    "title": "Pin the queen",
+    "goal": "Line up the bishop, black queen and black king on one diagonal.",
+    "why": [
+      "The bishop attacks the queen on e6. Behind it lie d7 and the king on c8. The pawn on g4 protects the bishop.",
+      "The king leaves the diagonal and breaks the pin. The queen still sits next to the bishop on e6.",
+      "The bishop takes the queen. Moving the king broke the pin but used the turn Black needed to save the queen."
+    ]
+  },
+  "0u8VR": {
+    "title": "Use the pinned pawn",
+    "goal": "Find a knight check that the h7 pawn cannot answer.",
+    "why": [
+      "The knight takes the g6 pawn and checks the king on h8. The h7 pawn cannot capture on g6 because the white queen on h5 would give check.",
+      "The black queen takes the knight on g6. Look down the g-file to the white rook on g1.",
+      "The rook takes the queen. The h7 pawn is still pinned to the king by the white queen."
+    ]
+  },
+  "0VCp7": {
+    "title": "Clear the long diagonal",
+    "goal": "Move the knight with check to uncover an attack on the white queen.",
+    "why": [
+      "The knight jumps to g3 with check. Leaving f5 opens the diagonal from the black queen on h7 to the white queen on d3.",
+      "The rook takes the checking knight. The white queen is still on d3, and the route through g6, f5 and e4 is open.",
+      "The black queen takes the white queen. The knight gave itself up to open this diagonal with check."
+    ]
+  },
+  "0QzKs": {
+    "title": "Uncover the rook",
+    "goal": "Use a bishop capture to open the d-file for the rook behind it.",
+    "why": [
+      "The bishop takes the knight on c6. Leaving d7 also clears the way for the rook on d8 to attack the white rook on d3.",
+      "White takes the bishop with the queen. The rook on d3 is now exposed on the open file.",
+      "The black rook takes its counterpart on d3. Black traded a bishop for a knight and won a rook as well."
+    ]
+  },
+  "0OM6j": {
+    "title": "Move with check",
+    "goal": "Clear the path from the black queen on d7 to the white queen on h3.",
+    "why": [
+      "The knight checks the king from f2. Moving off g4 uncovers the diagonal through e6, f5 and g4 to h3.",
+      "White takes the knight with the rook. That stops the check, but the queens still face each other.",
+      "Black takes the queen on h3. The knight check let Black move first in the battle between the queens."
+    ]
+  },
+  "0Yl9r": {
+    "title": "Win a rook and stop a pawn",
+    "goal": "Use a bishop fork, then switch your attention to the promotion square.",
+    "why": [
+      "The bishop takes the pawn on d4 with check along e3 and f2. It also attacks the rook on a1 through c3 and b2.",
+      "White moves the king to h1. The rook on a1 remains exposed at the opposite end of the rank.",
+      "Black takes the rook on a1. Now look for the white pawn closest to promotion.",
+      "The white pawn reaches e7. It needs just one more move to become a queen on e8.",
+      "The other bishop moves from c8 to d7. It now guards e8, so Black can capture a piece that promotes there."
+    ]
+  },
+  "0BQS5": {
+    "title": "Send both rooks",
+    "goal": "Use the two rooks on the d-file to force checkmate on the back rank.",
+    "why": [
+      "The front rook checks from d8. The pawns on g7 and h7 and the rook on f7 block the black king’s escape.",
+      "The black queen takes the checking rook. The second white rook now has a clear path from d1 to d8.",
+      "The second rook takes the queen with checkmate. Black cannot capture the rook, block the check or escape the back rank."
+    ]
+  },
+  "0eeZ4": {
+    "title": "Promote with mate",
+    "goal": "Draw a white piece onto c1 so the b2 pawn can capture and promote.",
+    "why": [
+      "The rook on c7 slides down to c1 with check. The other rook on c8 guards it along the file.",
+      "The knight takes the checking rook. It now sits on c1, exactly where the b2 pawn can capture it.",
+      "The pawn takes the knight and becomes a queen. The new queen checks the king next door, and the rook on c8 protects her."
+    ]
+  }
+}

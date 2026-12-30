@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Rebuild the center",
+    "eco": "C51",
+    "name": "Italian Game: Evans Gambit, Morphy Attack",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Ba5 6. d4 exd4 7. O-O d6 8. cxd4 Bb6 9. Nc3",
+    "plan": "Castle to free the pinned c-pawn. Use it to rebuild the center and make room for the knight on c3."
+  },
+  {
+    "title": "Advance with tempo",
+    "eco": "C54",
+    "name": "Italian Game: Classical Variation, Greco Gambit, Moeller-Therkatz Attack",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. c3 Nf6 5. d4 exd4 6. cxd4 Bb4+ 7. Nc3 Nxe4 8. O-O Bxc3 9. d5",
+    "plan": "Watch how castling frees the knight on c3. After Black takes it, White gains time by attacking the knight on c6 with a pawn."
+  }
+]

@@ -1,0 +1,6 @@
+[
+  {"positions":"core/phase-positions","notes":["core/phase-notes"],"paths":"core/phase-paths"},
+  {"positions":"practice/more-positions","notes":["practice/middle-notes","practice/ending-notes"]},
+  {"positions":"strategy/strategy-positions","notes":["strategy/strategy-middle","strategy/strategy-end"],"paths":"strategy/strategy-paths"},
+  {"positions":"technique/positions","notes":["technique/middle","technique/end"],"paths":"technique/paths"}
+]

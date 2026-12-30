@@ -1,0 +1,22 @@
+{
+  "opening": "italian/opening",
+  "extra": "italian/extra",
+  "vienna": "vienna/vienna",
+  "caro": "caro-kann/caro",
+  "sicilian": "sicilian/sicilian",
+  "french": "french/french",
+  "queens": "queens-gambit/queens",
+  "viennadeep": "vienna/viennadeep",
+  "carodeep": "caro-kann/carodeep",
+  "spanish": "ruy-lopez/spanish",
+  "italianmore": "italian/italianmore",
+  "london": "london/london",
+  "queensmore": "queens-gambit/queensmore",
+  "scotch": "scotch/scotch",
+  "scandi": "scandinavian/scandi",
+  "piano": "italian/piano",
+  "classical": "caro-kann/classical",
+  "dragon": "sicilian/dragon",
+  "advance": "french/advance",
+  "slav": "queens-gambit/slav"
+}

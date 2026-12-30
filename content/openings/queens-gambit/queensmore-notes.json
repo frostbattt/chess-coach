@@ -1,0 +1,12 @@
+{
+  "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 d4": "White claims central space and controls e5. Moving this pawn also clears the way for the bishop on c1.",
+  "rnbqkbnr/pppppppp/8/8/3P4/8/PPP1PPPP/RNBQKBNR b KQkq - 0 1 d5": "Black matches White in the center. The pawn controls e4 and opens a path for the bishop on c8.",
+  "rnbqkbnr/ppp1pppp/8/3p4/3P4/8/PPP1PPPP/RNBQKBNR w KQkq - 0 2 c4": "White offers the c-pawn to challenge d5. If Black takes, the black d-pawn no longer controls e4.",
+  "rnbqkbnr/ppp1pppp/8/3p4/2PP4/8/PP2PPPP/RNBQKBNR b KQkq - 0 2 e5": "Black offers the e-pawn and attacks d4. Look for the space Black can gain if White accepts.",
+  "rnbqkbnr/ppp2ppp/8/3pp3/2PP4/8/PP2PPPP/RNBQKBNR w KQkq - 0 3 dxe5": "White takes the offered pawn. The white pawn on e5 now controls f6, a natural square for a black knight.",
+  "rnbqkbnr/ppp2ppp/8/3pP3/2P5/8/PP2PPPP/RNBQKBNR b KQkq - 0 3 d4": "Black pushes past the pawn on c4. From d4 the pawn controls c3 and e3, making it harder for White to develop.",
+  "rnbqkbnr/ppp2ppp/8/4P3/2Pp4/8/PP2PPPP/RNBQKBNR w KQkq - 0 4 Nf3": "White attacks the pawn on d4 and protects the extra pawn on e5 with one knight move.",
+  "rnbqkbnr/ppp2ppp/8/4P3/2Pp4/5N2/PP2PPPP/RNBQKB1R b KQkq - 1 4 Nc6": "The knight protects d4 and attacks e5. Both advanced pawns now have a knight watching over them.",
+  "r1bqkbnr/ppp2ppp/2n5/4P3/2Pp4/5N2/PP2PPPP/RNBQKB1R w KQkq - 2 5 Nbd2": "The knight from b1 avoids c3, where the black pawn could take it. From d2 the knight can head to b3 to attack d4.",
+  "r1bqkbnr/ppp2ppp/2n5/4P3/2Pp4/5N2/PP1NPPPP/R1BQKB1R b KQkq - 3 5 Qe7": "The queen joins the knight in attacking e5. White now has two attackers to account for and only one knight defending the pawn."
+}

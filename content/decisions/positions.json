@@ -1,0 +1,122 @@
+[
+  {
+    "id": "0oCl4",
+    "fen": "r4k2/ppp2ppp/8/4N3/3n4/2b1R3/P4PPP/R5K1 w - - 0 18",
+    "themes": "advantage endgame fork short",
+    "url": "https://lichess.org/game/ImTIWDh6#35",
+    "choices": [
+      {
+        "san": "Nd7+",
+        "lan": "e5d7",
+        "after": "r4k2/pppN1ppp/8/8/3n4/2b1R3/P4PPP/R5K1 b - - 1 18",
+        "score": 370
+      },
+      {
+        "san": "Rd1",
+        "lan": "a1d1",
+        "after": "r4k2/ppp2ppp/8/4N3/3n4/2b1R3/P4PPP/3R2K1 b - - 1 18",
+        "score": 278
+      }
+    ]
+  },
+  {
+    "id": "0kSqr",
+    "fen": "3R4/Pp3kpp/4p3/8/8/4Br2/Pq3P1P/5K1R b - - 0 23",
+    "themes": "advantage defensiveMove endgame master short",
+    "url": "https://lichess.org/game/k2FF97iT/black#46",
+    "choices": [
+      {
+        "san": "Rxe3",
+        "lan": "f3e3",
+        "after": "3R4/Pp3kpp/4p3/8/8/4r3/Pq3P1P/5K1R w - - 0 24",
+        "score": 51
+      },
+      {
+        "san": "Qb5+",
+        "lan": "b2b5",
+        "after": "3R4/Pp3kpp/4p3/1q6/8/4Br2/P4P1P/5K1R w - - 1 24",
+        "score": 31
+      }
+    ]
+  },
+  {
+    "id": "09d1B",
+    "fen": "1r3r2/pb5k/1p5p/2pq1pp1/8/N1PPQ3/PP3PPP/R3R1K1 w - - 4 25",
+    "themes": "crushing defensiveMove middlegame short",
+    "url": "https://lichess.org/game/q7tgD6J9#49",
+    "choices": [
+      {
+        "san": "f3",
+        "lan": "f2f3",
+        "after": "1r3r2/pb5k/1p5p/2pq1pp1/8/N1PPQP2/PP4PP/R3R1K1 b - - 0 25",
+        "score": 78
+      },
+      {
+        "san": "Qg3",
+        "lan": "e3g3",
+        "after": "1r3r2/pb5k/1p5p/2pq1pp1/8/N1PP2Q1/PP3PPP/R3R1K1 b - - 5 25",
+        "score": 14
+      }
+    ]
+  },
+  {
+    "id": "0jXDv",
+    "fen": "8/3r4/5kB1/6pp/1pN5/1P2K1P1/8/8 b - - 1 52",
+    "themes": "advantage endgame fork short",
+    "url": "https://lichess.org/game/z9WZqQwu/black#104",
+    "choices": [
+      {
+        "san": "h4",
+        "lan": "h5h4",
+        "after": "8/3r4/5kB1/6p1/1pN4p/1P2K1P1/8/8 w - - 0 53",
+        "score": 32
+      },
+      {
+        "san": "Re7+",
+        "lan": "d7e7",
+        "after": "8/4r3/5kB1/6pp/1pN5/1P2K1P1/8/8 w - - 2 53",
+        "score": 15
+      }
+    ]
+  },
+  {
+    "id": "0OTCK",
+    "fen": "rnb2rk1/pp5R/5qP1/3pQ1p1/2pPp3/P1P5/1BP2PP1/R3KB2 w Q - 1 18",
+    "themes": "advantage defensiveMove middlegame short",
+    "url": "https://lichess.org/game/poz2Lop7#35",
+    "choices": [
+      {
+        "san": "Qxf6",
+        "lan": "e5f6",
+        "after": "rnb2rk1/pp5R/5QP1/3p2p1/2pPp3/P1P5/1BP2PP1/R3KB2 b Q - 0 18",
+        "score": 179
+      },
+      {
+        "san": "Be2",
+        "lan": "f1e2",
+        "after": "rnb2rk1/pp5R/5qP1/3pQ1p1/2pPp3/P1P5/1BP1BPP1/R3K3 b Q - 2 18",
+        "score": 170
+      }
+    ]
+  },
+  {
+    "id": "0ZjNU",
+    "fen": "r2r4/5B2/p4Q1p/8/1p6/p6P/6P1/2k4K w - - 15 50",
+    "themes": "crushing defensiveMove endgame pin short",
+    "url": "https://lichess.org/game/wyaMEI5y#99",
+    "choices": [
+      {
+        "san": "Qf4+",
+        "lan": "f6f4",
+        "after": "r2r4/5B2/p6p/8/1p3Q2/p6P/6P1/2k4K b - - 16 50",
+        "score": 650
+      },
+      {
+        "san": "Qa1+",
+        "lan": "f6a1",
+        "after": "r2r4/5B2/p6p/8/1p6/p6P/6P1/Q1k4K b - - 16 50",
+        "score": 483
+      }
+    ]
+  }
+]

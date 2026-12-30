@@ -1,0 +1,914 @@
+[
+  {
+    "id": "0r7l4",
+    "rating": "575",
+    "themes": "advantage hangingPiece middlegame short",
+    "url": "https://lichess.org/game/JjqI7eR7/black#56",
+    "setup": {
+      "before": "2r4r/1p3k2/p3bnp1/2q2p2/8/1P1BR3/PB2Q1PP/4R2K b - - 9 28",
+      "after": "2r5/1p3k2/p3bnp1/2q2p2/8/1P1BR3/PB2Q1Pr/4R2K w - - 0 29",
+      "san": "Rxh2+",
+      "lan": "h8h2"
+    },
+    "moves": [
+      {
+        "before": "2r5/1p3k2/p3bnp1/2q2p2/8/1P1BR3/PB2Q1Pr/4R2K w - - 0 29",
+        "after": "2r5/1p3k2/p3bnp1/2q2p2/8/1P1BR3/PB2Q1PK/4R3 b - - 0 29",
+        "san": "Kxh2",
+        "lan": "h1h2"
+      },
+      {
+        "before": "2r5/1p3k2/p3bnp1/2q2p2/8/1P1BR3/PB2Q1PK/4R3 b - - 0 29",
+        "after": "2r5/1p3k2/p3bnp1/5p2/8/1P1Bq3/PB2Q1PK/4R3 w - - 0 30",
+        "san": "Qxe3",
+        "lan": "c5e3"
+      },
+      {
+        "before": "2r5/1p3k2/p3bnp1/5p2/8/1P1Bq3/PB2Q1PK/4R3 w - - 0 30",
+        "after": "2r5/1p3k2/p3bnp1/5p2/8/1P1BQ3/PB4PK/4R3 b - - 0 30",
+        "san": "Qxe3",
+        "lan": "e2e3"
+      }
+    ]
+  },
+  {
+    "id": "0qe34",
+    "rating": "918",
+    "themes": "crushing defensiveMove middlegame short trappedPiece",
+    "url": "https://lichess.org/game/ewNsyrpb/black#64",
+    "setup": {
+      "before": "1r6/pp3kb1/2bp1p2/3NpP1R/2Pp1qP1/3P4/PP2K1B1/4Q3 b - - 6 32",
+      "after": "1r6/pp3kb1/2bp1p2/3NpP1R/2Pp2q1/3P4/PP2K1B1/4Q3 w - - 0 33",
+      "san": "Qxg4+",
+      "lan": "f4g4"
+    },
+    "moves": [
+      {
+        "before": "1r6/pp3kb1/2bp1p2/3NpP1R/2Pp2q1/3P4/PP2K1B1/4Q3 w - - 0 33",
+        "after": "1r6/pp3kb1/2bp1p2/3NpP1R/2Pp2q1/3P1B2/PP2K3/4Q3 b - - 1 33",
+        "san": "Bf3",
+        "lan": "g2f3"
+      },
+      {
+        "before": "1r6/pp3kb1/2bp1p2/3NpP1R/2Pp2q1/3P1B2/PP2K3/4Q3 b - - 1 33",
+        "after": "1r6/pp3kb1/2bp1p2/3NpP1R/2Pp4/3P1q2/PP2K3/4Q3 w - - 0 34",
+        "san": "Qxf3+",
+        "lan": "g4f3"
+      },
+      {
+        "before": "1r6/pp3kb1/2bp1p2/3NpP1R/2Pp4/3P1q2/PP2K3/4Q3 w - - 0 34",
+        "after": "1r6/pp3kb1/2bp1p2/3NpP1R/2Pp4/3P1K2/PP6/4Q3 b - - 0 34",
+        "san": "Kxf3",
+        "lan": "e2f3"
+      }
+    ]
+  },
+  {
+    "id": "0EMw5",
+    "rating": "966",
+    "themes": "crushing defensiveMove middlegame short",
+    "url": "https://lichess.org/game/XakcCymu/black#38",
+    "setup": {
+      "before": "2r2rk1/pp3ppp/3p4/1q1P4/4R2b/2B2P2/PP4PP/R2Q2K1 b - - 8 19",
+      "after": "2r2rk1/pp3ppp/3p4/2qP4/4R2b/2B2P2/PP4PP/R2Q2K1 w - - 9 20",
+      "san": "Qc5+",
+      "lan": "b5c5"
+    },
+    "moves": [
+      {
+        "before": "2r2rk1/pp3ppp/3p4/2qP4/4R2b/2B2P2/PP4PP/R2Q2K1 w - - 9 20",
+        "after": "2r2rk1/pp3ppp/3p4/2qP4/3BR2b/5P2/PP4PP/R2Q2K1 b - - 10 20",
+        "san": "Bd4",
+        "lan": "c3d4"
+      },
+      {
+        "before": "2r2rk1/pp3ppp/3p4/2qP4/3BR2b/5P2/PP4PP/R2Q2K1 b - - 10 20",
+        "after": "2r2rk1/pp3ppp/3p1b2/2qP4/3BR3/5P2/PP4PP/R2Q2K1 w - - 11 21",
+        "san": "Bf6",
+        "lan": "h4f6"
+      },
+      {
+        "before": "2r2rk1/pp3ppp/3p1b2/2qP4/3BR3/5P2/PP4PP/R2Q2K1 w - - 11 21",
+        "after": "2r2rk1/pp3ppp/3p1b2/2BP4/4R3/5P2/PP4PP/R2Q2K1 b - - 0 21",
+        "san": "Bxc5",
+        "lan": "d4c5"
+      }
+    ]
+  },
+  {
+    "id": "0oj3U",
+    "rating": "553",
+    "themes": "advantage fork middlegame short",
+    "url": "https://lichess.org/game/8XNT823X#27",
+    "setup": {
+      "before": "rnb1k3/pppp1p2/4p3/4N1p1/1bPP3p/2n1PP2/PP3P1P/R3KB1R w KQq - 0 14",
+      "after": "rnb1k3/pppp1p2/4p3/4N1p1/1bPP3p/2P1PP2/P4P1P/R3KB1R b KQq - 0 14",
+      "san": "bxc3",
+      "lan": "b2c3"
+    },
+    "moves": [
+      {
+        "before": "rnb1k3/pppp1p2/4p3/4N1p1/1bPP3p/2P1PP2/P4P1P/R3KB1R b KQq - 0 14",
+        "after": "rnb1k3/pppp1p2/4p3/4N1p1/2PP3p/2b1PP2/P4P1P/R3KB1R w KQq - 0 15",
+        "san": "Bxc3+",
+        "lan": "b4c3"
+      },
+      {
+        "before": "rnb1k3/pppp1p2/4p3/4N1p1/2PP3p/2b1PP2/P4P1P/R3KB1R w KQq - 0 15",
+        "after": "rnb1k3/pppp1p2/4p3/4N1p1/2PP3p/2b1PP2/P3KP1P/R4B1R b q - 1 15",
+        "san": "Ke2",
+        "lan": "e1e2"
+      },
+      {
+        "before": "rnb1k3/pppp1p2/4p3/4N1p1/2PP3p/2b1PP2/P3KP1P/R4B1R b q - 1 15",
+        "after": "rnb1k3/pppp1p2/4p3/4N1p1/2PP3p/4PP2/P3KP1P/b4B1R w q - 0 16",
+        "san": "Bxa1",
+        "lan": "c3a1"
+      }
+    ]
+  },
+  {
+    "id": "0d4en",
+    "rating": "773",
+    "themes": "advantage middlegame pin short",
+    "url": "https://lichess.org/game/mZ3GKt01/black#34",
+    "setup": {
+      "before": "2kr3r/pp3pp1/1q2P2p/3pn3/2p3P1/2P1P3/PPBK2P1/1R1Q3R b - - 0 17",
+      "after": "2kr3r/pp3pp1/4q2p/3pn3/2p3P1/2P1P3/PPBK2P1/1R1Q3R w - - 0 18",
+      "san": "Qxe6",
+      "lan": "b6e6"
+    },
+    "moves": [
+      {
+        "before": "2kr3r/pp3pp1/4q2p/3pn3/2p3P1/2P1P3/PPBK2P1/1R1Q3R w - - 0 18",
+        "after": "2kr3r/pp3pp1/4q2p/3pnB2/2p3P1/2P1P3/PP1K2P1/1R1Q3R b - - 1 18",
+        "san": "Bf5",
+        "lan": "c2f5"
+      },
+      {
+        "before": "2kr3r/pp3pp1/4q2p/3pnB2/2p3P1/2P1P3/PP1K2P1/1R1Q3R b - - 1 18",
+        "after": "1k1r3r/pp3pp1/4q2p/3pnB2/2p3P1/2P1P3/PP1K2P1/1R1Q3R w - - 2 19",
+        "san": "Kb8",
+        "lan": "c8b8"
+      },
+      {
+        "before": "1k1r3r/pp3pp1/4q2p/3pnB2/2p3P1/2P1P3/PP1K2P1/1R1Q3R w - - 2 19",
+        "after": "1k1r3r/pp3pp1/4B2p/3pn3/2p3P1/2P1P3/PP1K2P1/1R1Q3R b - - 0 19",
+        "san": "Bxe6",
+        "lan": "f5e6"
+      }
+    ]
+  },
+  {
+    "id": "0u8VR",
+    "rating": "830",
+    "themes": "crushing kingsideAttack master middlegame pin short",
+    "url": "https://lichess.org/game/1Fl6rPOk/black#64",
+    "setup": {
+      "before": "5rk1/2p1Nq1p/1p1p2p1/4p3/p3P2Q/Pn5P/1r6/3RK1R1 b - - 3 32",
+      "after": "5r1k/2p1Nq1p/1p1p2p1/4p3/p3P2Q/Pn5P/1r6/3RK1R1 w - - 4 33",
+      "san": "Kh8",
+      "lan": "g8h8"
+    },
+    "moves": [
+      {
+        "before": "5r1k/2p1Nq1p/1p1p2p1/4p3/p3P2Q/Pn5P/1r6/3RK1R1 w - - 4 33",
+        "after": "5r1k/2p2q1p/1p1p2N1/4p3/p3P2Q/Pn5P/1r6/3RK1R1 b - - 0 33",
+        "san": "Nxg6+",
+        "lan": "e7g6"
+      },
+      {
+        "before": "5r1k/2p2q1p/1p1p2N1/4p3/p3P2Q/Pn5P/1r6/3RK1R1 b - - 0 33",
+        "after": "5r1k/2p4p/1p1p2q1/4p3/p3P2Q/Pn5P/1r6/3RK1R1 w - - 0 34",
+        "san": "Qxg6",
+        "lan": "f7g6"
+      },
+      {
+        "before": "5r1k/2p4p/1p1p2q1/4p3/p3P2Q/Pn5P/1r6/3RK1R1 w - - 0 34",
+        "after": "5r1k/2p4p/1p1p2R1/4p3/p3P2Q/Pn5P/1r6/3RK3 b - - 0 34",
+        "san": "Rxg6",
+        "lan": "g1g6"
+      }
+    ]
+  },
+  {
+    "id": "0VCp7",
+    "rating": "871",
+    "themes": "advantage discoveredAttack master middlegame pin short",
+    "url": "https://lichess.org/game/Off7pMeq#51",
+    "setup": {
+      "before": "5rk1/p5pq/1pp5/3pbn2/3P4/3Q1B2/PP3P1P/R5RK w - - 0 26",
+      "after": "5rk1/p5pq/1pp5/3pPn2/8/3Q1B2/PP3P1P/R5RK b - - 0 26",
+      "san": "dxe5",
+      "lan": "d4e5"
+    },
+    "moves": [
+      {
+        "before": "5rk1/p5pq/1pp5/3pPn2/8/3Q1B2/PP3P1P/R5RK b - - 0 26",
+        "after": "5rk1/p5pq/1pp5/3pP3/8/3Q1Bn1/PP3P1P/R5RK w - - 1 27",
+        "san": "Ng3+",
+        "lan": "f5g3"
+      },
+      {
+        "before": "5rk1/p5pq/1pp5/3pP3/8/3Q1Bn1/PP3P1P/R5RK w - - 1 27",
+        "after": "5rk1/p5pq/1pp5/3pP3/8/3Q1BR1/PP3P1P/R6K b - - 0 27",
+        "san": "Rxg3",
+        "lan": "g1g3"
+      },
+      {
+        "before": "5rk1/p5pq/1pp5/3pP3/8/3Q1BR1/PP3P1P/R6K b - - 0 27",
+        "after": "5rk1/p5p1/1pp5/3pP3/8/3q1BR1/PP3P1P/R6K w - - 0 28",
+        "san": "Qxd3",
+        "lan": "h7d3"
+      }
+    ]
+  },
+  {
+    "id": "0QzKs",
+    "rating": "878",
+    "themes": "advantage discoveredAttack middlegame pin short",
+    "url": "https://lichess.org/game/1VAzDYfT#63",
+    "setup": {
+      "before": "1q1r1rk1/p2bbppp/8/2P5/1P1N1PP1/P2RPQ1P/1B4K1/R7 w - - 1 32",
+      "after": "1q1r1rk1/p2bbppp/2N5/2P5/1P3PP1/P2RPQ1P/1B4K1/R7 b - - 2 32",
+      "san": "Nc6",
+      "lan": "d4c6"
+    },
+    "moves": [
+      {
+        "before": "1q1r1rk1/p2bbppp/2N5/2P5/1P3PP1/P2RPQ1P/1B4K1/R7 b - - 2 32",
+        "after": "1q1r1rk1/p3bppp/2b5/2P5/1P3PP1/P2RPQ1P/1B4K1/R7 w - - 0 33",
+        "san": "Bxc6",
+        "lan": "d7c6"
+      },
+      {
+        "before": "1q1r1rk1/p3bppp/2b5/2P5/1P3PP1/P2RPQ1P/1B4K1/R7 w - - 0 33",
+        "after": "1q1r1rk1/p3bppp/2Q5/2P5/1P3PP1/P2RP2P/1B4K1/R7 b - - 0 33",
+        "san": "Qxc6",
+        "lan": "f3c6"
+      },
+      {
+        "before": "1q1r1rk1/p3bppp/2Q5/2P5/1P3PP1/P2RP2P/1B4K1/R7 b - - 0 33",
+        "after": "1q3rk1/p3bppp/2Q5/2P5/1P3PP1/P2rP2P/1B4K1/R7 w - - 0 34",
+        "san": "Rxd3",
+        "lan": "d8d3"
+      }
+    ]
+  },
+  {
+    "id": "0OM6j",
+    "rating": "923",
+    "themes": "crushing discoveredAttack kingsideAttack master middlegame pin short",
+    "url": "https://lichess.org/game/a42LUSbJ#59",
+    "setup": {
+      "before": "r4r2/1b1qbpk1/p2p2p1/4P3/3N1Bnp/3B2Q1/1PP3PP/4RR1K w - - 0 30",
+      "after": "r4r2/1b1qbpk1/p2p2p1/4P3/3N1Bnp/3B3Q/1PP3PP/4RR1K b - - 1 30",
+      "san": "Qh3",
+      "lan": "g3h3"
+    },
+    "moves": [
+      {
+        "before": "r4r2/1b1qbpk1/p2p2p1/4P3/3N1Bnp/3B3Q/1PP3PP/4RR1K b - - 1 30",
+        "after": "r4r2/1b1qbpk1/p2p2p1/4P3/3N1B1p/3B3Q/1PP2nPP/4RR1K w - - 2 31",
+        "san": "Nf2+",
+        "lan": "g4f2"
+      },
+      {
+        "before": "r4r2/1b1qbpk1/p2p2p1/4P3/3N1B1p/3B3Q/1PP2nPP/4RR1K w - - 2 31",
+        "after": "r4r2/1b1qbpk1/p2p2p1/4P3/3N1B1p/3B3Q/1PP2RPP/4R2K b - - 0 31",
+        "san": "Rxf2",
+        "lan": "f1f2"
+      },
+      {
+        "before": "r4r2/1b1qbpk1/p2p2p1/4P3/3N1B1p/3B3Q/1PP2RPP/4R2K b - - 0 31",
+        "after": "r4r2/1b2bpk1/p2p2p1/4P3/3N1B1p/3B3q/1PP2RPP/4R2K w - - 0 32",
+        "san": "Qxh3",
+        "lan": "d7h3"
+      }
+    ]
+  },
+  {
+    "id": "0Yl9r",
+    "rating": "1056",
+    "themes": "advantage defensiveMove fork long middlegame",
+    "url": "https://lichess.org/game/RsJoJFOF#31",
+    "setup": {
+      "before": "r1bN2k1/pp4bp/1np3p1/3pP3/3P4/BP6/P1P3PP/RN3BK1 w - - 1 16",
+      "after": "r1bN2k1/pp4bp/1np1P1p1/3p4/3P4/BP6/P1P3PP/RN3BK1 b - - 0 16",
+      "san": "e6",
+      "lan": "e5e6"
+    },
+    "moves": [
+      {
+        "before": "r1bN2k1/pp4bp/1np1P1p1/3p4/3P4/BP6/P1P3PP/RN3BK1 b - - 0 16",
+        "after": "r1bN2k1/pp5p/1np1P1p1/3p4/3b4/BP6/P1P3PP/RN3BK1 w - - 0 17",
+        "san": "Bxd4+",
+        "lan": "g7d4"
+      },
+      {
+        "before": "r1bN2k1/pp5p/1np1P1p1/3p4/3b4/BP6/P1P3PP/RN3BK1 w - - 0 17",
+        "after": "r1bN2k1/pp5p/1np1P1p1/3p4/3b4/BP6/P1P3PP/RN3B1K b - - 1 17",
+        "san": "Kh1",
+        "lan": "g1h1"
+      },
+      {
+        "before": "r1bN2k1/pp5p/1np1P1p1/3p4/3b4/BP6/P1P3PP/RN3B1K b - - 1 17",
+        "after": "r1bN2k1/pp5p/1np1P1p1/3p4/8/BP6/P1P3PP/bN3B1K w - - 0 18",
+        "san": "Bxa1",
+        "lan": "d4a1"
+      },
+      {
+        "before": "r1bN2k1/pp5p/1np1P1p1/3p4/8/BP6/P1P3PP/bN3B1K w - - 0 18",
+        "after": "r1bN2k1/pp2P2p/1np3p1/3p4/8/BP6/P1P3PP/bN3B1K b - - 0 18",
+        "san": "e7",
+        "lan": "e6e7"
+      },
+      {
+        "before": "r1bN2k1/pp2P2p/1np3p1/3p4/8/BP6/P1P3PP/bN3B1K b - - 0 18",
+        "after": "r2N2k1/pp1bP2p/1np3p1/3p4/8/BP6/P1P3PP/bN3B1K w - - 1 19",
+        "san": "Bd7",
+        "lan": "c8d7"
+      }
+    ]
+  },
+  {
+    "id": "0BQS5",
+    "rating": "687",
+    "themes": "kingsideAttack mate mateIn2 middlegame pin short",
+    "url": "https://lichess.org/game/HG3qMSII/black#50",
+    "setup": {
+      "before": "2r3k1/1bQ2rpp/pn3q2/1p6/1P6/P3P3/B2R1PPP/3R2K1 b - - 0 25",
+      "after": "6k1/1br2rpp/pn3q2/1p6/1P6/P3P3/B2R1PPP/3R2K1 w - - 0 26",
+      "san": "Rxc7",
+      "lan": "c8c7"
+    },
+    "moves": [
+      {
+        "before": "6k1/1br2rpp/pn3q2/1p6/1P6/P3P3/B2R1PPP/3R2K1 w - - 0 26",
+        "after": "3R2k1/1br2rpp/pn3q2/1p6/1P6/P3P3/B4PPP/3R2K1 b - - 1 26",
+        "san": "Rd8+",
+        "lan": "d2d8"
+      },
+      {
+        "before": "3R2k1/1br2rpp/pn3q2/1p6/1P6/P3P3/B4PPP/3R2K1 b - - 1 26",
+        "after": "3q2k1/1br2rpp/pn6/1p6/1P6/P3P3/B4PPP/3R2K1 w - - 0 27",
+        "san": "Qxd8",
+        "lan": "f6d8"
+      },
+      {
+        "before": "3q2k1/1br2rpp/pn6/1p6/1P6/P3P3/B4PPP/3R2K1 w - - 0 27",
+        "after": "3R2k1/1br2rpp/pn6/1p6/1P6/P3P3/B4PPP/6K1 b - - 0 27",
+        "san": "Rxd8#",
+        "lan": "d1d8"
+      }
+    ]
+  },
+  {
+    "id": "0eeZ4",
+    "rating": "593",
+    "themes": "advancedPawn mate mateIn2 middlegame promotion short",
+    "url": "https://lichess.org/game/xCOh7nZ2#61",
+    "setup": {
+      "before": "2r4k/2r2pp1/1p3b1p/1R3B2/5P2/7P/Pp1nN3/1K1R4 w - - 5 31",
+      "after": "2r4k/2r2pp1/1p3b1p/1R3B2/5P2/7P/Pp1RN3/1K6 b - - 0 31",
+      "san": "Rxd2",
+      "lan": "d1d2"
+    },
+    "moves": [
+      {
+        "before": "2r4k/2r2pp1/1p3b1p/1R3B2/5P2/7P/Pp1RN3/1K6 b - - 0 31",
+        "after": "2r4k/5pp1/1p3b1p/1R3B2/5P2/7P/Pp1RN3/1Kr5 w - - 1 32",
+        "san": "Rc1+",
+        "lan": "c7c1"
+      },
+      {
+        "before": "2r4k/5pp1/1p3b1p/1R3B2/5P2/7P/Pp1RN3/1Kr5 w - - 1 32",
+        "after": "2r4k/5pp1/1p3b1p/1R3B2/5P2/7P/Pp1R4/1KN5 b - - 0 32",
+        "san": "Nxc1",
+        "lan": "e2c1"
+      },
+      {
+        "before": "2r4k/5pp1/1p3b1p/1R3B2/5P2/7P/Pp1R4/1KN5 b - - 0 32",
+        "after": "2r4k/5pp1/1p3b1p/1R3B2/5P2/7P/P2R4/1Kq5 w - - 0 33",
+        "san": "bxc1=Q#",
+        "lan": "b2c1q"
+      }
+    ]
+  },
+  {
+    "id": "03mv2",
+    "rating": "771",
+    "themes": "crushing defensiveMove endgame pawnEndgame short zugzwang",
+    "url": "https://lichess.org/game/MGKIFNov/black#160",
+    "setup": {
+      "before": "8/8/6p1/8/5KPk/8/8/8 b - - 5 80",
+      "after": "8/8/8/6p1/5KPk/8/8/8 w - - 0 81",
+      "san": "g5+",
+      "lan": "g6g5"
+    },
+    "moves": [
+      {
+        "before": "8/8/8/6p1/5KPk/8/8/8 w - - 0 81",
+        "after": "8/8/8/5Kp1/6Pk/8/8/8 b - - 1 81",
+        "san": "Kf5",
+        "lan": "f4f5"
+      },
+      {
+        "before": "8/8/8/5Kp1/6Pk/8/8/8 b - - 1 81",
+        "after": "8/8/8/5Kp1/6P1/7k/8/8 w - - 2 82",
+        "san": "Kh3",
+        "lan": "h4h3"
+      },
+      {
+        "before": "8/8/8/5Kp1/6P1/7k/8/8 w - - 2 82",
+        "after": "8/8/8/6K1/6P1/7k/8/8 b - - 0 82",
+        "san": "Kxg5",
+        "lan": "f5g5"
+      }
+    ]
+  },
+  {
+    "id": "0hL8c",
+    "rating": "860",
+    "themes": "crushing defensiveMove endgame pawnEndgame short zugzwang",
+    "url": "https://lichess.org/game/8W9t534L#89",
+    "setup": {
+      "before": "8/8/8/8/1Kpk4/8/2P5/8 w - - 4 45",
+      "after": "8/8/8/8/1Kpk4/2P5/8/8 b - - 0 45",
+      "san": "c3+",
+      "lan": "c2c3"
+    },
+    "moves": [
+      {
+        "before": "8/8/8/8/1Kpk4/2P5/8/8 b - - 0 45",
+        "after": "8/8/8/8/1Kp5/2Pk4/8/8 w - - 1 46",
+        "san": "Kd3",
+        "lan": "d4d3"
+      },
+      {
+        "before": "8/8/8/8/1Kp5/2Pk4/8/8 w - - 1 46",
+        "after": "8/8/8/2K5/2p5/2Pk4/8/8 b - - 2 46",
+        "san": "Kc5",
+        "lan": "b4c5"
+      },
+      {
+        "before": "8/8/8/2K5/2p5/2Pk4/8/8 b - - 2 46",
+        "after": "8/8/8/2K5/2p5/2k5/8/8 w - - 0 47",
+        "san": "Kxc3",
+        "lan": "d3c3"
+      }
+    ]
+  },
+  {
+    "id": "08vmA",
+    "rating": "944",
+    "themes": "advancedPawn crushing defensiveMove endgame long pawnEndgame",
+    "url": "https://lichess.org/game/mSlCWcEH#103",
+    "setup": {
+      "before": "8/8/8/6p1/3k2P1/2p4P/2K2P2/8 w - - 1 52",
+      "after": "8/8/8/6p1/3k2P1/2p4P/5P2/3K4 b - - 2 52",
+      "san": "Kd1",
+      "lan": "c2d1"
+    },
+    "moves": [
+      {
+        "before": "8/8/8/6p1/3k2P1/2p4P/5P2/3K4 b - - 2 52",
+        "after": "8/8/8/6p1/6P1/2pk3P/5P2/3K4 w - - 3 53",
+        "san": "Kd3",
+        "lan": "d4d3"
+      },
+      {
+        "before": "8/8/8/6p1/6P1/2pk3P/5P2/3K4 w - - 3 53",
+        "after": "8/8/8/6p1/6P1/2pk3P/5P2/2K5 b - - 4 53",
+        "san": "Kc1",
+        "lan": "d1c1"
+      },
+      {
+        "before": "8/8/8/6p1/6P1/2pk3P/5P2/2K5 b - - 4 53",
+        "after": "8/8/8/6p1/6P1/3k3P/2p2P2/2K5 w - - 0 54",
+        "san": "c2",
+        "lan": "c3c2"
+      },
+      {
+        "before": "8/8/8/6p1/6P1/3k3P/2p2P2/2K5 w - - 0 54",
+        "after": "8/8/8/6p1/6P1/3k3P/1Kp2P2/8 b - - 1 54",
+        "san": "Kb2",
+        "lan": "c1b2"
+      },
+      {
+        "before": "8/8/8/6p1/6P1/3k3P/1Kp2P2/8 b - - 1 54",
+        "after": "8/8/8/6p1/6P1/7P/1Kpk1P2/8 w - - 2 55",
+        "san": "Kd2",
+        "lan": "d3d2"
+      }
+    ]
+  },
+  {
+    "id": "0jcW1",
+    "rating": "973",
+    "themes": "advancedPawn crushing defensiveMove endgame pawnEndgame quietMove veryLong",
+    "url": "https://lichess.org/game/sKSNdcBo/black#104",
+    "setup": {
+      "before": "8/8/3pk2K/8/6P1/8/8/8 b - - 2 52",
+      "after": "8/8/4k2K/3p4/6P1/8/8/8 w - - 0 53",
+      "san": "d5",
+      "lan": "d6d5"
+    },
+    "moves": [
+      {
+        "before": "8/8/4k2K/3p4/6P1/8/8/8 w - - 0 53",
+        "after": "8/8/4k2K/3p2P1/8/8/8/8 b - - 0 53",
+        "san": "g5",
+        "lan": "g4g5"
+      },
+      {
+        "before": "8/8/4k2K/3p2P1/8/8/8/8 b - - 0 53",
+        "after": "8/8/4k2K/6P1/3p4/8/8/8 w - - 0 54",
+        "san": "d4",
+        "lan": "d5d4"
+      },
+      {
+        "before": "8/8/4k2K/6P1/3p4/8/8/8 w - - 0 54",
+        "after": "8/8/4k1PK/8/3p4/8/8/8 b - - 0 54",
+        "san": "g6",
+        "lan": "g5g6"
+      },
+      {
+        "before": "8/8/4k1PK/8/3p4/8/8/8 b - - 0 54",
+        "after": "8/8/5kPK/8/3p4/8/8/8 w - - 1 55",
+        "san": "Kf6",
+        "lan": "e6f6"
+      },
+      {
+        "before": "8/8/5kPK/8/3p4/8/8/8 w - - 1 55",
+        "after": "8/6P1/5k1K/8/3p4/8/8/8 b - - 0 55",
+        "san": "g7",
+        "lan": "g6g7"
+      },
+      {
+        "before": "8/6P1/5k1K/8/3p4/8/8/8 b - - 0 55",
+        "after": "8/5kP1/7K/8/3p4/8/8/8 w - - 1 56",
+        "san": "Kf7",
+        "lan": "f6f7"
+      },
+      {
+        "before": "8/5kP1/7K/8/3p4/8/8/8 w - - 1 56",
+        "after": "8/5kPK/8/8/3p4/8/8/8 b - - 2 56",
+        "san": "Kh7",
+        "lan": "h6h7"
+      }
+    ]
+  },
+  {
+    "id": "0CnxQ",
+    "rating": "903",
+    "themes": "bishopEndgame crushing defensiveMove endgame master short",
+    "url": "https://lichess.org/game/cd3xwG0U/black#92",
+    "setup": {
+      "before": "8/2p5/1p1p1k2/p7/2P2PB1/PP6/3K4/1b6 b - - 2 46",
+      "after": "8/2p5/1p1p1k2/p4b2/2P2PB1/PP6/3K4/8 w - - 3 47",
+      "san": "Bf5",
+      "lan": "b1f5"
+    },
+    "moves": [
+      {
+        "before": "8/2p5/1p1p1k2/p4b2/2P2PB1/PP6/3K4/8 w - - 3 47",
+        "after": "8/2p5/1p1p1k2/p4B2/2P2P2/PP6/3K4/8 b - - 0 47",
+        "san": "Bxf5",
+        "lan": "g4f5"
+      },
+      {
+        "before": "8/2p5/1p1p1k2/p4B2/2P2P2/PP6/3K4/8 b - - 0 47",
+        "after": "8/2p5/1p1p4/p4k2/2P2P2/PP6/3K4/8 w - - 0 48",
+        "san": "Kxf5",
+        "lan": "f6f5"
+      },
+      {
+        "before": "8/2p5/1p1p4/p4k2/2P2P2/PP6/3K4/8 w - - 0 48",
+        "after": "8/2p5/1p1p4/p4k2/2P2P2/PP2K3/8/8 b - - 1 48",
+        "san": "Ke3",
+        "lan": "d2e3"
+      }
+    ]
+  },
+  {
+    "id": "0nwdm",
+    "rating": "934",
+    "themes": "bishopEndgame crushing defensiveMove endgame short",
+    "url": "https://lichess.org/game/QIGCNP9Q#99",
+    "setup": {
+      "before": "8/5b2/1p1k2p1/7p/2PKBP1P/6P1/8/8 w - - 1 50",
+      "after": "8/5b2/1p1k2p1/3B3p/2PK1P1P/6P1/8/8 b - - 2 50",
+      "san": "Bd5",
+      "lan": "e4d5"
+    },
+    "moves": [
+      {
+        "before": "8/5b2/1p1k2p1/3B3p/2PK1P1P/6P1/8/8 b - - 2 50",
+        "after": "8/8/1p1k2p1/3b3p/2PK1P1P/6P1/8/8 w - - 0 51",
+        "san": "Bxd5",
+        "lan": "f7d5"
+      },
+      {
+        "before": "8/8/1p1k2p1/3b3p/2PK1P1P/6P1/8/8 w - - 0 51",
+        "after": "8/8/1p1k2p1/3P3p/3K1P1P/6P1/8/8 b - - 0 51",
+        "san": "cxd5",
+        "lan": "c4d5"
+      },
+      {
+        "before": "8/8/1p1k2p1/3P3p/3K1P1P/6P1/8/8 b - - 0 51",
+        "after": "8/8/3k2p1/1p1P3p/3K1P1P/6P1/8/8 w - - 0 52",
+        "san": "b5",
+        "lan": "b6b5"
+      }
+    ]
+  },
+  {
+    "id": "0PMEr",
+    "rating": "950",
+    "themes": "crushing defensiveMove endgame long quietMove rookEndgame",
+    "url": "https://lichess.org/game/x6mif4gy/black#66",
+    "setup": {
+      "before": "8/6pp/4p3/4k3/1R2P1K1/1P4P1/4r2P/8 b - - 4 33",
+      "after": "8/6pp/4p3/4k3/1R2r1K1/1P4P1/7P/8 w - - 0 34",
+      "san": "Rxe4+",
+      "lan": "e2e4"
+    },
+    "moves": [
+      {
+        "before": "8/6pp/4p3/4k3/1R2r1K1/1P4P1/7P/8 w - - 0 34",
+        "after": "8/6pp/4p3/4k3/4R1K1/1P4P1/7P/8 b - - 0 34",
+        "san": "Rxe4+",
+        "lan": "b4e4"
+      },
+      {
+        "before": "8/6pp/4p3/4k3/4R1K1/1P4P1/7P/8 b - - 0 34",
+        "after": "8/6pp/4p3/8/4k1K1/1P4P1/7P/8 w - - 0 35",
+        "san": "Kxe4",
+        "lan": "e5e4"
+      },
+      {
+        "before": "8/6pp/4p3/8/4k1K1/1P4P1/7P/8 w - - 0 35",
+        "after": "8/6pp/4p3/8/1P2k1K1/6P1/7P/8 b - - 0 35",
+        "san": "b4",
+        "lan": "b3b4"
+      },
+      {
+        "before": "8/6pp/4p3/8/1P2k1K1/6P1/7P/8 b - - 0 35",
+        "after": "8/6pp/8/4p3/1P2k1K1/6P1/7P/8 w - - 0 36",
+        "san": "e5",
+        "lan": "e6e5"
+      },
+      {
+        "before": "8/6pp/8/4p3/1P2k1K1/6P1/7P/8 w - - 0 36",
+        "after": "8/6pp/8/1P2p3/4k1K1/6P1/7P/8 b - - 0 36",
+        "san": "b5",
+        "lan": "b4b5"
+      }
+    ]
+  },
+  {
+    "id": "0u23h",
+    "rating": "1004",
+    "themes": "advancedPawn crushing defensiveMove endgame long rookEndgame",
+    "url": "https://lichess.org/game/UWFuqjkd#111",
+    "setup": {
+      "before": "8/8/p7/1p2p3/4P1pp/P1P1K1k1/5R2/8 w - - 0 56",
+      "after": "8/8/p7/1p2p3/4P1pp/P1P3k1/4KR2/8 b - - 1 56",
+      "san": "Ke2",
+      "lan": "e3e2"
+    },
+    "moves": [
+      {
+        "before": "8/8/p7/1p2p3/4P1pp/P1P3k1/4KR2/8 b - - 1 56",
+        "after": "8/8/p7/1p2p3/4P1p1/P1P3kp/4KR2/8 w - - 0 57",
+        "san": "h3",
+        "lan": "h4h3"
+      },
+      {
+        "before": "8/8/p7/1p2p3/4P1p1/P1P3kp/4KR2/8 w - - 0 57",
+        "after": "8/8/p7/1p2pR2/4P1p1/P1P3kp/4K3/8 b - - 1 57",
+        "san": "Rf5",
+        "lan": "f2f5"
+      },
+      {
+        "before": "8/8/p7/1p2pR2/4P1p1/P1P3kp/4K3/8 b - - 1 57",
+        "after": "8/8/p7/1p2pR2/4P1p1/P1P3k1/4K2p/8 w - - 0 58",
+        "san": "h2",
+        "lan": "h3h2"
+      },
+      {
+        "before": "8/8/p7/1p2pR2/4P1p1/P1P3k1/4K2p/8 w - - 0 58",
+        "after": "8/8/p7/1p2p2R/4P1p1/P1P3k1/4K2p/8 b - - 1 58",
+        "san": "Rh5",
+        "lan": "f5h5"
+      },
+      {
+        "before": "8/8/p7/1p2p2R/4P1p1/P1P3k1/4K2p/8 b - - 1 58",
+        "after": "8/8/p7/1p2p2R/4P1p1/P1P5/4K1kp/8 w - - 2 59",
+        "san": "Kg2",
+        "lan": "g3g2"
+      }
+    ]
+  },
+  {
+    "id": "0f1F2",
+    "rating": "1027",
+    "themes": "advancedPawn crushing defensiveMove endgame knightEndgame long promotion",
+    "url": "https://lichess.org/game/EXCwBN9m/black#120",
+    "setup": {
+      "before": "8/1kP5/1P1K1n2/8/8/8/8/8 b - - 0 60",
+      "after": "4n3/1kP5/1P1K4/8/8/8/8/8 w - - 1 61",
+      "san": "Ne8+",
+      "lan": "f6e8"
+    },
+    "moves": [
+      {
+        "before": "4n3/1kP5/1P1K4/8/8/8/8/8 w - - 1 61",
+        "after": "4n3/1kPK4/1P6/8/8/8/8/8 b - - 2 61",
+        "san": "Kd7",
+        "lan": "d6d7"
+      },
+      {
+        "before": "4n3/1kPK4/1P6/8/8/8/8/8 b - - 2 61",
+        "after": "8/1kPK4/1P3n2/8/8/8/8/8 w - - 3 62",
+        "san": "Nf6+",
+        "lan": "e8f6"
+      },
+      {
+        "before": "8/1kPK4/1P3n2/8/8/8/8/8 w - - 3 62",
+        "after": "3K4/1kP5/1P3n2/8/8/8/8/8 b - - 4 62",
+        "san": "Kd8",
+        "lan": "d7d8"
+      },
+      {
+        "before": "3K4/1kP5/1P3n2/8/8/8/8/8 b - - 4 62",
+        "after": "3K4/2P5/1k3n2/8/8/8/8/8 w - - 0 63",
+        "san": "Kxb6",
+        "lan": "b7b6"
+      },
+      {
+        "before": "3K4/2P5/1k3n2/8/8/8/8/8 w - - 0 63",
+        "after": "2QK4/8/1k3n2/8/8/8/8/8 b - - 0 63",
+        "san": "c8=Q",
+        "lan": "c7c8q"
+      }
+    ]
+  },
+  {
+    "id": "0z0t2",
+    "rating": "1058",
+    "themes": "advancedPawn bishopEndgame crushing defensiveMove endgame long promotion",
+    "url": "https://lichess.org/game/hZx956My/black#100",
+    "setup": {
+      "before": "3k4/2PP4/4K1p1/8/7p/6b1/8/8 b - - 0 50",
+      "after": "8/2kP4/4K1p1/8/7p/6b1/8/8 w - - 0 51",
+      "san": "Kxc7",
+      "lan": "d8c7"
+    },
+    "moves": [
+      {
+        "before": "8/2kP4/4K1p1/8/7p/6b1/8/8 w - - 0 51",
+        "after": "8/2kPK3/6p1/8/7p/6b1/8/8 b - - 1 51",
+        "san": "Ke7",
+        "lan": "e6e7"
+      },
+      {
+        "before": "8/2kPK3/6p1/8/7p/6b1/8/8 b - - 1 51",
+        "after": "8/2kPK3/3b2p1/8/7p/8/8/8 w - - 2 52",
+        "san": "Bd6+",
+        "lan": "g3d6"
+      },
+      {
+        "before": "8/2kPK3/3b2p1/8/7p/8/8/8 w - - 2 52",
+        "after": "4K3/2kP4/3b2p1/8/7p/8/8/8 b - - 3 52",
+        "san": "Ke8",
+        "lan": "e7e8"
+      },
+      {
+        "before": "4K3/2kP4/3b2p1/8/7p/8/8/8 b - - 3 52",
+        "after": "4K3/2kP4/3b2p1/8/8/7p/8/8 w - - 0 53",
+        "san": "h3",
+        "lan": "h4h3"
+      },
+      {
+        "before": "4K3/2kP4/3b2p1/8/8/7p/8/8 w - - 0 53",
+        "after": "3QK3/2k5/3b2p1/8/8/7p/8/8 b - - 0 53",
+        "san": "d8=Q+",
+        "lan": "d7d8q"
+      }
+    ]
+  },
+  {
+    "id": "0AEXb",
+    "rating": "753",
+    "themes": "advancedPawn backRankMate endgame mate mateIn2 promotion rookEndgame short",
+    "url": "https://lichess.org/game/bQT3il3e#69",
+    "setup": {
+      "before": "2R5/5pkp/3r2p1/8/P3p3/8/1R2pPPP/6K1 w - - 1 35",
+      "after": "8/5pkp/3r2p1/8/P3p3/8/1R2pPPP/2R3K1 b - - 2 35",
+      "san": "Rc1",
+      "lan": "c8c1"
+    },
+    "moves": [
+      {
+        "before": "8/5pkp/3r2p1/8/P3p3/8/1R2pPPP/2R3K1 b - - 2 35",
+        "after": "8/5pkp/6p1/8/P3p3/8/1R2pPPP/2Rr2K1 w - - 3 36",
+        "san": "Rd1+",
+        "lan": "d6d1"
+      },
+      {
+        "before": "8/5pkp/6p1/8/P3p3/8/1R2pPPP/2Rr2K1 w - - 3 36",
+        "after": "8/5pkp/6p1/8/P3p3/8/1R2pPPP/3R2K1 b - - 0 36",
+        "san": "Rxd1",
+        "lan": "c1d1"
+      },
+      {
+        "before": "8/5pkp/6p1/8/P3p3/8/1R2pPPP/3R2K1 b - - 0 36",
+        "after": "8/5pkp/6p1/8/P3p3/8/1R3PPP/3q2K1 w - - 0 37",
+        "san": "exd1=Q#",
+        "lan": "e2d1q"
+      }
+    ]
+  },
+  {
+    "id": "0m0Cp",
+    "rating": "686",
+    "themes": "advancedPawn crushing endgame promotion queenEndgame quietMove veryLong",
+    "url": "https://lichess.org/game/NZavumUy/black#138",
+    "setup": {
+      "before": "8/2q5/1Q4p1/K7/P5k1/8/8/8 b - - 6 69",
+      "after": "8/8/1Q4p1/K7/P5k1/2q5/8/8 w - - 7 70",
+      "san": "Qc3+",
+      "lan": "c7c3"
+    },
+    "moves": [
+      {
+        "before": "8/8/1Q4p1/K7/P5k1/2q5/8/8 w - - 7 70",
+        "after": "8/8/6p1/K7/PQ4k1/2q5/8/8 b - - 8 70",
+        "san": "Qb4+",
+        "lan": "b6b4"
+      },
+      {
+        "before": "8/8/6p1/K7/PQ4k1/2q5/8/8 b - - 8 70",
+        "after": "8/8/6p1/K7/Pq4k1/8/8/8 w - - 0 71",
+        "san": "Qxb4+",
+        "lan": "c3b4"
+      },
+      {
+        "before": "8/8/6p1/K7/Pq4k1/8/8/8 w - - 0 71",
+        "after": "8/8/6p1/8/PK4k1/8/8/8 b - - 0 71",
+        "san": "Kxb4",
+        "lan": "a5b4"
+      },
+      {
+        "before": "8/8/6p1/8/PK4k1/8/8/8 b - - 0 71",
+        "after": "8/8/8/6p1/PK4k1/8/8/8 w - - 0 72",
+        "san": "g5",
+        "lan": "g6g5"
+      },
+      {
+        "before": "8/8/8/6p1/PK4k1/8/8/8 w - - 0 72",
+        "after": "8/8/8/P5p1/1K4k1/8/8/8 b - - 0 72",
+        "san": "a5",
+        "lan": "a4a5"
+      },
+      {
+        "before": "8/8/8/P5p1/1K4k1/8/8/8 b - - 0 72",
+        "after": "8/8/8/P5p1/1K6/7k/8/8 w - - 1 73",
+        "san": "Kh3",
+        "lan": "g4h3"
+      },
+      {
+        "before": "8/8/8/P5p1/1K6/7k/8/8 w - - 1 73",
+        "after": "8/8/P7/6p1/1K6/7k/8/8 b - - 0 73",
+        "san": "a6",
+        "lan": "a5a6"
+      },
+      {
+        "before": "8/8/P7/6p1/1K6/7k/8/8 b - - 0 73",
+        "after": "8/8/P7/8/1K4p1/7k/8/8 w - - 0 74",
+        "san": "g4",
+        "lan": "g5g4"
+      },
+      {
+        "before": "8/8/P7/8/1K4p1/7k/8/8 w - - 0 74",
+        "after": "8/P7/8/8/1K4p1/7k/8/8 b - - 0 74",
+        "san": "a7",
+        "lan": "a6a7"
+      },
+      {
+        "before": "8/P7/8/8/1K4p1/7k/8/8 b - - 0 74",
+        "after": "8/P7/8/8/1K6/6pk/8/8 w - - 0 75",
+        "san": "g3",
+        "lan": "g4g3"
+      },
+      {
+        "before": "8/P7/8/8/1K6/6pk/8/8 w - - 0 75",
+        "after": "Q7/8/8/8/1K6/6pk/8/8 b - - 0 75",
+        "san": "a8=Q",
+        "lan": "a7a8q"
+      }
+    ]
+  }
+]

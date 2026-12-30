@@ -1,0 +1,10 @@
+const {chromium}=require('playwright')
+;(async()=>{const b=await chromium.launch({channel:'msedge'});try{
+ const p=await b.newPage({viewport:{width:1280,height:900},deviceScaleFactor:0.65})
+ p.on('pageerror',console.log)
+ await p.goto('http://127.0.0.1:4173/')
+ await p.waitForTimeout(300)
+ await p.screenshot({path:'artifacts/screens/home.png'})
+ await p.getByText('Continue training').click({timeout:2000})
+ await p.screenshot({path:'artifacts/screens/lesson.png'})
+}finally{await b.close()}})()

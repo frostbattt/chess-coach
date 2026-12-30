@@ -1,0 +1,23 @@
+[
+  {
+    "title": "Develop behind the queen",
+    "eco": "B01",
+    "name": "Scandinavian Defense: Classical Variation",
+    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qa5 4. d4 Nf6 5. Nf3 Bf5",
+    "plan": "Move the queen to a5 and watch the diagonal to the white king. Bring out the knight and bishop to contest e4."
+  },
+  {
+    "title": "Retreat to d6",
+    "eco": "B01",
+    "name": "Scandinavian Defense: Bronstein Variation",
+    "pgn": "1. e4 d5 2. exd5 Qxd5 3. Nc3 Qd6 4. d4 Nf6 5. Nf3 a6",
+    "plan": "Keep the queen close to the center on d6. Watch for a knight attack from b5 and take that square away with the a-pawn."
+  },
+  {
+    "title": "Recapture with a knight",
+    "eco": "B01",
+    "name": "Scandinavian Defense: Kiel Variation",
+    "pgn": "1. e4 d5 2. exd5 Nf6 3. d4 Nxd5 4. c4 Nb4",
+    "plan": "Use the knight to recover the pawn on d5. When White attacks it with the c-pawn, look for a way to put pressure on c2."
+  }
+]

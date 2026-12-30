@@ -1,0 +1,14 @@
+[
+  "catalog.cjs",
+  "verify.mjs",
+  "opening-verify.cjs",
+  "expanded-verify.cjs",
+  "repertoire-verify.cjs",
+  "phase-verify.cjs",
+  "more-verify.cjs",
+  "strategy-verify.cjs",
+  "technique-verify.cjs",
+  "branches.cjs",
+  "decisions.cjs",
+  "published.cjs"
+]

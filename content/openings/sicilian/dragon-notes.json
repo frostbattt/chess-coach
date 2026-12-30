@@ -1,0 +1,19 @@
+{
+  "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 e4": "White takes central space, controls d5 and opens the diagonal for the bishop on f1.",
+  "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1 c5": "Black controls d4 from the side. If White pushes the d-pawn two squares, Black can exchange the c-pawn for it.",
+  "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2 Nf3": "White develops a knight that can recapture on d4 after the pawns trade.",
+  "rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2 d6": "Black controls e5 and opens the diagonal for the bishop on c8.",
+  "rnbqkbnr/pp2pppp/3p4/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3 d4": "White challenges the pawn on c5. A trade on d4 will give the knight on f3 a central square.",
+  "rnbqkbnr/pp2pppp/3p4/2p5/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3 cxd4": "Black trades a side pawn for a central pawn. Look down the c-file to see where a black rook might later go.",
+  "rnbqkbnr/pp2pppp/3p4/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4 Nxd4": "The knight recaptures and attacks c6. From d4 it also watches the squares b5 and f5.",
+  "rnbqkbnr/pp2pppp/3p4/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq - 0 4 Nf6": "Black develops with a threat against the undefended pawn on e4.",
+  "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 1 5 Nc3": "The knight protects e4 and adds pressure on d5. Both white knights are now in play.",
+  "rnbqkb1r/pp2pppp/3p1n2/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq - 2 5 g6": "Black makes room for the bishop on g7. From there it will look toward the center once the knight on f6 moves.",
+  "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 0 6 Be2": "White develops the bishop and clears f1. The king can now castle on the kingside.",
+  "rnbqkb1r/pp2pp1p/3p1np1/8/3NP3/2N5/PPP1BPPP/R1BQK2R b KQkq - 1 6 Bg7": "The bishop takes its place on the long diagonal. Black has now cleared the way to castle kingside.",
+  "rnbqk2r/pp2ppbp/3p1np1/8/3NP3/2N5/PPP1BPPP/R1BQK2R w KQkq - 2 7 O-O": "White moves the king behind three pawns and brings the rook to f1 in one move.",
+  "rnbqk2r/pp2ppbp/3p1np1/8/3NP3/2N5/PPP1BPPP/R1BQ1RK1 b kq - 3 7 O-O": "Black tucks the king behind the bishop on g7 and brings the rook to f8.",
+  "rnbq1rk1/pp2ppbp/3p1np1/8/3NP3/2N5/PPP1BPPP/R1BQ1RK1 w - - 4 8 Be3": "White develops the bishop to protect the knight on d4. It also watches the diagonal through f4 and g5 to h6.",
+  "rnbq1rk1/pp2ppbp/3p1np1/8/3NP3/2N1B3/PPP1BPPP/R2Q1RK1 b - - 5 8 Nc6": "Black challenges the knight on d4 and takes control of e5.",
+  "r1bq1rk1/pp2ppbp/2np1np1/8/3NP3/2N1B3/PPP1BPPP/R2Q1RK1 w - - 6 9 Qd2": "White lines up the queen behind the bishop on e3. The queen can now support a bishop move to h6, and the two rooks can see each other."
+}

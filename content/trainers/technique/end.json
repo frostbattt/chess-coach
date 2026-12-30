@@ -1,0 +1,102 @@
+{
+  "0julM": {
+    "title": "Bring the king across the third rank",
+    "goal": "Reach the g-pawn while your rook watches its next step.",
+    "why": [
+      "Step toward g3. Your rook on b2 already covers g2 from the side.",
+      "Black brings the king to f1 to protect g2, the square the pawn needs next.",
+      "Keep walking along the third rank. From e3 your king is one step away from attacking the pawn.",
+      "Black clears g1 for promotion. The rook on h1 also covers h3, but it cannot stop your king reaching f3.",
+      "Your king now attacks g3 and covers g2 alongside your rook. Black's king on f1 cannot protect the pawn where it stands."
+    ],
+    "lesson": "A distant rook can watch a pawn's next square while the king approaches. Count how many king moves it takes to attack the pawn and check which squares the enemy king protects.",
+    "question": "How can White add a second defender to g2?",
+    "answer": "Walk the king to f3 and leave the rook on the second rank.",
+    "trap": "Move the rook closer to g2 along the second rank.",
+    "feedback": "The rook already reaches g2 from b2. Only the king's approach adds a second piece and puts pressure on g3."
+  },
+  "0HADi": {
+    "title": "Follow the king from a distance",
+    "goal": "Check Black away from the g-pawn while keeping your rook out of reach.",
+    "why": [
+      "Check down the f-file. With three empty squares between rook and king, Black cannot attack your rook with a single king move.",
+      "Black steps to e3, still protecting the rook on e2 but leaving the g4 pawn unguarded.",
+      "Slide one file across to check again. The king on e3 now stands between your rook and Black's rook on e2."
+    ],
+    "lesson": "Checking distance gives your rook room to follow a king. Look beyond the king after each check. A piece behind it may become a target when the king moves.",
+    "question": "Where can the rook give repeated checks safely?",
+    "answer": "On the seventh rank, switching files to follow the king.",
+    "trap": "Right beside the king, so the checks are closer.",
+    "feedback": "A nearby rook may be captured. From the seventh rank you can change files without bringing the rook within the king's reach."
+  },
+  "0RwoN": {
+    "title": "Check from the side",
+    "goal": "Keep White busy answering checks while your king stays near g6.",
+    "why": [
+      "Check across the fifth rank. The empty c5, d5 and e5 squares give your rook plenty of distance from White's king.",
+      "White steps toward the rook and protects f6. The white rook on f6 now sits directly behind its king as seen from the b-file.",
+      "Follow the king up one rank. The check runs through c6 and d6, with the rook on f6 next in line."
+    ],
+    "lesson": "Before checking from the side, count the empty squares between rook and king. A king approaching the rook reduces that distance. Here the second check also lines up both white pieces.",
+    "question": "How can Black make White respond immediately?",
+    "answer": "Use the open fifth rank to check from b5.",
+    "trap": "Bring the rook close to the g-pawn without checking.",
+    "feedback": "A check forces White to address the threat to the king. From the b-file the rook can follow the king without moving into its reach."
+  },
+  "0L2xO": {
+    "title": "Shield the new queen",
+    "goal": "Promote on b8 and prepare a rook block against a check from behind.",
+    "why": [
+      "Leave the c-file and stand behind the pawn. From b6 your king protects b7 and the future blocking square b5.",
+      "Black pushes toward g1. Your b-pawn needs only one more move.",
+      "Promote now. Your king and queen share the b-file, so look for a check from below.",
+      "Black checks up the b-file. Moving the king off that file would expose the queen on b8 to the rook.",
+      "Slide your rook across from d5. It blocks the check on b5, where your king protects it, and keeps the queen safe."
+    ],
+    "lesson": "A rook can check a king and attack a queen behind it. This is called a skewer. Before stepping aside, look for a protected square where you can block the check.",
+    "question": "What makes b6 a useful square for the king?",
+    "answer": "It protects a rook block on b5 after promotion.",
+    "trap": "It lets the king step off the b-file safely after any check.",
+    "feedback": "The queen will be behind your king on b8. Blocking on b5 keeps the enemy rook from reaching her."
+  },
+  "0KFE3": {
+    "title": "Free the promotion square",
+    "goal": "Drive the rook off a8, then use your own rook to stop the g-pawn.",
+    "why": [
+      "Attack the rook on a8 with your king. From b7 the king also guards a6 and a7.",
+      "Black saves the rook and lines it up behind the g-pawn. The black king on g7 still blocks that file.",
+      "Push to a7. Your king protects both the pawn and its promotion square.",
+      "Black clears the g-file so the rook on g8 can protect g3.",
+      "Swing the rook onto the third rank. From a3 it attacks g3 while still supporting a7 from behind.",
+      "Black's king approaches the pawn but is still too far away to capture a rook on g3.",
+      "Remove the pawn. If Black's rook takes yours, it will leave the eighth rank.",
+      "Black recaptures on g3 and gives up control of a8.",
+      "Promote on a8. Black's only pawn is gone and the rook is far from the new queen."
+    ],
+    "lesson": "A rook behind your passed pawn can often move sideways to deal with a second threat. Check what the opposing rook must give up to recapture before offering your rook.",
+    "question": "Why can White afford to offer the rook on g3?",
+    "answer": "The recapture pulls Black's rook away from a8.",
+    "trap": "The white king can recapture on g3.",
+    "feedback": "Your king belongs on b7. It supports promotion while the rook removes Black's pawn and draws the opposing rook off the back rank."
+  },
+  "0HwEu": {
+    "title": "Catch a pawn from behind",
+    "goal": "Get the rook onto the h-file before Black promotes and keep your king near g8.",
+    "why": [
+      "Escape the check and cover g8. Your king also protects the pawn on g6.",
+      "Black reaches h2. The rook on f2 protects the pawn along the second rank.",
+      "Check up the e-file on the way across. Black must answer before promoting.",
+      "Black steps to d7, farther from your pawn. Your rook has a clear path along the third rank to h3.",
+      "Get behind the pawn. When it moves to h1, it will open the path for your rook to capture the new queen.",
+      "Black keeps h2 protected and attacks g6 from below. Your pawn shields your king from a check along the g-file.",
+      "From f7 your king still guards g6 and g8. It also clears g7 for your pawn.",
+      "Black promotes, but the new queen gives no check. The h2 square is now empty.",
+      "Capture through h2. Black's rook guards h2 from the side, but it cannot protect the queen on h1."
+    ],
+    "lesson": "A rook behind an enemy passed pawn gains a longer line as the pawn advances. Before relying on that defense, check whether promotion comes with check and whether the new queen will be protected.",
+    "question": "How can White handle the pawn on h2?",
+    "answer": "Place the rook behind it and capture on h1 after promotion.",
+    "trap": "Capture on h2 immediately once the rook reaches h3.",
+    "feedback": "Black's rook protects h2 along the second rank. On h1 the new queen will be outside that protection."
+  }
+}

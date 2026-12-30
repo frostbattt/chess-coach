@@ -1,0 +1,92 @@
+{
+  "0pX3b": {
+    "title": "Build a shelter for the king",
+    "goal": "Use the rook to interrupt the checks and give your king cover.",
+    "why": [
+      "The rook blocks the second rank and attacks the queen. Your king guards the rook on b2.",
+      "Black switches to a check down the c-file. The queen also attacks the knight on c5.",
+      "The king steps behind the rook and still protects it. Your queen and bishop can stay near the black king."
+    ],
+    "lesson": "When a queen checks across open ground, look for a piece your king can protect as it blocks. Picture where your king can hide if the queen changes direction.",
+    "question": "How can White find shelter with so few pawns left?",
+    "answer": "Use a protected piece as cover.",
+    "trap": "Run toward the center for more space.",
+    "feedback": "The queen has open lines through the center. The rook can cut off one line while giving the king a sheltered square behind it."
+  },
+  "05x7b": {
+    "title": "Guard the exposed corner",
+    "goal": "Break the queen's diagonal and keep a defender close to the king.",
+    "why": [
+      "The bishop cuts the diagonal from f6 to h8 and attacks the queen. The king protects the bishop.",
+      "White keeps checking by switching to the open h-file.",
+      "The king leaves the h-file and steps behind the bishop. It still guards g7."
+    ],
+    "lesson": "Without a pawn shield, a nearby bishop can cover the approach to your king. Look for a block that attacks the checking piece and gives the king cover on the next turn.",
+    "question": "What would help Black withstand repeated queen checks?",
+    "answer": "Bring a defender next to the king.",
+    "trap": "Keep the diagonal open and rely on king moves.",
+    "feedback": "The queen already controls the long diagonal into the corner. The bishop can interrupt that line and stay close enough to help against a second check."
+  },
+  "08Ag8": {
+    "title": "Is the checking rook protected?",
+    "goal": "Remove the closest attacker and meet the queen's follow-up check.",
+    "why": [
+      "No white piece guards g7. The king can take the rook even though the white queen is nearby.",
+      "The queen checks along the g-file. Only g6 lies between the queen and king.",
+      "The knight fills that gap. Both the king and the f7-pawn protect it."
+    ],
+    "lesson": "Before retreating from a check, see whether the attacker has support. If your king can capture it, look one check further and find a safe reply before committing.",
+    "question": "How should Black judge the rook's invasion?",
+    "answer": "Remove the unsupported attacker if the next check is manageable.",
+    "trap": "Keep the king on the back rank at all costs.",
+    "feedback": "The rook has no defender, and Black has a knight close enough to block a queen check. Leaving the rook near the king would give White two attacking pieces."
+  },
+  "0l8sE": {
+    "title": "Make the checking queen pay",
+    "goal": "Use protected blocks to turn White's checks into a favorable trade.",
+    "why": [
+      "The bishop blocks the diagonal and attacks the queen on c5. Both the rook and king defend d6.",
+      "White grabs a pawn with check along the seventh rank, bringing the queen to the edge of the board.",
+      "The rook blocks the check and attacks the queen. The king guards d7, and the bishop covers the queen's escape square b8.",
+      "White takes the rook with check. The queen now stands beside the black king without support.",
+      "The king takes the queen. Black has given up a rook and pawn for a queen."
+    ],
+    "lesson": "A piece offered on a protected square can be a good trade if the opponent must spend a more valuable piece to take it. Count the whole sequence through the last recapture.",
+    "question": "How can Black turn the queen's activity into a weakness?",
+    "answer": "Block with defended pieces that attack the queen.",
+    "trap": "Keep every piece out of the queen's reach.",
+    "feedback": "Black's king can support the pieces blocking the checks. That makes a capture costly for a queen operating far from its teammates."
+  },
+  "0iL9Y": {
+    "title": "Count both rooks before trading",
+    "goal": "Win the queen while accounting for Black's counterattack on the g-file.",
+    "why": [
+      "The f2-rook attacks the queen up the h-file. Black's own h6-pawn blocks the queen's retreat toward the king.",
+      "Black removes the g6-pawn and opens a straight path to the white rook on g1.",
+      "White takes the queen, accepting that the other rook is exposed.",
+      "Black takes the g1-rook with check across the first rank. Include that rook in the cost of winning the queen.",
+      "The king leaves the first rank. White has traded a rook and pawn for the queen, though Black still has two active rooks."
+    ],
+    "lesson": "When both sides can capture, count what each side takes before judging the trade. Then check whose pieces are active, since even a favorable trade can leave your king exposed.",
+    "question": "How should White compare the threats on the g-file and h-file?",
+    "answer": "Weigh the queen against the full cost of the counterattack.",
+    "trap": "Preserve the advanced pawn to keep the g-file closed.",
+    "feedback": "The black queen has little room on the h-file. Losing the advanced pawn and a rook is an acceptable price for it, provided White can escape the check."
+  },
+  "0CIT3": {
+    "title": "Look past the checks",
+    "goal": "Decide whether White's attack justifies giving up a rook.",
+    "why": [
+      "The e-pawn takes the checking rook. Black gains a rook but must still deal with the bishop aimed at g7.",
+      "White trades off Black's bishop with check, drawing the king onto the g-file.",
+      "The king takes the bishop safely. White has now lost two attackers, the rook and bishop.",
+      "White brings the queen into the attack with a check up the open g-file.",
+      "The king steps off the g-file and guards the pawn on f6. Black still has both rooks, while White has one."
+    ],
+    "lesson": "Checks give an attacker time to bring more pieces into play. When judging a sacrifice, count how many attackers remain after each exchange and look for a safe square against the next check.",
+    "question": "How should Black evaluate the rook sacrifice?",
+    "answer": "Count the remaining attackers and check the escape squares.",
+    "trap": "Decline the material to keep the pawn shield intact.",
+    "feedback": "The pawn can eliminate a rook immediately, and exchanging bishops removes another attacker. White's queen can still give checks, but the king has room to escape."
+  }
+}

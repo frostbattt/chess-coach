@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Deutz Gambit",
+    "plan": "Castle before challenging the center. Compare this with the Center Attack, where White prepares d4 with c3.",
+    "eco": "C50",
+    "name": "Italian Game: Deutz Gambit",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O Nf6 5. d4"
+  },
+  {
+    "title": "Fried Liver Attack",
+    "plan": "Study what changes when Black recaptures on d5 with a knight. White can offer a knight to draw the black king out.",
+    "eco": "C57",
+    "name": "Italian Game: Two Knights Defense, Fried Liver Attack",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 6. Nxf7"
+  },
+  {
+    "title": "Lolli Attack",
+    "plan": "Compare an immediate jump to f7 with opening the center first. White brings another pawn into the fight.",
+    "eco": "C57",
+    "name": "Italian Game: Two Knights Defense, Lolli Attack",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Nf6 4. Ng5 d5 5. exd5 Nxd5 6. d4"
+  },
+  {
+    "title": "Hungarian Defense",
+    "plan": "Black keeps the bishop close to home. Watch White open the center and chase the knight with a pawn.",
+    "eco": "C50",
+    "name": "Italian Game: Hungarian Defense, Tartakower Variation",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Be7 4. d4 exd4 5. c3 Nf6 6. e5 Ne4"
+  }
+]

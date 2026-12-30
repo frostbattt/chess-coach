@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Accepted · Classical",
+    "eco": "D27",
+    "name": "Queen's Gambit Accepted: Classical Defense, Main Line",
+    "pgn": "1. d4 d5 2. c4 dxc4 3. Nf3 Nf6 4. e3 e6 5. Bxc4 c5 6. O-O a6 7. Nc3",
+    "plan": "Recover the offered pawn through development. Watch how Black attacks d4 and prepares to chase the bishop."
+  },
+  {
+    "title": "Declined · Orthodox",
+    "eco": "D61",
+    "name": "Queen's Gambit Declined: Orthodox Defense, Rubinstein Variation",
+    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. Bg5 Be7 5. e3 O-O 6. Nf3 Nbd7 7. Qc2 c5",
+    "plan": "See how Black breaks a pin, castles and then strikes at the center."
+  },
+  {
+    "title": "Declined · Exchange",
+    "eco": "D35",
+    "name": "Queen's Gambit Declined: Exchange Variation",
+    "pgn": "1. d4 d5 2. c4 e6 3. Nc3 Nf6 4. e3 Be7 5. cxd5 exd5 6. Bd3 O-O 7. Nf3 c6",
+    "plan": "Trade the c-pawn for a central pawn. Notice which side now has more pawns on the queenside."
+  },
+  {
+    "title": "Slav · Czech Variation",
+    "eco": "D17",
+    "name": "Slav Defense: Czech Variation, Wiesbaden Variation",
+    "pgn": "1. d4 d5 2. c4 c6 3. Nf3 Nf6 4. Nc3 dxc4 5. a4 Bf5 6. Ne5 e6",
+    "plan": "Compare supporting d5 with the c-pawn and the e-pawn. In this line Black develops the light-squared bishop before closing its diagonal."
+  }
+]
