@@ -1,0 +1,16 @@
+{
+  "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 e4": "White takes central space, controls d5 and opens the diagonal for the bishop on f1.",
+  "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1 c5": "Black controls d4 from the side. If White pushes the d-pawn two squares, Black can exchange the c-pawn for it.",
+  "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2 Nf3": "White develops a knight that can recapture on d4 after the pawns trade.",
+  "rnbqkbnr/pp1ppppp/8/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2 Nc6": "Black develops a knight and puts a second attacker on d4 alongside the pawn on c5.",
+  "r1bqkbnr/pp1ppppp/2n5/2p5/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3 d4": "White challenges the pawn on c5. A trade on d4 will give the knight on f3 a central square.",
+  "r1bqkbnr/pp1ppppp/2n5/2p5/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3 cxd4": "Black trades a side pawn for a central pawn. Look down the c-file to see where a black rook might later go.",
+  "r1bqkbnr/pp1ppppp/2n5/8/3pP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 4 Nxd4": "The knight recaptures and attacks c6. From d4 it also watches the squares b5 and f5.",
+  "r1bqkbnr/pp1ppppp/2n5/8/3NP3/8/PPP2PPP/RNBQKB1R b KQkq - 0 4 g6": "Black prepares to develop the bishop on g7 and keeps the option of pushing the d-pawn two squares in one move.",
+  "r1bqkbnr/pp1ppp1p/2n3p1/8/3NP3/8/PPP2PPP/RNBQKB1R w KQkq - 0 5 Nc3": "White develops the second knight to protect e4 and help control d5.",
+  "r1bqkbnr/pp1ppp1p/2n3p1/8/3NP3/2N5/PPP2PPP/R1BQKB1R b KQkq - 1 5 Bg7": "The bishop looks straight at the knight on d4. Count the black pieces attacking that knight now.",
+  "r1bqk1nr/pp1pppbp/2n3p1/8/3NP3/2N5/PPP2PPP/R1BQKB1R w KQkq - 2 6 Be3": "White adds a defender to d4. The bishop and queen now both protect the knight.",
+  "r1bqk1nr/pp1pppbp/2n3p1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R b KQkq - 3 6 Nf6": "Black develops a knight with an attack on e4. The white knight on c3 already guards that pawn.",
+  "r1bqk2r/pp1pppbp/2n2np1/8/3NP3/2N1B3/PPP2PPP/R2QKB1R w KQkq - 4 7 Bc4": "White points the bishop toward f7. Along the way it covers d5, making a central pawn push harder for Black.",
+  "r1bqk2r/pp1pppbp/2n2np1/8/2BNP3/2N1B3/PPP2PPP/R2QK2R b KQkq - 5 7 d6": "Black controls e5 so a white pawn there could be captured. Pushing straight to d5 would challenge a square already covered by the bishop on c4 and knight on c3."
+}

@@ -21,7 +21,7 @@ type Props={direct:boolean,p:Progress,save:(fn:(old:Progress)=>Progress)=>void,e
 export default function Italian({direct,p,save,exit,course,paused}:Props){
  const {indexes,groups,root,name}=courses[course]
  const saved=p.opening&&indexes.includes(p.opening.route)?p.opening:undefined
- const [side,choose]=useState<'w'|'b'>(saved?.side??([2,3,4,9].includes(course)?'b':'w'))
+ const [side,choose]=useState<'w'|'b'>(saved?.side??([2,3,4,9,10,11].includes(course)?'b':'w'))
  const [map,setMap]=useState(!direct),[hint,setHint]=useState(false),[feedback,setFeedback]=useState('')
  const [animation,animate]=useState('')
  const resume=saved&&(saved.side??'w')===side?saved:undefined

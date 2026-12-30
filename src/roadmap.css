@@ -24,4 +24,37 @@
 
 .roadmap .stages button{justify-content:flex-start;min-width:0}
 .roadmap .stages button small{margin-top:auto}
-@media(max-width:980px){.roadmap:not(.phase .roadmap) .stages{grid-template-columns:repeat(4,1fr);row-gap:14px}.roadmap .stages:before{display:none}}
+@media(max-width:980px){.roadmap .stages:before{display:none}}
+
+.opening-map{container-type:inline-size}
+.map-progress,.map-summary,.map-summary small,.map-goal{display:flex;align-items:center;gap:6px}
+.map-progress{margin:14px 0 7px;gap:3px}
+.map-progress span,.map-progress i{height:8px;border-radius:6px;background:var(--line)}
+.map-progress i{display:block;background:var(--primary)}
+.map-summary{justify-content:space-between;flex-wrap:wrap}
+.map-summary small{font-size:13px}
+.map-summary svg,.map-goal{color:var(--primary)}
+.opening-map.roadmap .stages{grid-template-columns:repeat(var(--stage-count),minmax(0,1fr));gap:14px 5px}
+.opening-map .stages:before{inset-inline:5%}
+.opening-map .stages button{font-size:13px;line-height:1.35;overflow-wrap:anywhere}
+.opening-map .stages button[aria-pressed=true] span,.opening-map .stages .passed span{background:var(--primary);color:var(--paper)}
+.opening-map .guide>*{min-width:0}
+.opening-map .stage-heading{font-weight:650}
+.opening-map .guide p{margin-bottom:13px}
+.map-goal{font-size:14px;font-weight:600;padding:12px 0 15px;border-top:1px solid color-mix(in srgb,var(--primary) 18%,transparent)}
+.opening-map .stage-list{position:relative;margin-top:8px;overscroll-behavior:contain}
+.opening-map .stage-list .label{min-width:0;overflow-wrap:anywhere}
+.opening-map .stage-list .current .pin{background:var(--primary);color:var(--paper)}
+@container (max-width:970px){
+ .opening-map.roadmap .stages{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .opening-map .stages:before{display:none}
+}
+@container (max-width:620px){
+ .opening-map.roadmap .stages{row-gap:6px;margin:16px 0 10px}
+ .opening-map .stages b,.opening-map .stages small{display:none}
+ .opening-map .stages button span{width:32px;height:32px}
+ .opening-map .map-summary small,.opening-map .guide .line small{font-size:12px}
+ .opening-map .stage-list button>small{display:block;font-size:11px}
+ .opening-map .stage-list button>svg{display:none}
+ .opening-map .stage-list{padding-right:0}
+}

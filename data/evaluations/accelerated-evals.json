@@ -1,0 +1,159 @@
+{
+  "r1bqk2r/pp1pppbp/2n2np1/8/2BNP3/2N1B3/PPP2PPP/R2QK2R b KQkq - 5 7": [
+    {
+      "san": "O-O",
+      "score": -39,
+      "depth": 14
+    },
+    {
+      "san": "d6",
+      "score": -41,
+      "depth": 14
+    },
+    {
+      "san": "Qa5",
+      "score": -45,
+      "depth": 14
+    },
+    {
+      "san": "Qc7",
+      "score": -68,
+      "depth": 14
+    },
+    {
+      "san": "Na5",
+      "score": -68,
+      "depth": 14
+    },
+    {
+      "san": "Nxd4",
+      "score": -75,
+      "depth": 14
+    },
+    {
+      "san": "h5",
+      "score": -82,
+      "depth": 14
+    },
+    {
+      "san": "Rb8",
+      "score": -82,
+      "depth": 14
+    },
+    {
+      "san": "h6",
+      "score": -87,
+      "depth": 14
+    },
+    {
+      "san": "e6",
+      "score": -92,
+      "depth": 14
+    },
+    {
+      "san": "Ne5",
+      "score": -100,
+      "depth": 14
+    },
+    {
+      "san": "Ng4",
+      "score": -100,
+      "depth": 14
+    },
+    {
+      "san": "a5",
+      "score": -100,
+      "depth": 14
+    },
+    {
+      "san": "d5",
+      "score": -107,
+      "depth": 14
+    },
+    {
+      "san": "b6",
+      "score": -107,
+      "depth": 14
+    },
+    {
+      "san": "Nh5",
+      "score": -120,
+      "depth": 14
+    },
+    {
+      "san": "a6",
+      "score": -124,
+      "depth": 14
+    },
+    {
+      "san": "Qb6",
+      "score": -125,
+      "depth": 14
+    },
+    {
+      "san": "b5",
+      "score": -146,
+      "depth": 14
+    },
+    {
+      "san": "Ng8",
+      "score": -148,
+      "depth": 14
+    },
+    {
+      "san": "Kf8",
+      "score": -151,
+      "depth": 14
+    },
+    {
+      "san": "Rf8",
+      "score": -168,
+      "depth": 14
+    },
+    {
+      "san": "Rg8",
+      "score": -201,
+      "depth": 14
+    },
+    {
+      "san": "e5",
+      "score": -206,
+      "depth": 14
+    },
+    {
+      "san": "Nb4",
+      "score": -268,
+      "depth": 14
+    },
+    {
+      "san": "g5",
+      "score": -279,
+      "depth": 14
+    },
+    {
+      "san": "Bf8",
+      "score": -291,
+      "depth": 14
+    },
+    {
+      "san": "Nxe4",
+      "score": -303,
+      "depth": 14
+    },
+    {
+      "san": "Nb8",
+      "score": -339,
+      "depth": 14
+    },
+    {
+      "san": "Bh6",
+      "score": -699,
+      "depth": 14
+    },
+    {
+      "san": "Nd5",
+      "score": -716,
+      "depth": 14
+    }
+  ]
+}

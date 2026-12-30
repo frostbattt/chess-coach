@@ -1,0 +1,23 @@
+[
+  {
+    "eco": "C41",
+    "name": "Philidor Defense",
+    "pgn": "1. e4 e5 2. Nf3 d6 3. Bc4 Be7",
+    "title": "Make room to castle",
+    "plan": "When White develops the bishop early, clear the way for your king."
+  },
+  {
+    "eco": "C41",
+    "name": "Philidor Defense: Exchange Variation",
+    "pgn": "1. e4 e5 2. Nf3 d6 3. d4 exd4 4. Nxd4",
+    "title": "Trade on d4",
+    "plan": "Notice which white piece gets an active square when you exchange pawns."
+  },
+  {
+    "eco": "C41",
+    "name": "Philidor Defense: Nimzowitsch Variation",
+    "pgn": "1. e4 e5 2. Nf3 d6 3. d4 Nf6",
+    "title": "Counterattack e4",
+    "plan": "Keep the central tension and develop with a threat."
+  }
+]

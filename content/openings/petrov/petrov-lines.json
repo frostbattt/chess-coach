@@ -1,0 +1,23 @@
+[
+  {
+    "eco": "C42",
+    "name": "Petrov's Defense",
+    "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4",
+    "title": "Chase before taking",
+    "plan": "Drive the knight off e5 before recovering the pawn."
+  },
+  {
+    "eco": "C42",
+    "name": "Petrov's Defense: Classical Attack, Mason Variation",
+    "pgn": "1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Be7 7. O-O O-O",
+    "title": "Mason · castle safely",
+    "plan": "Anchor the knight with a pawn and bring your king to safety."
+  },
+  {
+    "eco": "C43",
+    "name": "Petrov's Defense: Modern Attack",
+    "pgn": "1. e4 e5 2. Nf3 Nf6 3. d4 exd4",
+    "title": "Modern · meet d4",
+    "plan": "When White pushes d4 instead of taking on e5, change your capture."
+  }
+]

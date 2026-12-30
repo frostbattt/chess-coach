@@ -18,5 +18,9 @@
   "classical": "caro-kann/classical",
   "dragon": "sicilian/dragon",
   "advance": "french/advance",
-  "slav": "queens-gambit/slav"
+  "slav": "queens-gambit/slav",
+  "philidor": "philidor/philidor",
+  "petrov": "petrov/petrov",
+  "accelerated": "accelerated/accelerated",
+  "tarrasch": "tarrasch/tarrasch"
 }

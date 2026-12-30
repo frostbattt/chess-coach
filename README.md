@@ -34,13 +34,19 @@ See [the project map](PROJECT.md) for authoring, source files and verification.
 
 Open Practice and choose Start guided line. The first stage uses the Italian as White and the Caro-Kann and Queen’s Gambit Declined as Black. Follow the arrows for your side, then play from memory without hints. Continue roadmap brings you to your next step. A step counts when recalled with the suggested color. Prior progress from the opening library counts automatically for the matching side.
 
-Select any of the eight numbered stages to preview it. Selecting a row launches that line directly. The most recent unfinished line can resume from its saved position. All openings and puzzles remain available below the roadmap. The move and capture clips are personal project assets. Check rights before distributing them.
+Select any of the eleven numbered stages to preview it. Selecting a row launches that line directly. The most recent unfinished line can resume from its saved position. All openings and puzzles remain available below the roadmap. The move and capture clips are personal project assets. Check rights before distributing them.
+
+## Choosing a defense
+
+Try stage 9 as Black to defend e5 with a pawn. In stage 10, answer the same knight attack by attacking e4 instead. Compare the positions after White takes on e5 and after White plays d4. Stage 11 revisits the Dragon and Tarrasch. Before following the arrow, name one square the next move will control.
+
+The progress bar fills with unaided recalls. A guided finish counts toward your study total. Return to Practice to pick up the last unfinished stage or choose Back to my step for the earliest gap.
 
 ## Offline opening courses
 
-Open Practice and choose Italian Game, Vienna Game, Caro-Kann Defense, Sicilian Defense, French Defense, Queen’s Gambit, Ruy Lopez or London System. Choose White or Black and select a line. Your side appears at the bottom. The opponent moves automatically. Moves & reasons shows the explanations for both sides. Mixed practice chooses among recorded replies that match the moves so far. Where there is only one reply, it repeats. The gear menu has a Move sounds switch. The highlighted move and arrow show where to go. Select a previous move in the notation to revisit it in guided mode. Use Last branch to compare continuations, or choose another branch directly in the Why panel. Play from memory removes the arrows. Asking for a hint makes the current recall run assisted. The tree tracks study and unassisted recall separately. First completion earns 5 XP for study and 15 for recall.
+Open Practice and choose Italian Game, Vienna Game, Caro-Kann Defense, Sicilian Defense, French Defense, Queen’s Gambit, Ruy Lopez, London System, Scotch Game, Scandinavian Defense, Philidor Defense or Petrov Defense. Choose White or Black and select a line. Your side appears at the bottom. The opponent moves automatically. Moves & reasons shows the explanations for both sides. Mixed practice chooses among recorded replies that match the moves so far. Where there is only one reply, it repeats. The gear menu has a Move sounds switch. The highlighted move and arrow show where to go. Select a previous move in the notation to revisit it in guided mode. Use Last branch to compare continuations, or choose another branch directly in the Why panel. Play from memory removes the arrows. Asking for a hint makes the current recall run assisted. The tree tracks study and unassisted recall separately. First completion earns 5 XP for study and 15 for recall.
 
-The ten courses cover 54 selected lines. Engine scores are from the side moving, in pawn units. Good alternatives within 0.30 of the top evaluation are acknowledged. To complete a specific line, play its recorded moves. All course data ships with the app. External references require internet access. If an older version appears, reload once, close all Chess Coach tabs and reopen with the launcher to activate the updated cache.
+The twelve courses cover 62 selected lines. Engine scores are from the side moving, in pawn units. Good alternatives within 0.30 of the top evaluation are acknowledged. To complete a specific line, play its recorded moves. All course data ships with the app. External references require internet access. If an older version appears, reload once, close all Chess Coach tabs and reopen with the launcher to activate the updated cache.
 
 Use the gear for Forest, Coast or Plum app colors. Board colors and dark mode remain independent.
 

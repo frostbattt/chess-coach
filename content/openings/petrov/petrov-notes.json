@@ -1,0 +1,18 @@
+{
+  "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 e4": "White takes central space, controls d5 and opens the diagonal for the bishop on f1.",
+  "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1 e5": "Black matches White in the center. The pawn controls d4 and clears a path for the bishop on f8.",
+  "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2 Nf3": "White develops a knight with a threat against the e5 pawn. The knight also helps control d4.",
+  "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2 Nf6": "Black develops and attacks e4. Both sides now have a knight aiming at an undefended pawn.",
+  "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3 Nxe5": "White takes the loose pawn on e5. Watch for a pawn attack on this knight.",
+  "rnbqkb1r/pppp1ppp/5n2/4N3/4P3/8/PPPP1PPP/RNBQKB1R b KQkq - 0 3 d6": "Black attacks the knight first. Taking on e4 immediately would let White play Qe2, attacking the knight in front of Black’s king.",
+  "rnbqkb1r/ppp2ppp/3p1n2/4N3/4P3/8/PPPP1PPP/RNBQKB1R w KQkq - 0 4 Nf3": "White retreats to f3, keeping the knight active and controlling d4. The e4 pawn is still loose.",
+  "rnbqkb1r/ppp2ppp/3p1n2/8/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 4 Nxe4": "Black recovers the pawn. The knight now sits in the center, where White can challenge it.",
+  "rnbqkb1r/ppp2ppp/3p4/8/4n3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 5 d4": "White takes space and opens the diagonal for the bishop on c1. The pawn also controls e5.",
+  "rnbqkb1r/ppp2ppp/3p4/8/3Pn3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 5 d5": "Black protects the knight on e4 with the d5 pawn. Now a capture there can be answered with a pawn.",
+  "rnbqkb1r/ppp2ppp/8/3p4/3Pn3/5N2/PPP2PPP/RNBQKB1R w KQkq - 0 6 Bd3": "White develops the bishop and attacks the knight on e4. Black’s d5 pawn still guards it.",
+  "rnbqkb1r/ppp2ppp/8/3p4/3Pn3/3B1N2/PPP2PPP/RNBQK2R b KQkq - 1 6 Be7": "Black clears f8 to castle. The knight on e4 is already defended, so it need not retreat.",
+  "rnbqk2r/ppp1bppp/8/3p4/3Pn3/3B1N2/PPP2PPP/RNBQK2R w KQkq - 2 7 O-O": "White shelters the king and brings the rook to f1, one step from the open e-file.",
+  "rnbqk2r/ppp1bppp/8/3p4/3Pn3/3B1N2/PPP2PPP/RNBQ1RK1 b kq - 3 7 O-O": "Black moves the king off the open e-file and brings the rook into play on f8.",
+  "rnbqkb1r/pppp1ppp/5n2/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3 d4": "White challenges e5 with a second attacker instead of capturing immediately. This also frees the bishop on c1.",
+  "rnbqkb1r/pppp1ppp/5n2/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3 exd4": "Black takes the new pawn on d4. The knight on f6 still attacks e4, so White must consider both central squares."
+}

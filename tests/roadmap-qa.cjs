@@ -38,9 +38,19 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),{Che
  assert((await p.locator('.guide>div').first().innerText()).includes('Two Knights'))
  await p.setViewportSize({width:360,height:740})
  await p.screenshot({path:'artifacts/screens/roadmap-mobile.png'})
- for(let i=0;i<8;i++){
+ const stages=require('../content/openings/stages.ts').stages
+ assert.equal(await p.locator('.stages button').count(),stages.length)
+ for(let i=0;i<stages.length;i++){
   await p.locator('.stages button').nth(i).click()
   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+ }
+ for(const stage of stages.slice(8)){
+  await click('Stage '+(stages.indexOf(stage)+1)+' · '+stage.name)
+  await click('Start guided line')
+  await p.locator('.reply').waitFor()
+  await p.getByText('Black to move',{exact:false}).first().waitFor()
+  await click('Roadmap')
+  await p.locator('.stage-heading').getByText(stage.name,{exact:false}).or(p.locator('.stage-heading').filter({hasText:stage.name})).first().waitFor()
  }
  await p.locator('.stages button').first().click()
  await p.locator('.stage-list button').nth(2).click()
