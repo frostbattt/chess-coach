@@ -1,0 +1,14 @@
+{
+  "middlegame": [
+    {
+      "name": "Active defense",
+      "goal": "Turn a check into a chance to improve a piece. Find a protected blocking square that also threatens the queen.",
+      "ids": [
+        "0OTCK",
+        "09d1B",
+        "0VTWR"
+      ]
+    }
+  ],
+  "endgame": []
+}

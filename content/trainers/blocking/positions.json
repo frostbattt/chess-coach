@@ -1,0 +1,98 @@
+[
+  {
+    "id": "0OTCK",
+    "rating": "1061",
+    "themes": "advantage defensiveMove middlegame short",
+    "url": "https://lichess.org/game/poz2Lop7#35",
+    "setup": {
+      "before": "rnb2rk1/pp5R/5qP1/3pQ1p1/2pPp3/P1P5/1BP2PP1/R3KB2 w Q - 1 18",
+      "after": "rnb2rk1/pp5R/5qP1/3Q2p1/2pPp3/P1P5/1BP2PP1/R3KB2 b Q - 0 18",
+      "san": "Qxd5+",
+      "lan": "e5d5"
+    },
+    "moves": [
+      {
+        "before": "rnb2rk1/pp5R/5qP1/3Q2p1/2pPp3/P1P5/1BP2PP1/R3KB2 b Q - 0 18",
+        "after": "rn3rk1/pp5R/4bqP1/3Q2p1/2pPp3/P1P5/1BP2PP1/R3KB2 w Q - 1 19",
+        "san": "Be6",
+        "lan": "c8e6"
+      },
+      {
+        "before": "rn3rk1/pp5R/4bqP1/3Q2p1/2pPp3/P1P5/1BP2PP1/R3KB2 w Q - 1 19",
+        "after": "rn3rk1/pp5R/4QqP1/6p1/2pPp3/P1P5/1BP2PP1/R3KB2 b Q - 0 19",
+        "san": "Qxe6+",
+        "lan": "d5e6"
+      },
+      {
+        "before": "rn3rk1/pp5R/4QqP1/6p1/2pPp3/P1P5/1BP2PP1/R3KB2 b Q - 0 19",
+        "after": "rn3rk1/pp5R/4q1P1/6p1/2pPp3/P1P5/1BP2PP1/R3KB2 w Q - 0 20",
+        "san": "Qxe6",
+        "lan": "f6e6"
+      }
+    ]
+  },
+  {
+    "id": "09d1B",
+    "rating": "1023",
+    "themes": "crushing defensiveMove middlegame short",
+    "url": "https://lichess.org/game/q7tgD6J9#49",
+    "setup": {
+      "before": "1r3r2/pb5k/1p5p/2pq1pp1/8/N1PPQ3/PP3PPP/R3R1K1 w - - 4 25",
+      "after": "1r3r2/pb2Q2k/1p5p/2pq1pp1/8/N1PP4/PP3PPP/R3R1K1 b - - 5 25",
+      "san": "Qe7+",
+      "lan": "e3e7"
+    },
+    "moves": [
+      {
+        "before": "1r3r2/pb2Q2k/1p5p/2pq1pp1/8/N1PP4/PP3PPP/R3R1K1 b - - 5 25",
+        "after": "1r6/pb2Qr1k/1p5p/2pq1pp1/8/N1PP4/PP3PPP/R3R1K1 w - - 6 26",
+        "san": "Rf7",
+        "lan": "f8f7"
+      },
+      {
+        "before": "1r6/pb2Qr1k/1p5p/2pq1pp1/8/N1PP4/PP3PPP/R3R1K1 w - - 6 26",
+        "after": "1r6/pb3Q1k/1p5p/2pq1pp1/8/N1PP4/PP3PPP/R3R1K1 b - - 0 26",
+        "san": "Qxf7+",
+        "lan": "e7f7"
+      },
+      {
+        "before": "1r6/pb3Q1k/1p5p/2pq1pp1/8/N1PP4/PP3PPP/R3R1K1 b - - 0 26",
+        "after": "1r6/pb3q1k/1p5p/2p2pp1/8/N1PP4/PP3PPP/R3R1K1 w - - 0 27",
+        "san": "Qxf7",
+        "lan": "d5f7"
+      }
+    ]
+  },
+  {
+    "id": "0VTWR",
+    "rating": "1070",
+    "themes": "crushing defensiveMove master masterVsMaster middlegame short",
+    "url": "https://lichess.org/game/5VYPEJMK#63",
+    "setup": {
+      "before": "6Q1/pp1k3p/2p1rr1P/3q1p2/2pPbR2/P1P1P3/1P1N4/4R1K1 w - - 4 32",
+      "after": "8/pp1k3Q/2p1rr1P/3q1p2/2pPbR2/P1P1P3/1P1N4/4R1K1 b - - 0 32",
+      "san": "Qxh7+",
+      "lan": "g8h7"
+    },
+    "moves": [
+      {
+        "before": "8/pp1k3Q/2p1rr1P/3q1p2/2pPbR2/P1P1P3/1P1N4/4R1K1 b - - 0 32",
+        "after": "8/pp1kr2Q/2p2r1P/3q1p2/2pPbR2/P1P1P3/1P1N4/4R1K1 w - - 1 33",
+        "san": "Re7",
+        "lan": "e6e7"
+      },
+      {
+        "before": "8/pp1kr2Q/2p2r1P/3q1p2/2pPbR2/P1P1P3/1P1N4/4R1K1 w - - 1 33",
+        "after": "8/pp1kQ3/2p2r1P/3q1p2/2pPbR2/P1P1P3/1P1N4/4R1K1 b - - 0 33",
+        "san": "Qxe7+",
+        "lan": "h7e7"
+      },
+      {
+        "before": "8/pp1kQ3/2p2r1P/3q1p2/2pPbR2/P1P1P3/1P1N4/4R1K1 b - - 0 33",
+        "after": "8/pp2k3/2p2r1P/3q1p2/2pPbR2/P1P1P3/1P1N4/4R1K1 w - - 0 34",
+        "san": "Kxe7",
+        "lan": "d7e7"
+      }
+    ]
+  }
+]

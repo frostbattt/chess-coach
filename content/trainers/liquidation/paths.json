@@ -1,0 +1,14 @@
+{
+  "middlegame": [],
+  "endgame": [
+    {
+      "name": "Trade into a win",
+      "goal": "Before trading rooks, count the pawn moves to promotion and check whether either king can catch the runner.",
+      "ids": [
+        "0VuhW",
+        "0r2vA",
+        "0obvo"
+      ]
+    }
+  ]
+}

@@ -50,13 +50,15 @@ export function Roadmap({p,launch}:{p:Progress,launch:(course:number,state:Openi
   )}</div>
   <div className="map-summary"><small>{path.filter(x=>x.studied).length} guided lines completed</small>
    <small><Trophy size={15}/> {passedStages} of {groups.length} stages complete</small></div>
+  <details className="library opening-picker"><summary><MapIcon size={16}/> Browse all {stages.length} stages<ChevronRight size={16}/></summary>
   <div className="stages" style={{'--stage-count':stages.length} as React.CSSProperties}>{stages.map((s,k)=>{
     const count=groups[k].filter(x=>x.done).length
     const passed=count===s.ids.length
-    return <button key={k} aria-pressed={index===k} aria-label={'Stage '+(k+1)+' · '+s.name} onClick={()=>select(k)} className={passed?'passed':''}>
+    return <button key={k} aria-pressed={index===k} aria-label={'Stage '+(k+1)+' · '+s.name} onClick={e=>{select(k);e.currentTarget.closest("details")!.open=false}} className={passed?'passed':''}>
      <span>{passed?<Check size={16}/>:k+1}</span><b>{s.name}</b><small>{count} / {s.ids.length}</small>
     </button>
   })}</div>
+  </details>
   <div className="guide">
    <div><small className="stage-heading">Stage {index+1} · {stage.name}</small>
    <h2>{step.name}<span> · {step.who}</span></h2>

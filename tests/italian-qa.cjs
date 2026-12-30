@@ -17,7 +17,7 @@ const {routes}=require('../scripts/catalog.cjs')
  const click=name=>p.getByRole('button',{name,exact:true}).click()
  const square=async sq=>p.locator('[data-square="'+sq+'"]').evaluate(b=>b.click())
  const move=async m=>{await square(m.from);await square(m.to)}
- const enter=async i=>{await p.locator('nav').getByText('Practice').click();await p.locator('.course-link').nth(i).click()}
+ const enter=async i=>{await p.locator('nav').getByText('Practice').click();await p.locator('.course-picker summary').click();await p.locator('.course-link').nth(i).click()}
  await p.goto(('http://127.0.0.1:'+(Number(process.env.COACH_QA_PORT)||4173)+'/'))
  await p.waitForFunction(()=>navigator.serviceWorker.controller!==null)
  await ctx.setOffline(true)

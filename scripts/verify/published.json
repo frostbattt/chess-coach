@@ -59,10 +59,16 @@
     "content/openings/vienna/vienna-notes.json": "a10a2071c541a2d5fc5b4784ef619cc51099754019acf32738157eb8f33623e3",
     "content/openings/vienna/viennadeep-lines.json": "8a12f22eb5166ed4c35e7d497cf2df391f380e221c92bf795bcd4386e0136868",
     "content/openings/vienna/viennadeep-notes.json": "0e7ffb92c122188f2c826d970b8575e29c452ca4af9f8e0d0f530924fef14272",
+    "content/trainers/blocking/notes.json": "c08c2d4891aaf357c7233213cf67b612f206ebef9e7fb1b61a9b077ee71a2d94",
+    "content/trainers/blocking/paths.json": "41abf69978b1e17b2461f77659e64ab63987ce917506801e1a35d71a9eb184ee",
+    "content/trainers/blocking/positions.json": "cfd31d4935fcc0fe250ad20441f4addef71bca6c0639108421c97a8ac2174d17",
     "content/trainers/core/phase-notes.json": "de7501b840a7e97458ccd9d3b675b502d387fc61e279194d7c9c630d9eca3138",
     "content/trainers/core/phase-paths.json": "de44b083f8abc976856c11f99bdcdc05c99a3998312b32f21a357f4a2593efbf",
     "content/trainers/core/phase-positions.json": "12b74d35243f65b121beb2426fba80a38cb7f30e7ab2f64546c6bb8b9ff986b5",
-    "content/trainers/index.json": "182efb46d01b836e257121521d0957609b82bf9184b52d1c2a92b2853af8c790",
+    "content/trainers/index.json": "023ec75d9020b21f6acd1730e2c4ac86764e717657bebd2d8f351651d0c480ed",
+    "content/trainers/liquidation/notes.json": "921dba3aedbcf9f157d3b990972b1ffd992f5c8db1ccd5ef61bff8e03c5edbe2",
+    "content/trainers/liquidation/paths.json": "5b9bb6e73272a3263b71a3376b67d70dce04161fd9c6171d3329103ceb03f2cc",
+    "content/trainers/liquidation/positions.json": "90f05378eabae15910b26417d28fb42c6ae8ffc290de99b60f69dd136a952c71",
     "content/trainers/practice/ending-notes.json": "21cea32cc111a13e1301c92afeba36901f511b5442b2d705e2d808cdd6149798",
     "content/trainers/practice/middle-notes.json": "47a6bec592841c4f0bd12678c652c886cb1a5f42689422ead88ca7cd75c1637d",
     "content/trainers/practice/more-positions.json": "6e606a30411a444587a0fbe76cf731804573c836a0e929f1c932406f61449610",
@@ -76,10 +82,12 @@
     "content/trainers/technique/positions.json": "a55165d4cec70f58bef53aae83f53f24a1b145687814b82a7bca47e32ecb9d8e",
     "content/trainers/technique/tablebase.json": "e04a1c5f5e79ead9abc74034d3bf82b5fd25f1f78e1f2c67c0425ad859a8671d",
     "data/evaluations/accelerated-evals.json": "9f849e0931e0b2725e27c96b464e328d29f666ff77c68c31798561f3d18bcbbf",
+    "data/evaluations/blocking-evals.json": "1616c360ec21601b295f58f59d05de2ea67eb6e152d8531dddb43cba45b55956",
     "data/evaluations/branches-evals.json": "c4963abea65bad26685522219789122ed414aa8de16c1b15c5e3e057845e4712",
     "data/evaluations/decision-scores.json": "bdcef503af4912c59d2618c16461bf9ccbf215ad0308993cc311c2449baf6019",
     "data/evaluations/engine.json": "9815b40f14f404bd9759fc3eb54afeb92693433ab28e3a6a1bde6c816d241361",
     "data/evaluations/expanded-evals.json": "bc73d841f6b95c355635ec006593f837e51d61366b389b52b7d89ccbec68a396",
+    "data/evaluations/liquidation-evals.json": "512e7a30c22c86ef32d8c6031478767bff3e6feea94243a820d84c3f2d892267",
     "data/evaluations/more-evals.json": "1107c49ae6aca8c2da026724938d95d0ebed9b8b0ab9b66ab0e4a26845a14325",
     "data/evaluations/opening-evals.json": "9742c8a34a770b4fa1fc56b29cf59f2dafae58b17f54725edb093f23135606cc",
     "data/evaluations/petrov-evals.json": "9f65244a2a6e169eed2d33632ee209316676600beb8f3c7798531e2a22ffb865",
@@ -184,6 +192,52 @@
         "findings": "C:85 matches C06 and all 16 plies, positions and notes. Nd2 leaves c3 available, and Ne2 protects the recapturing pawn on d4. Nfd7 teaches beginners to distinguish the two legal knights. The engine favors immediate pressure on d4 with 3...c5 by 47 cp and on e5 with 8...f6 by 81 cp. The sourced Nf6 and Nb6 illustrate development and rerouting without claiming optimality."
       },
       "digest": "26d0b882a4c5de8e9573dc8271b752335411d5ab4185a53e3686fc12c39d221b"
+    },
+    {
+      "kind": "puzzles",
+      "key": "blocking",
+      "ids": [
+        "0OTCK",
+        "09d1B",
+        "0VTWR"
+      ],
+      "author": "Coach editor",
+      "level": "Improver",
+      "objective": "Turn a check into a chance to improve a piece. Find a protected blocking square that also threatens the queen.",
+      "review": {
+        "digest": "d734797a6215f17e3590cf7cbe6fe1dfde727c7f0f65c44e75e73016db9a66e6",
+        "reviewer": "Codex independent verifier A",
+        "reasoning": true,
+        "practicalValue": true,
+        "levelFit": true,
+        "alternatives": true,
+        "sources": true,
+        "findings": "All 12 plies and metadata match the three source records. All six solver choices lead engine rankings. 0OTCK and 09d1B now distinguish illustrative queen captures from stronger Qxc4 and f3. Verified ...Qxg2# after Qe8. In 0VTWR both rook blocks are legal but only e7 has king support. Counting defenders and counterattacking while in check fit improvers."
+      },
+      "digest": "d734797a6215f17e3590cf7cbe6fe1dfde727c7f0f65c44e75e73016db9a66e6"
+    },
+    {
+      "kind": "puzzles",
+      "key": "liquidation",
+      "ids": [
+        "0VuhW",
+        "0r2vA",
+        "0obvo"
+      ],
+      "author": "Coach editor",
+      "level": "Improver",
+      "objective": "Before trading rooks, count the pawn moves to promotion and check whether either king can catch the runner.",
+      "review": {
+        "digest": "9985229b4aae277e983e010644cb3275751e6f60697f5e9d0894d052ad085193",
+        "reviewer": "Independent chess verifier 2",
+        "reasoning": true,
+        "practicalValue": true,
+        "levelFit": true,
+        "alternatives": true,
+        "sources": true,
+        "findings": "All three source lines and legal moves match. Supplied tablebases show eight unique winning decisions. 0VuhW teaches equal push counts with Black first. In corrected 0r2vA both pawns need three pushes after a5 and Kd1 covers e2 and e1. In 0obvo both f4 and f3 lose just as Ke2 does at each flagged reply. Only c8=Q wins. The contrast between tempo and king coverage suits improvers."
+      },
+      "digest": "9985229b4aae277e983e010644cb3275751e6f60697f5e9d0894d052ad085193"
     }
   ]
 }

@@ -2,6 +2,7 @@ const assert=require('node:assert/strict')
 const {inputs,read,approved,engine,sources,puzzle,line,need,validate}=require('../content/common.cjs')
 const ledger=read('scripts/verify/published.json')
 assert.deepEqual(inputs(),ledger.files,'Published files changed. Check review and source records.')
+const {Chess}=require('chess.js')
 const evals=engine()
 for(const pack of ledger.packs){
  const {kind,key,author,review,digest,ids}=pack
@@ -27,6 +28,14 @@ for(const pack of ledger.packs){
    p.moves.forEach((m,i)=>{
     need(n.why[i],'Why')
     const gap=validate(m,evals[m.before])
+    if(n.tablebase||key==='liquidation'){
+     const row=n.tablebase[m.before],game=new Chess(m.before)
+     assert.deepEqual(Object.keys(row.after).sort(),game.moves({verbose:true}).map(move=>move.lan).sort())
+     assert.equal(row.result,i%2?'loss':'win')
+     assert.equal(row.after[m.lan],i%2?'win':'loss')
+     assert(Object.values(row.after).every(x=>['win','loss','draw'].includes(x)))
+     if(!(i%2))assert.equal(Object.values(row.after).filter(x=>x==='loss').length,1)
+    }
     if(!(i%2))assert(gap<=30,p.id+' outside engine tolerance')
    })
   }

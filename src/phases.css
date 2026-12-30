@@ -6,21 +6,28 @@
 .phase .lesson{gap:10px}
 .phase .lesson .tile{flex-shrink:0}
 @media(max-width:730px){.phase-links{gap:8px}.phase-links button{padding:10px 11px;font-size:14px;gap:5px}.phase .line.top b{order:3;width:100%}.phase .lesson>small{display:none}.phase .lesson{padding-inline:3px}}
-.phase .stages{grid-template-columns:repeat(10,minmax(0,1fr))}
-.phase .stages button{min-width:0;text-align:center;justify-content:flex-start}
-.phase .stages button small{margin-top:auto}
+.phase .guide>*{min-width:0}
+.phase .stage-list{max-height:none;padding:0}
+.phase .stage-list .line{margin:0 6px 8px}
+.phase .stage-list .label{min-width:0;overflow-wrap:anywhere}
+.phase .stage-list .current .pin,.phase .stages button[aria-pressed=true] span,.phase .stages .passed span{background:var(--primary);color:var(--paper)}
+.phase .map-progress span{flex:1}
+.phase-map{margin-bottom:14px;border-bottom:1px solid var(--line)}
+.phase-map summary{display:flex;align-items:center;gap:8px;cursor:pointer;color:var(--primary);font-weight:650;font-size:15px;padding:12px 0}
+.phase-map summary svg:last-child{margin-left:auto}
+.phase-map[open] summary svg:last-child{transform:rotate(90deg)}
+.phase .stages{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));margin:4px 0 16px}
+.phase .stages:before{display:none}
+.phase .stages button{flex-direction:row;gap:9px;text-align:left;border:1px solid var(--line);border-radius:12px;padding:10px}
+.phase .stages button:hover,.phase .stages button[aria-pressed=true]{background:var(--soft);border-color:var(--primary)}
+.phase .stages button span{margin:0;flex-shrink:0;width:28px;height:28px}
+.phase .stages button b,.phase .stages button small{display:block}
+.phase .stages button small{margin:auto 0 auto auto;white-space:nowrap}
 .phase .plan-quiz .secondary{white-space:normal;line-height:1.45;text-align:left;justify-content:flex-start;padding:12px;height:auto}
 .phase .plan-quiz small{margin-bottom:10px}
 .phase .principle{margin:14px 0;padding:14px;background:var(--soft);border-radius:12px}
 .phase .principle summary{cursor:pointer;font-weight:700;color:var(--primary)}
 .phase .principle p{margin-bottom:0}
-@media(max-width:1120px){
- .phase .stages{grid-template-columns:repeat(5,minmax(0,1fr));row-gap:14px}
- .phase .stages:before{display:none}
- .phase .stages b{display:block;font-size:12px;overflow-wrap:anywhere}
-}
-
-@media(max-width:600px){.phase .stages b{display:none}.phase .stages button{padding-inline:1px}}
 .decision .candidate{align-items:flex-start;flex-direction:column;text-align:left;white-space:normal;line-height:1.45;gap:6px;padding:14px}
 .decision .candidate span{font-size:15px;font-weight:400}
 .decision .candidate[aria-pressed=true]{background:var(--soft);border-color:var(--primary)}

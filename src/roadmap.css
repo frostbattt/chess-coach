@@ -58,3 +58,15 @@
  .opening-map .stage-list button>svg{display:none}
  .opening-map .stage-list{padding-right:0}
 }
+
+.library.card{margin-top:12px;padding:17px 22px}
+.library summary{display:flex;align-items:center;gap:10px;font-weight:650;cursor:pointer;list-style:none;color:var(--primary)}
+.library summary small{margin-left:auto;font-weight:400}
+.library summary svg:last-child{transition:transform .15s}
+.library[open] summary svg:last-child{transform:rotate(90deg)}
+.library[open]>summary{margin-bottom:16px}
+.library.opening-picker{margin:14px 0 18px;font-size:14px}
+.library .course-link{min-width:0}
+.library .label{min-width:0;overflow-wrap:anywhere}
+.library.puzzle-picker>.card{border:none;padding:0;box-shadow:none}
+@media(max-width:600px){.library.card{padding:14px}.library .filters{flex-wrap:wrap}.library select{max-width:100%}}

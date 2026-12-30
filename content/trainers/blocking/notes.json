@@ -1,0 +1,44 @@
+{
+  "0OTCK": {
+    "title": "Develop with tempo",
+    "question": "Which plan solves two problems on the diagonal?",
+    "answer": "Develop a bishop while attacking the queen",
+    "trap": "Block with the queen on f7",
+    "feedback": "The bishop can leave c8 and interrupt the check. The queen on f6 backs it up.",
+    "lesson": "Trace the line from d5 to g8. A useful shield makes the attacker spend a turn responding. A queen on f7 would face the rook on h7 as well.",
+    "why": [
+      "The bishop blocks on e6 and attacks the queen on d5. Black develops a piece without giving White a free turn.",
+      "White takes the bishop with check but steps onto a square guarded by Black’s queen. Stockfish prefers Qxc4, taking a pawn and moving out of the bishop’s attack.",
+      "Black takes the checking queen along the sixth rank. White has given up a queen for a bishop."
+    ],
+    "goal": "Develop a bishop while attacking the queen"
+  },
+  "09d1B": {
+    "title": "Build a shield",
+    "question": "How can Black block the check and attack the queen?",
+    "answer": "Block with a rook guarded by the queen",
+    "trap": "Move the king and leave the rook on f8",
+    "feedback": "The queen on d5 looks through e6 to f7. The rook can use that support while attacking e7.",
+    "lesson": "Look at the pieces behind a blocking square. Walking away from the check leaves the rook on f8 under attack by the queen on e7.",
+    "why": [
+      "The rook steps to f7 between queen and king. It attacks e7 and has support from d5.",
+      "White takes the rook with check and lands on the black queen’s diagonal. Stockfish prefers f3, blocking the d5–g2 diagonal to prevent mate on g2.",
+      "Black takes the queen on f7 and ends the check. The rook cost White a queen."
+    ],
+    "goal": "Block with a rook guarded by the queen"
+  },
+  "0VTWR": {
+    "title": "The king can defend too",
+    "question": "Both rooks can block. What makes one square safer?",
+    "answer": "Use the square guarded by the king",
+    "trap": "Block farther from the king on f7",
+    "feedback": "A king on d7 reaches e7 but cannot reach f7. Look at who can take back after the queen captures.",
+    "lesson": "Count defenders before choosing an interposition. Even an exposed king can protect a neighboring square when the destination is safe.",
+    "why": [
+      "The e6 rook blocks on e7, attacks h7 and stays beside its king. The other block on f7 lacks that king support.",
+      "White takes the blocking rook with check. The queen is now next to the black king.",
+      "Black captures the queen. No white piece attacks e7, so this king capture is safe."
+    ],
+    "goal": "Use the square guarded by the king"
+  }
+}

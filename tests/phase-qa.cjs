@@ -1,5 +1,5 @@
 const {chromium}=require('playwright'),assert=require('node:assert/strict')
-const {positions,paths,quizzes}=require('../scripts/catalog.cjs')
+const {positions,paths,quizzes,notes}=require('../scripts/catalog.cjs')
 ;(async()=>{
  const b=await chromium.launch({channel:'msedge'})
  try{
@@ -18,9 +18,18 @@ const {positions,paths,quizzes}=require('../scripts/catalog.cjs')
  const open=async i=>{
   const id=positions[i].id,mid=paths.middlegame.some(s=>s.ids.includes(id))
   await practice();await click(mid?'Middlegame':'Endgame')
-  const k=paths[mid?'middlegame':'endgame'].findIndex(s=>s.ids.includes(id))
-  await p.locator('.phase .stages button').nth(k).click()
+  const stages=paths[mid?'middlegame':'endgame']
+  const k=stages.findIndex(s=>s.ids.includes(id))
+  const picker=p.locator('.phase .stages button')
+  await p.locator('.phase .guide .primary').waitFor()
+  assert.equal(await picker.first().isVisible(),false)
+  assert.equal(await p.locator('.phase .map-progress span').count(),stages.length)
   if(i===0)await p.screenshot({path:'artifacts/screens/phase-map.png'})
+  await p.locator('.phase-map summary').click()
+  assert.equal(await picker.count(),stages.length)
+  if(p.viewportSize().width===360)assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
+  await picker.nth(k).click()
+  assert.equal(await picker.first().isVisible(),false)
   await p.locator('[data-drill="'+id+'"]').click()
  }
  await p.addInitScript(()=>{const t=window.setTimeout;window.setTimeout=(fn,d,...a)=>t(fn,d===720?75:d,...a)})
@@ -77,7 +86,7 @@ const {positions,paths,quizzes}=require('../scripts/catalog.cjs')
      assert.match(await p.locator('.notation span').last().innerText(),/=R#/)
     }
    }
-   if(require('../content/trainers/technique/tablebase.json')[x.setup.after])await p.getByText(/Only move that keeps the win/).waitFor()
+   if(notes[x.id].tablebase||require('../content/trainers/technique/tablebase.json')[x.setup.after])await p.getByText(/Only move that keeps the win/).waitFor()
    if(x.id==='05ya7'){
     await click('Next position')
     await p.getByText(quizzes['0E0b2'].question,{exact:true}).waitFor()
@@ -96,6 +105,8 @@ const {positions,paths,quizzes}=require('../scripts/catalog.cjs')
   await click(i===0?'Middlegame':'Endgame')
   const total=(i===0?paths.middlegame:paths.endgame).flatMap(s=>s.ids).length
   await p.getByText(total+' / '+total+' solved').waitFor()
+  const count=(i===0?paths.middlegame:paths.endgame).length
+  await p.getByText(count+' / '+count+' stages complete',{exact:true}).waitFor()
   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth))
  }
  assert.deepEqual(errors,[])

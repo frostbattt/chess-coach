@@ -12,7 +12,7 @@ const {chromium}=require('playwright'),{Chess}=require('chess.js'),assert=requir
  await ctx.setOffline(true);await p.reload()
  const click=name=>p.getByRole('button',{name,exact:true}).click()
  const move=async (a,b)=>{for(const s of [a,b])await p.locator('[data-square="'+s+'"]').click()}
- await click('Practice');await p.locator('.course-link').nth(2).click()
+ await click('Practice');await p.locator('.course-picker summary').click();await p.locator('.course-link').nth(2).click()
  await click('Black')
  const outcomes=[]
  for(const n of [0.01,.5,.99]){

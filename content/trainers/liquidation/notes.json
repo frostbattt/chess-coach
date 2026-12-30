@@ -1,0 +1,234 @@
+{
+  "0VuhW": {
+    "title": "Trade with check",
+    "question": "What should you calculate before moving the a-pawn?",
+    "answer": "Trade rooks and pull the king onto d4",
+    "trap": "Push immediately and keep both rooks",
+    "feedback": "After the exchange, Black moves first in a race of four pushes each. White’s king on d4 cannot catch the a-pawn.",
+    "lesson": "Count from the position after the recapture. Black’s king on b3 guards a4, a3 and a2, so the white king cannot cut across those squares.",
+    "why": [
+      "Black takes the rook with check. White cannot spend this turn advancing the g-pawn.",
+      "White recaptures and restores equal material. The king lands far from the a-file.",
+      "The pawn starts its sprint under the king’s protection. Black needs three more pushes while White still needs four."
+    ],
+    "goal": "Trade rooks and pull the king onto d4",
+    "tablebase": {
+      "3r4/8/8/p7/3R2P1/1k1K4/8/8 b - - 0 48": {
+        "after": {
+          "d8d4": "loss",
+          "d8a8": "draw",
+          "d8b8": "draw",
+          "d8c8": "draw",
+          "d8e8": "draw",
+          "d8f8": "draw",
+          "d8g8": "draw",
+          "d8h8": "draw",
+          "a5a4": "win",
+          "d8d6": "win",
+          "b3b2": "win",
+          "b3a3": "win",
+          "d8d5": "win",
+          "d8d7": "win",
+          "b3a2": "win"
+        },
+        "result": "win"
+      },
+      "8/8/8/p7/3r2P1/1k1K4/8/8 w - - 0 49": {
+        "after": {
+          "d3d4": "win",
+          "d3e2": "win",
+          "d3e3": "win"
+        },
+        "result": "loss"
+      },
+      "8/8/8/p7/3K2P1/1k6/8/8 b - - 0 49": {
+        "after": {
+          "a5a4": "loss",
+          "b3b2": "draw",
+          "b3b4": "win",
+          "b3c2": "win",
+          "b3a2": "win",
+          "b3a3": "win",
+          "b3a4": "win"
+        },
+        "result": "win"
+      }
+    }
+  },
+  "0r2vA": {
+    "title": "A file opens",
+    "question": "How can White stop the black rook from checking the runner?",
+    "answer": "Exchange with check before racing",
+    "trap": "Keep the rook and push the a-pawn first",
+    "feedback": "A rook trade draws the black king onto b3, behind the a-pawn. After the trade White gets the first push.",
+    "lesson": "Check the kings before counting pushes. Black’s pawn is closer to promotion, but White’s king on d1 guards both e2 and e1. Black’s king is behind the a-pawn.",
+    "why": [
+      "White takes on b3 with check, removing the rook that could harass the passer.",
+      "Black takes back on b3. The king is close to the pawn but behind it.",
+      "White pushes beyond the black king’s reach. Both pawns now need three pushes, but White’s king can stop the e-pawn."
+    ],
+    "goal": "Exchange with check before racing",
+    "tablebase": {
+      "1R6/8/8/8/P3p3/1rk5/8/3K4 w - - 0 60": {
+        "after": {
+          "b8b3": "loss",
+          "b8b5": "draw",
+          "b8a8": "draw",
+          "b8c8": "draw",
+          "b8d8": "draw",
+          "b8e8": "draw",
+          "b8f8": "draw",
+          "b8g8": "draw",
+          "b8h8": "draw",
+          "d1e2": "win",
+          "b8b6": "win",
+          "b8b7": "win",
+          "d1e1": "win",
+          "a4a5": "win",
+          "b8b4": "win",
+          "d1c1": "win"
+        },
+        "result": "win"
+      },
+      "8/8/8/8/P3p3/1Rk5/8/3K4 b - - 0 60": {
+        "after": {
+          "c3b3": "win",
+          "c3c4": "win",
+          "c3d4": "win"
+        },
+        "result": "loss"
+      },
+      "8/8/8/8/P3p3/1k6/8/3K4 w - - 0 61": {
+        "after": {
+          "a4a5": "loss",
+          "d1c1": "draw",
+          "d1e1": "draw",
+          "d1d2": "draw",
+          "d1e2": "draw"
+        },
+        "result": "win"
+      }
+    }
+  },
+  "0obvo": {
+    "title": "Finish the race",
+    "question": "Which ending should White aim for?",
+    "answer": "Trade rooks and race the c-pawn",
+    "trap": "Keep both rooks and push first",
+    "feedback": "White’s c-pawn is one rank closer to promotion than Black’s f-pawn. After the exchange, White moves first too.",
+    "lesson": "Count the moves all the way to promotion. Then check what the new piece can do. A queen can reach the other wing fast enough to help stop the f-pawn.",
+    "why": [
+      "White trades on e3 to remove the rook that could check from the side. The c-pawn has a clear path.",
+      "Black recaptures. The king on e3 is too far behind the c-pawn to catch it.",
+      "The pawn reaches c6. Two pushes remain and the black king cannot get in front.",
+      "Black races down the f-file. The pawn still needs three pushes.",
+      "White moves one step from promotion. A king move would spend a vital turn.",
+      "Black continues to f3, but White can promote before the pawn reaches f2.",
+      "White chooses a queen. Its long reach can stop the f-pawn, and the tablebase confirms that only promotion to a queen wins here."
+    ],
+    "goal": "Trade rooks and race the c-pawn",
+    "tablebase": {
+      "8/8/4R3/2P2p2/1K3k2/4r3/8/8 w - - 3 43": {
+        "after": {
+          "e6e3": "loss",
+          "e6a6": "draw",
+          "e6b6": "draw",
+          "e6c6": "draw",
+          "e6d6": "draw",
+          "e6f6": "draw",
+          "e6g6": "draw",
+          "e6h6": "draw",
+          "b4c4": "win",
+          "b4b5": "win",
+          "c5c6": "win",
+          "e6e5": "win",
+          "e6e7": "win",
+          "e6e8": "win",
+          "b4a4": "win",
+          "b4a5": "win",
+          "e6e4": "win"
+        },
+        "result": "win"
+      },
+      "8/8/8/2P2p2/1K3k2/4R3/8/8 b - - 0 43": {
+        "after": {
+          "f4e3": "win",
+          "f4g4": "win",
+          "f4g5": "win"
+        },
+        "result": "loss"
+      },
+      "8/8/8/2P2p2/1K6/4k3/8/8 w - - 0 44": {
+        "after": {
+          "c5c6": "loss",
+          "b4a3": "draw",
+          "b4b3": "draw",
+          "b4c3": "draw",
+          "b4a4": "draw",
+          "b4c4": "draw",
+          "b4a5": "draw",
+          "b4b5": "draw"
+        },
+        "result": "win"
+      },
+      "8/8/2P5/5p2/1K6/4k3/8/8 b - - 0 44": {
+        "after": {
+          "e3d2": "win",
+          "e3e2": "win",
+          "e3f2": "win",
+          "e3d3": "win",
+          "e3d4": "win",
+          "f5f4": "win",
+          "e3f3": "win",
+          "e3e4": "win",
+          "e3f4": "win"
+        },
+        "result": "loss"
+      },
+      "8/8/2P5/8/1K3p2/4k3/8/8 w - - 0 45": {
+        "after": {
+          "c6c7": "loss",
+          "b4a3": "draw",
+          "b4b3": "draw",
+          "b4c3": "draw",
+          "b4a4": "draw",
+          "b4c4": "draw",
+          "b4a5": "draw",
+          "b4b5": "draw",
+          "b4c5": "draw"
+        },
+        "result": "win"
+      },
+      "8/2P5/8/8/1K3p2/4k3/8/8 b - - 0 45": {
+        "after": {
+          "e3d2": "win",
+          "e3e2": "win",
+          "e3f2": "win",
+          "e3d3": "win",
+          "e3d4": "win",
+          "f4f3": "win",
+          "e3f3": "win",
+          "e3e4": "win"
+        },
+        "result": "loss"
+      },
+      "8/2P5/8/8/1K6/4kp2/8/8 w - - 0 46": {
+        "after": {
+          "c7c8q": "loss",
+          "c7c8r": "draw",
+          "c7c8b": "draw",
+          "b4a3": "draw",
+          "b4b3": "draw",
+          "b4c3": "draw",
+          "b4a4": "draw",
+          "b4c4": "draw",
+          "b4a5": "draw",
+          "b4b5": "draw",
+          "b4c5": "draw",
+          "c7c8n": "win"
+        },
+        "result": "win"
+      }
+    }
+  }
+}

@@ -1,12 +1,11 @@
-import {useEffect,useMemo,useState} from 'react'
+import {useEffect,useMemo,useRef,useState} from 'react'
 import {Chess} from 'chess.js'
 import {ArrowLeft,ArrowRight,Check,ChevronRight,Map,Lightbulb,RotateCcw,Swords} from 'lucide-react'
 import Board from './Board'
 import {prepareAudio,knock,retrySound} from './knock'
 import type {Progress,Drill} from './storage'
-import {positions,paths,lessons,notes} from './phaseData'
+import {positions,paths,lessons,notes,exact} from './phaseData'
 import {evaluations as engine} from './evaluations'
-import exact from '../content/trainers/technique/tablebase.json'
 import './phases.css'
 const table:Record<string,{result:string,after:Record<string,string>}>=exact
 const score=(n:number)=>Math.abs(n)>90000?(n>0?'Mate in ':'Opponent mates in ')+(100000-Math.abs(n)):(n>0?'+':'')+(n/100).toFixed(2)
@@ -18,6 +17,7 @@ export default function PhaseTrainer({phase,p,save,exit,paused}:Props){
  const path=paths[phase]
  const list=path.flatMap(s=>s.ids.map(x=>positions.find(pos=>pos.id===x)!))
  const [selected,preview]=useState<number|null>(null)
+ const primary=useRef<HTMLButtonElement>(null)
  const title=phase==='middlegame'?'Middlegame':'Endgame'
  const [index,select]=useState(-1),[feedback,report]=useState(''),[animation,animate]=useState('')
  const pos=list[Math.max(0,index)],{id,setup,moves}=pos
@@ -49,11 +49,18 @@ export default function PhaseTrainer({phase,p,save,exit,paused}:Props){
  const recalled=(x:string)=>p.completed.includes('recall-'+x)
  const number=(x:string)=>list.findIndex(a=>a.id===x)
  const side=(x:string)=>list[number(x)].setup.after.includes(' b ')?'Black':'White'
- const active=Math.floor((pending>=0?pending:Math.max(0,list.findIndex(x=>!recalled(x.id))))/3)
+ const started=(x:string)=>{
+  const saved=p.drills?.[x]
+  return !!(saved?.ply||saved?.plan||saved?.played||saved?.hints||saved?.recall)
+ }
+ const resume=list.find(x=>!solved(x)&&started(x.id))?.id
+ const recommended=resume??list[pending]?.id??list.find(x=>!recalled(x.id))?.id??list[0].id
+ const stageOf=(x:string)=>path.findIndex(s=>s.ids.includes(x))
+ const active=stageOf(recommended)
  const stage=selected??active,section=path[stage]
- const target=section.ids.find(x=>!doneId(x))??section.ids.find(x=>!recalled(x))??section.ids[0]
+ const target=stage===active?recommended:section.ids.find(x=>!doneId(x)&&started(x))??section.ids.find(x=>!doneId(x))??section.ids.find(x=>!recalled(x))??section.ids[0]
  const complete=(x:string)=>p.drills?.[x]?.ply===list[number(x)].moves.length&&!p.drills[x].played
- const action=(x:string)=>complete(x)?'Replay from memory':p.drills?.[x]?.played?'Resume free play':(p.drills?.[x]?.ply||p.drills?.[x]?.plan)?'Resume position':'Continue training'
+ const action=(x:string)=>complete(x)?'Replay from memory':p.drills?.[x]?.played?'Resume free play':started(x)?'Resume position':'Continue training'
  function launch(x:string){
   if(complete(x))save(old=>({...old,drills:{...old.drills,[x]:{...empty,recall:true}}}))
   enter(number(x))
@@ -117,31 +124,42 @@ export default function PhaseTrainer({phase,p,save,exit,paused}:Props){
  <button className="back" onClick={exit}><ArrowLeft size={17}/> Practice</button>
  <div className="line"><h1>{title} trainer</h1><span className="badge">{list.filter(solved).length} / {list.length} solved</span></div>
  <section className="card roadmap">
- <div className="line"><h3><Map size={19}/> {title} roadmap</h3><small>{list.filter(x=>recalled(x.id)).length} recalled</small></div>
- <div className="stages">{path.map((s,k)=>{
-   const count=s.ids.filter(doneId).length,passed=count===s.ids.length
-   return <button key={k} aria-pressed={stage===k} aria-label={'Stage '+(k+1)+' · '+s.name} className={passed?'passed':''} onClick={()=>preview(k)}>
-    <span>{passed?<Check size={16}/>:k+1}</span><b>{s.name}</b><small>{count} / {s.ids.length}</small>
-   </button>
- })}</div>
  <div className="guide"><div>
- <small>Stage {stage+1} · {section.name}</small>
+ <small>Stage {stage+1} of {path.length} · {section.name}</small>
  <h2>{notes[target].title}<span> · {side(target)}</span></h2>
  <p>{section.goal}</p>
- {lessons[target]&&<p><b>Choose a plan</b> · Then play it on the board.</p>}
- <button className="primary" onClick={()=>launch(target)}>{action(target)} <ArrowRight size={17}/></button>
+ {lessons[target]&&!started(target)&&<p><b>Choose a plan</b> · Then play it on the board.</p>}
+ <button ref={primary} className="primary" onClick={()=>launch(target)}>{action(target)} <ArrowRight size={17}/></button>
  {stage!==active&&<button className="return" onClick={()=>preview(null)}>Back to my step</button>}
  </div><div className="stage-list">
- <strong>{pending<0?'Roadmap complete':doneId(target)?'Stage complete':'Your route'}</strong>
+ <div className="line"><strong>{pending<0?'Roadmap complete':doneId(target)?'Stage complete':'This stage'}</strong><small>{section.ids.filter(doneId).length} / {section.ids.length} solved</small></div>
  {section.ids.map((x,k)=><button key={x} data-drill={x} onClick={()=>enter(number(x))} className={x===target?'current':''}>
  <span className="pin">{doneId(x)?<Check size={15}/>:k+1}</span>
  <span className="label">{notes[x].title}<small>{side(x)} · {(list[number(x)].moves.length+1)/2} moves for you</small></span>
- <small>{p.drills?.[x]?.played?'Free play':recalled(x)?'Recalled':doneId(x)?'Solved':(p.drills?.[x]?.ply||p.drills?.[x]?.plan)?'Resume':'Start'}</small><ChevronRight size={14}/></button>)}
+ <small>{p.drills?.[x]?.played?'Free play':recalled(x)?'Recalled':doneId(x)?'Solved':started(x)?'Resume':'Start'}</small><ChevronRight size={14}/></button>)}
  </div></div>
+ <div className="map-summary"><small><Check size={16}/>{path.filter(s=>s.ids.every(doneId)).length} / {path.length} stages complete</small><small>{list.filter(x=>recalled(x.id)).length} recalled</small></div>
+ <div className="map-progress" aria-hidden="true">{path.map((s,k)=><span key={k}><i style={{width:100*s.ids.filter(doneId).length/s.ids.length+'%'}}/></span>)}</div>
+ <details className="phase-map">
+ <summary><Map size={17}/> Browse all {path.length} stages <ChevronRight size={17}/></summary>
+ <div className="stages">{path.map((s,k)=>{
+   const count=s.ids.filter(doneId).length,passed=count===s.ids.length
+   return <button key={k} aria-pressed={stage===k} aria-label={'Stage '+(k+1)+' · '+s.name} className={passed?'passed':''} onClick={e=>{
+    preview(k)
+    e.currentTarget.closest('details')!.open=false
+    primary.current?.focus()
+    window.scrollTo(0,0)
+   }}>
+    <span>{passed?<Check size={16}/>:k+1}</span><b>{s.name}</b><small>{count} / {s.ids.length}</small>
+   </button>
+ })}</div>
+ </details>
  <small>Solve each line with automatic replies. Replay from memory for 5 bonus XP once per position, or try your own plan in offline free play.</small>
  </section></div>
 
  const last=game.history().at(-1)
+ const nextIndex=later<0?pending:later
+ const nextStage=nextIndex>=0?stageOf(list[nextIndex].id):-1
  const result=game.isCheckmate()?(game.turn()===(flip?'b':'w')?'Computer wins by checkmate':'You win by checkmate'):game.isStalemate()?'Draw by stalemate':game.isInsufficientMaterial()?'Draw by insufficient material':game.isThreefoldRepetition()?'Draw by repetition':game.isDraw()?'Draw by the 50-move rule':'Practice limit reached'
  return <div className="phase"><div className="line top"><button onClick={()=>enter(-1)}><ArrowLeft size={16}/> {title}</button><b>{drill.recall&&!finished?'Memory practice':name}</b><small>{index+1} / {list.length}</small></div>
  <div className="study"><div>
@@ -172,7 +190,8 @@ export default function PhaseTrainer({phase,p,save,exit,paused}:Props){
  })}
  {finished&&<>
  {drill.recall&&<p>{drill.missed?'Try again for a clean recall.':'Recalled without hints.'}</p>}
- <button className="primary" onClick={()=>enter(later<0?pending:later)}>{pending<0?'View roadmap':'Next position'} <ArrowRight size={18}/></button>
+ {nextStage>=0&&stageOf(id)!==nextStage&&<p>Up next · Stage {nextStage+1} · {path[nextStage].name}</p>}
+ <button className="primary" onClick={()=>enter(nextIndex)}>{pending<0?'View roadmap':'Next position'} <ArrowRight size={18}/></button>
  <button className="secondary" onClick={()=>update({...empty,recall:true})}>Replay from memory</button></>}
  {!finished&&!opponent&&drill.recall&&<button className="secondary" onClick={()=>update(empty)}>Return to guided practice</button>}
  {!finished&&!opponent&&!drill.recall&&<><button className="secondary" disabled={hints>=2} onClick={()=>update({...drill,hints:hints+1})}><Lightbulb/>{hints?'Show the move':'Get a hint'}</button>
