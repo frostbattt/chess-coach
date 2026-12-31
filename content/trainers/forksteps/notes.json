@@ -1,0 +1,44 @@
+{
+  "00BNd": {
+    "title": "Two rooks, one target",
+    "question": "Which rook could a knight on e7 attack?",
+    "answer": "The rook on c8",
+    "trap": "The rook on b8",
+    "feedback": "Count two files left and one rank up from e7. That lands on c8.",
+    "lesson": "A fork attacks two pieces at once. A check buys time because the other player must answer it.",
+    "why": [
+      "Take the pawn on e7 with check. The knight also attacks the rook on c8, so look past the pawn you just won.",
+      "The king steps to f8 and attacks your knight. You have time to jump away and take the rook.",
+      "Take the rook on c8. Even if the other rook takes your knight, you traded a knight for a rook and a pawn."
+    ],
+    "goal": "The rook on c8"
+  },
+  "003r5": {
+    "title": "Fork from an empty square",
+    "question": "Which white piece sits a knight move from d3, besides the king?",
+    "answer": "The queen on f4",
+    "trap": "The rook on f1",
+    "feedback": "From d3 the knight reaches both f2 and f4. The king and queen are two squares apart on the same file.",
+    "lesson": "Try checks on empty squares too. The capture can come on your next turn.",
+    "why": [
+      "Jump to d3 with check. Your queen on d8 guards the knight, and the knight attacks the white queen on f4.",
+      "The king retreats to g1. The check is over, but the queen is still in reach.",
+      "Take the queen on f4. The pawn on b2 was also available, but a queen is worth much more."
+    ],
+    "goal": "The queen on f4"
+  },
+  "00BJm": {
+    "title": "Look past the bishop",
+    "question": "What else would the knight attack after taking the bishop on e7?",
+    "answer": "The king and queen",
+    "trap": "The king and a rook",
+    "feedback": "From e7 the knight reaches g8 and d5. Identify both targets before moving.",
+    "lesson": "When you can capture with check, look for a second prize before deciding which piece to use.",
+    "why": [
+      "Take the bishop with your knight. The check forces the king to move before Black can save the queen on d5.",
+      "The king has only h8. The knight still attacks the queen and your queen on b7 also looks at d5.",
+      "Use the knight to take the queen. If you take with your queen instead, the e6 pawn can take her. Here a recapture costs you only the knight."
+    ],
+    "goal": "The king and queen"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "middlegame": [],
+  "endgame": [
+    {
+      "name": "Chase the king",
+      "goal": "Calculate mate in four with consecutive checks. After each reply, name the piece that controls the next escape square.",
+      "ids": [
+        "0HYrn",
+        "0GAbv",
+        "0JYM9"
+      ]
+    }
+  ]
+}

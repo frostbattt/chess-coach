@@ -1,0 +1,14 @@
+{
+  "middlegame": [
+    {
+      "name": "Take away escape squares",
+      "goal": "Count safe exits before attacking a piece. Use pawn control, a supporting rook and a blocked file to restrict its movement.",
+      "ids": [
+        "05nKb",
+        "01Lo7",
+        "01xk5"
+      ]
+    }
+  ],
+  "endgame": []
+}

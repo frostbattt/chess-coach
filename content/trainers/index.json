@@ -112,5 +112,40 @@
       "foursteps/notes"
     ],
     "paths": "foursteps/paths"
+  },
+  {
+    "positions": "forksteps/positions",
+    "notes": [
+      "forksteps/notes"
+    ],
+    "paths": "forksteps/paths"
+  },
+  {
+    "positions": "rookrace/positions",
+    "notes": [
+      "rookrace/notes"
+    ],
+    "paths": "rookrace/paths"
+  },
+  {
+    "positions": "restrict/positions",
+    "notes": [
+      "restrict/notes"
+    ],
+    "paths": "restrict/paths"
+  },
+  {
+    "positions": "matepaths/positions",
+    "notes": [
+      "matepaths/notes"
+    ],
+    "paths": "matepaths/paths"
+  },
+  {
+    "positions": "matesweep/positions",
+    "notes": [
+      "matesweep/notes"
+    ],
+    "paths": "matesweep/paths"
   }
 ]

@@ -15,7 +15,7 @@ function inputs(){
 }
 function sources(kind){
  const opening=kind==='opening',out=new Map()
- const files=opening?['opening-source.tsv','opening-b.tsv','opening-d.tsv']:['raw.csv','technique.csv','challenges.csv','study.csv','finish.csv']
+ const files=opening?['opening-source.tsv','opening-b.tsv','opening-d.tsv']:['raw.csv','technique.csv','challenges.csv','study.csv','finish.csv','forks.csv','space.csv','chase.csv']
  for(const f of files){
   const rows=fs.readFileSync('data/sources/'+f,'utf8').trim().split(/\r?\n/)
   rows.forEach((row,i)=>{

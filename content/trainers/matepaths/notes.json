@@ -1,0 +1,50 @@
+{
+  "01Vrb": {
+    "title": "Pull the pawn away",
+    "question": "What blocks a rook check from h6?",
+    "answer": "The white pawn on h2",
+    "trap": "The white pawn on g2",
+    "feedback": "Trace the h-file toward the king. Moving the h2 pawn would leave no piece between h6 and h1.",
+    "lesson": "A sacrifice can open a line when the defender has to recapture with the very pawn you want to move.",
+    "why": [
+      "Take on g3 with the knight. The check forces the h2 pawn away from the h-file. Starting with the rook on h6 would give no check.",
+      "The h-pawn has to take your knight. Now the rook has a clear path down the h-file.",
+      "Slide the rook across to h6 with check. The queen on c5 covers g1, so the king cannot slip out there.",
+      "White can only put the queen on h5 to block. The rook can take her immediately.",
+      "Take the queen with your rook. The king still cannot escape through g1 or its own pawn on g2."
+    ],
+    "goal": "The white pawn on h2"
+  },
+  "0156a": {
+    "title": "Draw the king to h1",
+    "question": "Which piece could guard your queen on h2?",
+    "answer": "The knight on g4",
+    "trap": "The bishop on d6",
+    "feedback": "Count the knight jump from g4 to h2. Keep the knight there while you bring the queen closer.",
+    "lesson": "Work backward from the mate. A queen next to the king needs protection, and the first check must give her time to arrive.",
+    "why": [
+      "Take the knight on h1 with check. Giving up your rook draws the king onto the same file your queen can use.",
+      "White must take the rook. The king is now on h1 with its own pawn on g2.",
+      "Move the queen from e7 to h4 with check. The king must return to g1, within reach of a protected queen check.",
+      "The king steps back to g1. The knight on g4 still watches h2.",
+      "Check from h2. Your knight guards the queen and the white rook on f1 occupies a possible flight square."
+    ],
+    "goal": "The knight on g4"
+  },
+  "01Gjl": {
+    "title": "Guard the last capture",
+    "question": "Which square on the eighth rank can your bishop guard from h6?",
+    "answer": "f8",
+    "trap": "e8",
+    "feedback": "Follow h6 through g7 to f8. Your rook will need help on that square.",
+    "lesson": "Put a defender in place with check before bringing the rook in. That way the king never gets a spare move.",
+    "why": [
+      "Check from h6. The bishop drives the king away from f8 while keeping that square under control.",
+      "Black must move to g8. Its own pawn on h7 helps box the king in.",
+      "Run the rook up to e8 with check. The bishop is ready to protect it if it moves one more square to f8.",
+      "The knight from d7 has to block on f8. This places it on the square your bishop already guards.",
+      "Capture with the rook. The bishop protects it from the king, and the rook covers h8. Taking with the bishop would give up the check."
+    ],
+    "goal": "f8"
+  }
+}

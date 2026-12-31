@@ -1,0 +1,98 @@
+[
+  {
+    "id": "00BNd",
+    "rating": "906",
+    "themes": "advantage fork middlegame short",
+    "url": "https://lichess.org/game/52dQ8pN2/black#42",
+    "setup": {
+      "before": "1rr3k1/3bppbp/3p1np1/1B1N4/P2BP3/5P2/P2R2PP/R5K1 b - - 0 21",
+      "after": "1rr3k1/4ppbp/3p1np1/1b1N4/P2BP3/5P2/P2R2PP/R5K1 w - - 0 22",
+      "san": "Bxb5",
+      "lan": "d7b5"
+    },
+    "moves": [
+      {
+        "before": "1rr3k1/4ppbp/3p1np1/1b1N4/P2BP3/5P2/P2R2PP/R5K1 w - - 0 22",
+        "after": "1rr3k1/4Npbp/3p1np1/1b6/P2BP3/5P2/P2R2PP/R5K1 b - - 0 22",
+        "san": "Nxe7+",
+        "lan": "d5e7"
+      },
+      {
+        "before": "1rr3k1/4Npbp/3p1np1/1b6/P2BP3/5P2/P2R2PP/R5K1 b - - 0 22",
+        "after": "1rr2k2/4Npbp/3p1np1/1b6/P2BP3/5P2/P2R2PP/R5K1 w - - 1 23",
+        "san": "Kf8",
+        "lan": "g8f8"
+      },
+      {
+        "before": "1rr2k2/4Npbp/3p1np1/1b6/P2BP3/5P2/P2R2PP/R5K1 w - - 1 23",
+        "after": "1rN2k2/5pbp/3p1np1/1b6/P2BP3/5P2/P2R2PP/R5K1 b - - 0 23",
+        "san": "Nxc8",
+        "lan": "e7c8"
+      }
+    ]
+  },
+  {
+    "id": "003r5",
+    "rating": "1068",
+    "themes": "crushing fork middlegame short",
+    "url": "https://lichess.org/game/JPN97v7j#29",
+    "setup": {
+      "before": "r2qr1k1/ppp2ppp/4b3/3P4/1nP2Q2/2N2N1P/PP3KP1/R4R2 w - - 1 15",
+      "after": "r2qr1k1/ppp2ppp/4P3/8/1nP2Q2/2N2N1P/PP3KP1/R4R2 b - - 0 15",
+      "san": "dxe6",
+      "lan": "d5e6"
+    },
+    "moves": [
+      {
+        "before": "r2qr1k1/ppp2ppp/4P3/8/1nP2Q2/2N2N1P/PP3KP1/R4R2 b - - 0 15",
+        "after": "r2qr1k1/ppp2ppp/4P3/8/2P2Q2/2Nn1N1P/PP3KP1/R4R2 w - - 1 16",
+        "san": "Nd3+",
+        "lan": "b4d3"
+      },
+      {
+        "before": "r2qr1k1/ppp2ppp/4P3/8/2P2Q2/2Nn1N1P/PP3KP1/R4R2 w - - 1 16",
+        "after": "r2qr1k1/ppp2ppp/4P3/8/2P2Q2/2Nn1N1P/PP4P1/R4RK1 b - - 2 16",
+        "san": "Kg1",
+        "lan": "f2g1"
+      },
+      {
+        "before": "r2qr1k1/ppp2ppp/4P3/8/2P2Q2/2Nn1N1P/PP4P1/R4RK1 b - - 2 16",
+        "after": "r2qr1k1/ppp2ppp/4P3/8/2P2n2/2N2N1P/PP4P1/R4RK1 w - - 0 17",
+        "san": "Nxf4",
+        "lan": "d3f4"
+      }
+    ]
+  },
+  {
+    "id": "00BJm",
+    "rating": "1142",
+    "themes": "advantage fork hangingPiece middlegame short",
+    "url": "https://lichess.org/game/Umzi5RNZ/black#36",
+    "setup": {
+      "before": "r2q1rk1/1Q2bppp/p1N1p3/1p6/2pP1n2/2P5/PP3PPP/R4RK1 b - - 1 18",
+      "after": "r4rk1/1Q2bppp/p1N1p3/1p1q4/2pP1n2/2P5/PP3PPP/R4RK1 w - - 2 19",
+      "san": "Qd5",
+      "lan": "d8d5"
+    },
+    "moves": [
+      {
+        "before": "r4rk1/1Q2bppp/p1N1p3/1p1q4/2pP1n2/2P5/PP3PPP/R4RK1 w - - 2 19",
+        "after": "r4rk1/1Q2Nppp/p3p3/1p1q4/2pP1n2/2P5/PP3PPP/R4RK1 b - - 0 19",
+        "san": "Nxe7+",
+        "lan": "c6e7"
+      },
+      {
+        "before": "r4rk1/1Q2Nppp/p3p3/1p1q4/2pP1n2/2P5/PP3PPP/R4RK1 b - - 0 19",
+        "after": "r4r1k/1Q2Nppp/p3p3/1p1q4/2pP1n2/2P5/PP3PPP/R4RK1 w - - 1 20",
+        "san": "Kh8",
+        "lan": "g8h8"
+      },
+      {
+        "before": "r4r1k/1Q2Nppp/p3p3/1p1q4/2pP1n2/2P5/PP3PPP/R4RK1 w - - 1 20",
+        "after": "r4r1k/1Q3ppp/p3p3/1p1N4/2pP1n2/2P5/PP3PPP/R4RK1 b - - 0 20",
+        "san": "Nxd5",
+        "lan": "e7d5"
+      }
+    ]
+  }
+]

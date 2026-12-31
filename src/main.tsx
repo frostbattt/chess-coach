@@ -1,3 +1,4 @@
+import {Journey,Reward} from './Journey'
 import Scene from './Scene'
 import Coach,{CoachSettings} from './Coach'
 import {plan} from './daily'
@@ -91,6 +92,8 @@ function App(){
  }
  const today=p.daily?.date===day()?p.daily:{date:day(),steps:plan(p,all),index:0}
  const focus=today.steps[today.index]
+ const retry=!focus?all.find(x=>today.steps.some(s=>s.kind==='puzzle'&&s.id===x.id)&&
+  p.attempts.filter(a=>a.id===x.id&&new Date(a.time).toDateString()===today.date).at(-1)?.hints):undefined
  const step=run?.steps[run.index]
  function afterStep(path:Daily){return {...path,opening:undefined,index:path.index+1}}
  function launch(path:Daily){
@@ -155,11 +158,12 @@ function App(){
  })
  const filtered=all.filter(x=>(theme===-1||x.i===theme)&&(!difficulty||(difficulty===1?+x.rating<600:+x.rating>=600)))
  return <div data-theme={p.appTheme??'Forest'} data-board={p.boardTheme??'Sage'} data-coordinates={p.coordinates??true} data-legal={p.legalMoves??true} className={p.dark?'app dark':'app'}>
+ <Reward p={p}/>
  <header><div className="bar"><button className="logo" onClick={()=>navigate(0)}><span><img src="/pieces/wn.svg" alt=""/></span>Chess Coach</button>
  <nav>{tabs.map((name,i)=>{const Icon=[BookOpen,Puzzle,Target,ChartNoAxesColumn][i];return <button key={name} className={page===i?'selected':''} onClick={()=>navigate(i)}><Icon size={19}/>{name}</button>})}</nav>
  <div className="stats"><span title="Day streak"><Flame color="#ea792c" fill="#ffb356" size={21}/>{p.streak}</span><span><Zap color="#dc9d18" fill="#ffc451" size={19}/>{p.xp} XP</span><Fullscreen/><button aria-label="Toggle dark mode" className="icon" onClick={()=>save(x=>({...x,dark:!x.dark}))}>{p.dark?<Sun/>:<Moon/>}</button><button aria-label="Quick settings" title="Quick settings" className="icon" onClick={()=>configure(true)}><Settings/></button></div></div></header>
  <main>{location.hostname==='coach.invalid'&&page===0&&!item&&!summary&&!p.displayName&&!p.attempts.length&&!p.observation&&!p.opening&&!p.drills&&<Players welcome/>}<div hidden={page!==2||!!item||summary}><GameReview titles={modules.map(m=>m.title)} train={i=>start(inModule(i))}/></div>
- {run&&step&&<section className="daily-strip"><b>Daily path · {run.index+1} of {run.steps.length}</b>{track(run)}<span>{step.kind==='puzzle'?'Puzzle':step.kind[0].toUpperCase()+step.kind.slice(1)} · {step.reason}</span></section>}
+ {run&&step&&<section className="daily-strip"><b>Daily path · {run.index+1} of {run.steps.length}</b>{track(p.daily?.date===run.date&&p.daily.index===run.index+1?p.daily:run)}<span>{step.kind==='puzzle'?'Puzzle':step.kind[0].toUpperCase()+step.kind.slice(1)} · {step.reason}</span></section>}
  {phase==='decisions'?<BestMove p={p} save={save} exit={()=>navigate(1)}/>:phase==='observation'?<ObservationTrainer p={p} save={save} exit={()=>navigate(1)}/>:phase==='mate'?<PhaseTrainer matePractice p={p} save={save} paused={settings} exit={()=>navigate(1)}/>:phase?<PhaseTrainer key={step?.id} dailyId={step?.id} dailyNext={dailyNext} phase={phase} p={view(p)} save={trainerSave} paused={settings} exit={()=>navigate(run?0:1)}/>:italian?<Italian direct={direct} course={course} dailyNext={dailyNext} paused={settings} p={view(p)} save={trainerSave} exit={()=>navigate(run?0:1)}/>:item?<><div className="line top"><button onClick={()=>navigate(page)}><ArrowLeft size={18}/>{tabs[page]}</button><b>{modules[item.i].title}</b><small>{item.j+1} / 5</small></div>
  <div className="study"><div><Board fen={done?item.after:item.fen} flip={item.fen.includes(' b ')} disabled={done} onMove={attempt} highlight={hint?item.reply.slice(0,2):undefined} arrow={hint>=2||done?item.reply.slice(0,4):undefined}/></div>
  <section className="card notes"><span className="eyebrow">{done?'Solved':(item.fen.includes(' b ')?'Black':'White')+' to move'}</span>
@@ -183,6 +187,8 @@ function App(){
  <p>{!focus?'You covered all three phases of the game. Take a break or explore Practice.':focus.kind==='opening'?'Let’s play your line together. I’ll handle the other side.':focus.kind==='puzzle'?(focus.reason==='Scheduled review'?'Let’s revisit this one. What changed after the last move?':'Start with one puzzle. I’ll guide you through the next steps.'):'Take a moment to find a plan before moving.'}</p></Coach>
  <div className="daily-action"><b>Today · {today.index} of {today.steps.length} steps</b>{track(today)}
  <button className="primary" onClick={()=>focus?launch(today):navigate(1)}>{focus?'Continue training':'Explore practice'}<ArrowRight size={19}/></button></div></section>
+ <Journey path={today} p={p}/>
+ {retry&&<button className="secondary retry-solo" onClick={()=>start([retry])}><RotateCcw size={17}/>Try one hinted puzzle from memory</button>}
  <div className="layout">{learning}<aside>{session}<section className="card review"><h3><RotateCcw size={19}/>Review queue</h3><p>{due.length?due.length+' exercises ready to revisit.':Object.keys(p.due).length?'Your next review is scheduled.':'Missed exercises will appear here for another try.'}</p>
  {due.length>0&&<button className="secondary" onClick={()=>start(due)}>Start review</button>}</section></aside></div></>:page===1?<><div className="line phase-top"><h1>Practice</h1><div className="phase-links"><button className="secondary" onClick={()=>{reset();setPhase('mate')}}><Target size={18}/>Checkmate <ChevronRight size={16}/></button><button className="secondary" onClick={()=>{reset();setPhase('decisions')}}><Puzzle size={18}/>Best move <ChevronRight size={16}/></button><button className="secondary" onClick={()=>{reset();setPhase('observation')}}><Grid2X2 size={18}/>Observation <ChevronRight size={16}/></button>{(['middlegame','endgame'] as const).map((name,i)=><button key={name} className="secondary" onClick={()=>{reset();setPhase(name)}}>{i?<Crown size={18}/>:<Target size={18}/>}{i?'Endgame':'Middlegame'} <ChevronRight size={16}/></button>)}</div></div>
  <Roadmap p={p} launch={(i,opening)=>{
@@ -213,7 +219,7 @@ function App(){
  </div>
 }
 createRoot(document.getElementById('root')!).render(<App/>)
-if(location.hostname!=='coach.invalid'&&import.meta.env.PROD){
+if(location.hostname!=='coach.invalid'&&location.hostname!=='appassets.androidplatform.net'&&import.meta.env.PROD){
  if(import.meta.env.MODE==='mobile'){
   const status=document.createElement('div')
   status.setAttribute('role','status')

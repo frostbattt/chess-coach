@@ -1,0 +1,14 @@
+{
+  "middlegame": [],
+  "endgame": [
+    {
+      "name": "Stop the passer",
+      "goal": "Win the rook, then stop a pawn one step from promotion. Choose between blocking, checking and bringing your king closer.",
+      "ids": [
+        "0Rnfw",
+        "0Ui2q",
+        "0ewtL"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 e4": "White takes central space, controls d5 and opens the diagonal for the bishop on f1.",
+  "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1 e5": "Black matches White in the center. The pawn controls d4 and clears a path for the bishop on f8.",
+  "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2 f4": "White offers a pawn to draw Black away from the center. Moving the f-pawn opens the h4-e1 diagonal to checks. Stockfish prefers the safer 2.Nf3.",
+  "rnbqkbnr/pppp1ppp/8/4p3/4PP2/8/PPPP2PP/RNBQKBNR b KQkq - 0 2 exf4": "Black takes the pawn and gives up control of d4. White cannot win it back immediately with the c1 bishop because d2 is occupied.",
+  "rnbqkbnr/pppp1ppp/8/8/4Pp2/8/PPPP2PP/RNBQKBNR w KQkq - 0 3 Nf3": "The knight guards h4 against a queen check and supports d4. Playing d4 immediately would allow Qh4+.",
+  "rnbqkbnr/pppp1ppp/8/8/4Pp2/5N2/PPPP2PP/RNBQKB1R b KQkq - 1 3 d5": "Black attacks e4 before White can build a pawn pair on e4 and d4. The open diagonal also frees the c8 bishop.",
+  "rnbqkbnr/ppp2ppp/8/3p4/4Pp2/5N2/PPPP2PP/RNBQKB1R w KQkq - 0 4 exd5": "White removes the attacking pawn and restores material equality. If the queen takes on d5, Nc3 develops with an attack on it.",
+  "rnbqkbnr/pppp1ppp/8/4p3/4PP2/8/PPPP2PP/RNBQKBNR b KQkq - 0 2 Bc5": "Stockfish prefers taking with exf4. Here the bishop attacks g1 through the empty f2 square, preventing White from castling short.",
+  "rnbqk1nr/pppp1ppp/8/2b1p3/4PP2/8/PPPP2PP/RNBQKBNR w KQkq - 1 3 Nf3": "The knight covers h4 and attacks e5. Grabbing e5 immediately lets Black check with Qh4+.",
+  "rnbqk1nr/pppp1ppp/8/2b1p3/4PP2/5N2/PPPP2PP/RNBQKB1R b KQkq - 2 3 d6": "Black protects e5 and opens the way for the c8 bishop. If White takes on e5, the d6 pawn can recapture.",
+  "rnbqk1nr/ppp2ppp/3p4/2b1p3/4PP2/5N2/PPPP2PP/RNBQKB1R w KQkq - 0 4 c3": "White prepares d4 to attack the bishop and block its diagonal. The cost is that the b1 knight can no longer use c3.",
+  "rnbqkbnr/pppp1ppp/8/4p3/4PP2/8/PPPP2PP/RNBQKBNR b KQkq - 0 2 d5": "Black counters the attack on e5 by attacking e4. White must decide which central pawn to take.",
+  "rnbqkbnr/ppp2ppp/8/3pp3/4PP2/8/PPPP2PP/RNBQKBNR w KQkq - 0 3 exd5": "White takes on d5 and keeps the f4 pawn in place. Taking on e5 with the f-pawn instead allows Qh4+.",
+  "rnbqkbnr/ppp2ppp/8/3Pp3/5P2/8/PPPP2PP/RNBQKBNR b KQkq - 0 3 e4": "Black advances past the f4 pawn and controls f3, making it dangerous for White to develop the knight there.",
+  "rnbqkbnr/ppp2ppp/8/3P4/4pP2/8/PPPP2PP/RNBQKBNR w KQkq - 0 4 d3": "White attacks the pawn on e4 and frees the c1 bishop. If Black takes on d3, Bxd3 develops the other bishop and f3 is available again."
+}

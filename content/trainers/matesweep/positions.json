@@ -1,0 +1,170 @@
+[
+  {
+    "id": "0HYrn",
+    "rating": "1140",
+    "themes": "deflection endgame mate mateIn4 swallowstailMate veryLong",
+    "url": "https://lichess.org/game/I447Cwa8#55",
+    "setup": {
+      "before": "1k5q/pp3p2/4Pp2/8/1P1pB3/P2P2b1/6P1/3Q1RK1 w - - 2 28",
+      "after": "1k5q/pp3p2/4Pp2/8/1P1pB3/P2P1Rb1/6P1/3Q2K1 b - - 3 28",
+      "san": "Rf3",
+      "lan": "f1f3"
+    },
+    "moves": [
+      {
+        "before": "1k5q/pp3p2/4Pp2/8/1P1pB3/P2P1Rb1/6P1/3Q2K1 b - - 3 28",
+        "after": "1k6/pp3p2/4Pp2/8/1P1pB3/P2P1Rb1/6Pq/3Q2K1 w - - 4 29",
+        "san": "Qh2+",
+        "lan": "h8h2"
+      },
+      {
+        "before": "1k6/pp3p2/4Pp2/8/1P1pB3/P2P1Rb1/6Pq/3Q2K1 w - - 4 29",
+        "after": "1k6/pp3p2/4Pp2/8/1P1pB3/P2P1Rb1/6Pq/3Q1K2 b - - 5 29",
+        "san": "Kf1",
+        "lan": "g1f1"
+      },
+      {
+        "before": "1k6/pp3p2/4Pp2/8/1P1pB3/P2P1Rb1/6Pq/3Q1K2 b - - 5 29",
+        "after": "1k6/pp3p2/4Pp2/8/1P1pB3/P2P1Rb1/6P1/3Q1K1q w - - 6 30",
+        "san": "Qh1+",
+        "lan": "h2h1"
+      },
+      {
+        "before": "1k6/pp3p2/4Pp2/8/1P1pB3/P2P1Rb1/6P1/3Q1K1q w - - 6 30",
+        "after": "1k6/pp3p2/4Pp2/8/1P1pB3/P2P1Rb1/4K1P1/3Q3q b - - 7 30",
+        "san": "Ke2",
+        "lan": "f1e2"
+      },
+      {
+        "before": "1k6/pp3p2/4Pp2/8/1P1pB3/P2P1Rb1/4K1P1/3Q3q b - - 7 30",
+        "after": "1k6/pp3p2/4Pp2/8/1P1pB3/P2P1Rb1/4K1q1/3Q4 w - - 0 31",
+        "san": "Qxg2+",
+        "lan": "h1g2"
+      },
+      {
+        "before": "1k6/pp3p2/4Pp2/8/1P1pB3/P2P1Rb1/4K1q1/3Q4 w - - 0 31",
+        "after": "1k6/pp3p2/4Pp2/8/1P1pB3/P2P2b1/4KRq1/3Q4 b - - 1 31",
+        "san": "Rf2",
+        "lan": "f3f2"
+      },
+      {
+        "before": "1k6/pp3p2/4Pp2/8/1P1pB3/P2P2b1/4KRq1/3Q4 b - - 1 31",
+        "after": "1k6/pp3p2/4Pp2/8/1P1pB3/P2P2b1/4Kq2/3Q4 w - - 0 32",
+        "san": "Qxf2#",
+        "lan": "g2f2"
+      }
+    ]
+  },
+  {
+    "id": "0GAbv",
+    "rating": "1482",
+    "themes": "endgame epauletteMate exposedKing mate mateIn4 veryLong",
+    "url": "https://lichess.org/game/65pGj8hO/black#60",
+    "setup": {
+      "before": "2r1rk2/1p3Q1p/2bR4/p3P2p/8/P5RP/1q3PP1/6K1 b - - 0 30",
+      "after": "2r1r3/1p3k1p/2bR4/p3P2p/8/P5RP/1q3PP1/6K1 w - - 0 31",
+      "san": "Kxf7",
+      "lan": "f8f7"
+    },
+    "moves": [
+      {
+        "before": "2r1r3/1p3k1p/2bR4/p3P2p/8/P5RP/1q3PP1/6K1 w - - 0 31",
+        "after": "2r1r3/1p3k1p/2b2R2/p3P2p/8/P5RP/1q3PP1/6K1 b - - 1 31",
+        "san": "Rf6+",
+        "lan": "d6f6"
+      },
+      {
+        "before": "2r1r3/1p3k1p/2b2R2/p3P2p/8/P5RP/1q3PP1/6K1 b - - 1 31",
+        "after": "2r1r3/1p2k2p/2b2R2/p3P2p/8/P5RP/1q3PP1/6K1 w - - 2 32",
+        "san": "Ke7",
+        "lan": "f7e7"
+      },
+      {
+        "before": "2r1r3/1p2k2p/2b2R2/p3P2p/8/P5RP/1q3PP1/6K1 w - - 2 32",
+        "after": "2r1r3/1p2k1Rp/2b2R2/p3P2p/8/P6P/1q3PP1/6K1 b - - 3 32",
+        "san": "Rg7+",
+        "lan": "g3g7"
+      },
+      {
+        "before": "2r1r3/1p2k1Rp/2b2R2/p3P2p/8/P6P/1q3PP1/6K1 b - - 3 32",
+        "after": "2rkr3/1p4Rp/2b2R2/p3P2p/8/P6P/1q3PP1/6K1 w - - 4 33",
+        "san": "Kd8",
+        "lan": "e7d8"
+      },
+      {
+        "before": "2rkr3/1p4Rp/2b2R2/p3P2p/8/P6P/1q3PP1/6K1 w - - 4 33",
+        "after": "2rkr3/1p4Rp/2bR4/p3P2p/8/P6P/1q3PP1/6K1 b - - 5 33",
+        "san": "Rd6+",
+        "lan": "f6d6"
+      },
+      {
+        "before": "2rkr3/1p4Rp/2bR4/p3P2p/8/P6P/1q3PP1/6K1 b - - 5 33",
+        "after": "2rkr3/1p1b2Rp/3R4/p3P2p/8/P6P/1q3PP1/6K1 w - - 6 34",
+        "san": "Bd7",
+        "lan": "c6d7"
+      },
+      {
+        "before": "2rkr3/1p1b2Rp/3R4/p3P2p/8/P6P/1q3PP1/6K1 w - - 6 34",
+        "after": "2rkr3/1p1R2Rp/8/p3P2p/8/P6P/1q3PP1/6K1 b - - 0 34",
+        "san": "Rdxd7#",
+        "lan": "d6d7"
+      }
+    ]
+  },
+  {
+    "id": "0JYM9",
+    "rating": "1836",
+    "themes": "endgame exposedKing mate mateIn4 veryLong",
+    "url": "https://lichess.org/game/uAgW0uTS/black#62",
+    "setup": {
+      "before": "2k3r1/7R/2pB4/2P5/7P/2KB1p2/r5n1/8 b - - 2 31",
+      "after": "2k3r1/7R/2pB4/2P5/7P/2KB4/r4pn1/8 w - - 0 32",
+      "san": "f2",
+      "lan": "f3f2"
+    },
+    "moves": [
+      {
+        "before": "2k3r1/7R/2pB4/2P5/7P/2KB4/r4pn1/8 w - - 0 32",
+        "after": "2k3r1/7R/2pB4/2P2B2/7P/2K5/r4pn1/8 b - - 1 32",
+        "san": "Bf5+",
+        "lan": "d3f5"
+      },
+      {
+        "before": "2k3r1/7R/2pB4/2P2B2/7P/2K5/r4pn1/8 b - - 1 32",
+        "after": "3k2r1/7R/2pB4/2P2B2/7P/2K5/r4pn1/8 w - - 2 33",
+        "san": "Kd8",
+        "lan": "c8d8"
+      },
+      {
+        "before": "3k2r1/7R/2pB4/2P2B2/7P/2K5/r4pn1/8 w - - 2 33",
+        "after": "3k2r1/2B4R/2p5/2P2B2/7P/2K5/r4pn1/8 b - - 3 33",
+        "san": "Bc7+",
+        "lan": "d6c7"
+      },
+      {
+        "before": "3k2r1/2B4R/2p5/2P2B2/7P/2K5/r4pn1/8 b - - 3 33",
+        "after": "4k1r1/2B4R/2p5/2P2B2/7P/2K5/r4pn1/8 w - - 4 34",
+        "san": "Ke8",
+        "lan": "d8e8"
+      },
+      {
+        "before": "4k1r1/2B4R/2p5/2P2B2/7P/2K5/r4pn1/8 w - - 4 34",
+        "after": "4k1r1/2BB3R/2p5/2P5/7P/2K5/r4pn1/8 b - - 5 34",
+        "san": "Bd7+",
+        "lan": "f5d7"
+      },
+      {
+        "before": "4k1r1/2BB3R/2p5/2P5/7P/2K5/r4pn1/8 b - - 5 34",
+        "after": "5kr1/2BB3R/2p5/2P5/7P/2K5/r4pn1/8 w - - 6 35",
+        "san": "Kf8",
+        "lan": "e8f8"
+      },
+      {
+        "before": "5kr1/2BB3R/2p5/2P5/7P/2K5/r4pn1/8 w - - 6 35",
+        "after": "5kr1/3B3R/2pB4/2P5/7P/2K5/r4pn1/8 b - - 7 35",
+        "san": "Bd6#",
+        "lan": "c7d6"
+      }
+    ]
+  }
+]

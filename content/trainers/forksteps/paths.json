@@ -1,0 +1,14 @@
+{
+  "middlegame": [
+    {
+      "name": "Knight forks",
+      "goal": "Find two targets for one knight. Check the king, then collect the more valuable piece.",
+      "ids": [
+        "00BNd",
+        "003r5",
+        "00BJm"
+      ]
+    }
+  ],
+  "endgame": []
+}

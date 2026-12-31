@@ -35,7 +35,10 @@ const mates=positions.filter(p=>/\bmateIn[1-4]\b/.test(p.themes))
      await fits()
     }
     for(let i=0;i<x.moves.length;i+=2){
-     const u=x.moves[i].lan
+     // Phase QA plays the source line. Here exercise the other rook mate.
+     const alternate=x.id==='0GAbv'&&i===x.moves.length-1
+     if(alternate)assert.equal(x.moves[i].lan,'d6d7')
+     const u=alternate?'g7d7':x.moves[i].lan
      if(n===4&&x===group[0]&&i===2){
       await p.reload();await open();await click('Mate in 4');await start.click()
      }

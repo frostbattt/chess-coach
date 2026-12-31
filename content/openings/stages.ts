@@ -13,5 +13,9 @@ export const stages=[
  {"name":"Four Knights Game","goal":"Compare attacking e5 directly with attacking the knight that protects it.","ids":[62,63,64]},
  {"name":"Timing the d4 break","goal":"Compare an immediate d4 with preparing it first, then track the knights after an exchange.","ids":[65,66,67]},
  {"name":"Ponziani Opening","goal":"After c3, compare two ways to defend e4 and see when the queen can pin a knight.","ids":[68,69,70]},
- {"name":"Four Knights exchanges","goal":"Track which side gets doubled c-pawns and how the new pawn helps a central advance.","ids":[71,72]}
+ {"name":"Four Knights exchanges","goal":"Track which side gets doubled c-pawns and how the new pawn helps a central advance.","ids":[71,72]},
+ {"name":"Bishop's Opening","goal":"After Bc4, decide when to protect e4, prepare d4 or play d4 straight away.","ids":[73,74,75]},
+ {"name":"King’s Gambit","goal":"Watch for a queen check on h4 and decide when to challenge the center.","ids":[76,77,78]},
+ {"name":"Evans Gambit in depth","goal":"Pair the queen on b3 with the bishop on c4. Watch how Black defends f7 and choose a new target.","ids":[79,80,81]},
+ {"name":"Vienna tactics in depth","goal":"Track the knight on e4. Compare challenging it with your queen on e2 and creating threats on the kingside.","ids":[82,83]}
 ]

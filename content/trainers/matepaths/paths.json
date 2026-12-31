@@ -1,0 +1,14 @@
+{
+  "middlegame": [
+    {
+      "name": "Open a route to mate",
+      "goal": "Before checking, identify the defender or pawn that keeps your attacking piece out. Calculate mate in three.",
+      "ids": [
+        "01Vrb",
+        "0156a",
+        "01Gjl"
+      ]
+    }
+  ],
+  "endgame": []
+}

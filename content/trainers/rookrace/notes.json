@@ -1,0 +1,300 @@
+{
+  "0Rnfw": {
+    "title": "Stand on the finish line",
+    "question": "After the rook falls, where could the black pawn become a queen?",
+    "answer": "d1",
+    "trap": "d2",
+    "feedback": "Black moves toward the first rank. Keep your king close enough to stand on d1.",
+    "lesson": "A passed pawn has no enemy pawn in its way or on a neighboring file ahead of it. Count its steps before taking material.",
+    "why": [
+      "Check across the fourth rank. When the king moves, your rook will be able to take the rook behind it. Moving to a5 instead only draws.",
+      "Black steps toward the pawn, keeping it protected. The fourth rank is now clear between the rooks.",
+      "Take the rook now. Another check from a3 would give up the win because the pawn is already close to promotion.",
+      "The pawn checks your king and threatens to become a queen next turn. You cannot take it because the king on c3 protects it.",
+      "Block the pawn on d1. Moving to b1 instead loses because the pawn can promote immediately."
+    ],
+    "goal": "d1",
+    "tablebase": {
+      "R7/8/8/8/3k3r/3p4/8/2K5 w - - 4 58": {
+        "after": {
+          "a8a4": "loss",
+          "a8a5": "draw",
+          "a8a6": "draw",
+          "a8a7": "draw",
+          "a8b8": "draw",
+          "a8c8": "draw",
+          "a8d8": "draw",
+          "a8e8": "draw",
+          "a8f8": "draw",
+          "a8g8": "draw",
+          "c1d1": "draw",
+          "c1d2": "draw",
+          "c1b2": "win",
+          "a8a3": "win",
+          "c1b1": "win",
+          "a8a1": "win",
+          "a8a2": "win",
+          "a8h8": "win"
+        },
+        "result": "win"
+      },
+      "8/8/8/8/R2k3r/3p4/8/2K5 b - - 5 58": {
+        "after": {
+          "d4c3": "win",
+          "d4e3": "win",
+          "d4c5": "win",
+          "d4d5": "win",
+          "d4e5": "win"
+        },
+        "result": "loss"
+      },
+      "8/8/8/8/R6r/2kp4/8/2K5 w - - 6 59": {
+        "after": {
+          "a4h4": "loss",
+          "a4a3": "draw",
+          "a4c4": "win",
+          "a4e4": "win",
+          "a4f4": "win",
+          "a4g4": "win",
+          "c1b1": "win",
+          "a4a1": "win",
+          "a4a2": "win",
+          "a4b4": "win",
+          "a4d4": "win",
+          "a4a5": "win",
+          "a4a6": "win",
+          "a4a7": "win",
+          "a4a8": "win",
+          "c1d1": "win"
+        },
+        "result": "win"
+      },
+      "8/8/8/8/7R/2kp4/8/2K5 b - - 0 59": {
+        "after": {
+          "d3d2": "win",
+          "c3b3": "win"
+        },
+        "result": "loss"
+      },
+      "8/8/8/8/7R/2k5/3p4/2K5 w - - 0 60": {
+        "after": {
+          "c1d1": "loss",
+          "c1b1": "win"
+        },
+        "result": "win"
+      }
+    }
+  },
+  "0Ui2q": {
+    "title": "Check before blocking",
+    "question": "How can the rook attack the pawn without giving White a free move?",
+    "answer": "Check on the g-file first",
+    "trap": "Move behind the pawn immediately",
+    "feedback": "Look for a check on the g-file. If the king steps onto the f-file, your next rook move can attack with check again.",
+    "lesson": "A rook behind a passed pawn is powerful, but timing matters. Use a check to gain time when the pawn is one step away.",
+    "why": [
+      "Capture the rook while it is exposed on e2. Retreating to h1 instead lets White keep the rook and wins for White.",
+      "White pushes to f7. The king on g7 guards the pawn and the promotion square, so the threat is urgent.",
+      "Check up the g-file. Going straight to f2 only draws because it gives White a turn without check.",
+      "White keeps the king near the pawn. Now both stand on the f-file, with the king closer to your rook.",
+      "Check again from behind the pawn. The king must leave the f-file, so your rook attacks f7 even if the king still defends it."
+    ],
+    "goal": "Check on the g-file first",
+    "tablebase": {
+      "8/3k2K1/5P2/8/8/8/4R2r/8 b - - 0 76": {
+        "after": {
+          "h2e2": "loss",
+          "h2h1": "win",
+          "h2h3": "win",
+          "h2h4": "win",
+          "h2h5": "win",
+          "h2f2": "win",
+          "h2g2": "win",
+          "h2h6": "win",
+          "h2h7": "win",
+          "h2h8": "win",
+          "d7c6": "win",
+          "d7d6": "win",
+          "d7c7": "win",
+          "d7c8": "win",
+          "d7d8": "win"
+        },
+        "result": "win"
+      },
+      "8/3k2K1/5P2/8/8/8/4r3/8 w - - 0 77": {
+        "after": {
+          "f6f7": "win",
+          "g7g6": "win",
+          "g7h6": "win",
+          "g7f7": "win",
+          "g7h7": "win",
+          "g7g8": "win",
+          "g7f8": "win",
+          "g7h8": "win"
+        },
+        "result": "loss"
+      },
+      "8/3k1PK1/8/8/8/8/4r3/8 b - - 0 77": {
+        "after": {
+          "e2g2": "loss",
+          "e2f2": "draw",
+          "e2e7": "draw",
+          "e2e8": "draw",
+          "d7e6": "win",
+          "d7c6": "win",
+          "e2e1": "win",
+          "e2a2": "win",
+          "e2b2": "win",
+          "e2c2": "win",
+          "e2d2": "win",
+          "e2h2": "win",
+          "e2e4": "win",
+          "e2e5": "win",
+          "e2e6": "win",
+          "d7d6": "win",
+          "d7c7": "win",
+          "e2e3": "win",
+          "d7d8": "win",
+          "d7e7": "win",
+          "d7c8": "win"
+        },
+        "result": "win"
+      },
+      "8/3k1PK1/8/8/8/8/6r1/8 w - - 1 78": {
+        "after": {
+          "g7f6": "win",
+          "g7f8": "win",
+          "g7h7": "win",
+          "g7h6": "win",
+          "g7h8": "win"
+        },
+        "result": "loss"
+      },
+      "8/3k1P2/5K2/8/8/8/6r1/8 b - - 2 78": {
+        "after": {
+          "g2f2": "loss",
+          "g2g1": "draw",
+          "g2a2": "draw",
+          "g2b2": "draw",
+          "g2c2": "draw",
+          "g2d2": "draw",
+          "g2e2": "draw",
+          "g2h2": "draw",
+          "g2g3": "draw",
+          "g2g4": "draw",
+          "d7c6": "draw",
+          "d7c7": "draw",
+          "g2g5": "win",
+          "d7d6": "win",
+          "d7c8": "win",
+          "d7d8": "win",
+          "g2g6": "win",
+          "g2g7": "win",
+          "g2g8": "win"
+        },
+        "result": "win"
+      }
+    }
+  },
+  "0ewtL": {
+    "title": "Leave a way out",
+    "question": "What danger comes from trapping the white king in the corner?",
+    "answer": "Stalemate if White has no legal move",
+    "trap": "The pawn can promote through its king",
+    "feedback": "The king occupies the square its pawn needs. With no check and no legal move, the game would be drawn.",
+    "lesson": "Against a rook pawn, keep track of the enemy king’s last legal square. Your own king can temporarily interrupt your rook’s line.",
+    "why": [
+      "Take the rook with your king. Sliding your rook to a1 instead only draws.",
+      "White has only the corner. Your rook covers the b-file and the pawn on a6 blocks the king’s retreat.",
+      "Bring your king toward the pawn while keeping the rook on the b-file. Putting the rook on a1 now only draws.",
+      "The pawn advances, leaving the king boxed in on a8. Check for stalemate before you move.",
+      "Step onto b6. Your king now attacks a7 and interrupts your rook’s line so White must play Kb8. Staying on c7 and moving the rook to a1 instead leaves White no move and draws."
+    ],
+    "goal": "Stalemate if White has no legal move",
+    "tablebase": {
+      "3R4/K1k5/P7/8/8/8/8/1r6 b - - 4 89": {
+        "after": {
+          "c7d8": "loss",
+          "b1a1": "draw",
+          "b1c1": "draw",
+          "b1e1": "draw",
+          "b1f1": "draw",
+          "b1g1": "draw",
+          "b1h1": "draw",
+          "b1b2": "draw",
+          "b1b3": "draw",
+          "b1b4": "draw",
+          "b1b5": "draw",
+          "c7c6": "draw",
+          "b1b6": "win",
+          "b1b8": "win",
+          "b1b7": "win",
+          "b1d1": "win"
+        },
+        "result": "win"
+      },
+      "3k4/K7/P7/8/8/8/8/1r6 w - - 0 90": {
+        "after": {
+          "a7a8": "win"
+        },
+        "result": "loss"
+      },
+      "K2k4/8/P7/8/8/8/8/1r6 b - - 1 90": {
+        "after": {
+          "d8c7": "loss",
+          "b1a1": "draw",
+          "b1c1": "draw",
+          "b1d1": "draw",
+          "b1e1": "draw",
+          "b1f1": "draw",
+          "b1g1": "draw",
+          "b1h1": "draw",
+          "b1b2": "draw",
+          "b1b3": "draw",
+          "b1b4": "draw",
+          "b1b5": "draw",
+          "b1b6": "draw",
+          "d8d7": "draw",
+          "d8e7": "draw",
+          "d8c8": "draw",
+          "d8e8": "draw",
+          "b1b8": "win",
+          "b1b7": "win"
+        },
+        "result": "win"
+      },
+      "K7/2k5/P7/8/8/8/8/1r6 w - - 2 91": {
+        "after": {
+          "a6a7": "win",
+          "a8a7": "win"
+        },
+        "result": "loss"
+      },
+      "K7/P1k5/8/8/8/8/8/1r6 b - - 0 91": {
+        "after": {
+          "c7b6": "loss",
+          "b1a1": "draw",
+          "b1c1": "draw",
+          "b1d1": "draw",
+          "b1e1": "draw",
+          "b1f1": "draw",
+          "b1g1": "draw",
+          "b1h1": "draw",
+          "b1b2": "draw",
+          "b1b3": "draw",
+          "b1b4": "draw",
+          "b1b5": "draw",
+          "b1b6": "draw",
+          "b1b7": "draw",
+          "c7c6": "draw",
+          "c7d6": "draw",
+          "c7d7": "draw",
+          "c7c8": "draw",
+          "c7d8": "draw",
+          "b1b8": "win"
+        },
+        "result": "win"
+      }
+    }
+  }
+}

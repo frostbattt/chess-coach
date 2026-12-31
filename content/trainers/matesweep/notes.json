@@ -1,0 +1,56 @@
+{
+  "0HYrn": {
+    "title": "One bishop, two jobs",
+    "question": "Which two squares near the king does the bishop on g3 guard?",
+    "answer": "h2 and f2",
+    "trap": "h1 and f1",
+    "feedback": "Trace from g3 diagonally toward the second rank on both sides. The queen can use both landing squares.",
+    "lesson": "Keep a well-placed bishop still. A queen can switch sides of it and stay protected at the start and finish.",
+    "why": [
+      "Check on h2 with the queen. Your bishop guards her and leaves the king only f1.",
+      "The king retreats toward the centre. The queen can follow with a check along the first rank.",
+      "Move the queen to h1. The check along the rank makes the king leave the shelter of the back rank.",
+      "White must step up to e2. Now the pawn on g2 is on the same rank as the king.",
+      "Take g2 with check. Taking the queen on d1 instead would miss the immediate mating route.",
+      "The rook drops to f2 to block. The bishop on g3 guards the very square it lands on.",
+      "Take the rook with your queen. The bishop keeps the king from capturing her and the queen seals the neighboring squares on the second rank."
+    ],
+    "goal": "h2 and f2"
+  },
+  "0GAbv": {
+    "title": "The two-rook staircase",
+    "question": "Which pawn protects both d6 and f6?",
+    "answer": "The pawn on e5",
+    "trap": "The pawn on a3",
+    "feedback": "The pawn on e5 controls the two diagonal squares ahead of it. Your rook can use both during the chase.",
+    "lesson": "Alternate the rooks so one cuts off a rank while the other checks. Before every close check, make sure the king cannot take the rook.",
+    "why": [
+      "Move the d6 rook to f6 with check. The e5 pawn protects it, so the king has to step away.",
+      "The king moves to e7. The rook on f6 now cuts off the sixth rank.",
+      "Bring your other rook up to g7 with check. The first rook still guards the rank below.",
+      "The king retreats to d8 between its own rooks. Look for a check on the d-file.",
+      "Return to d6 with check. The e5 pawn guards the rook again and your other rook still controls the seventh rank.",
+      "The bishop blocks on d7. Either rook can now take it with support from the other.",
+      "Take with the rook from d6. The g7 rook protects it, and Black’s rooks occupy c8 and e8. Capturing with the g7 rook also mates."
+    ],
+    "goal": "The pawn on e5"
+  },
+  "0JYM9": {
+    "title": "Bishops in relay",
+    "question": "Which piece can protect bishops on both c7 and d7?",
+    "answer": "The rook on h7",
+    "trap": "The pawn on c5",
+    "feedback": "Look along the seventh rank. Those squares are clear for now, so the rook can support a bishop as it arrives.",
+    "lesson": "Use bishops on opposite colours to give alternating checks. Follow the king one square at a time instead of chasing the advanced f-pawn.",
+    "why": [
+      "Move the bishop from d3 to f5. It checks along the diagonal through e6 and d7 to c8.",
+      "The king has to step to d8. The other bishop on d6 can reach a checking square beside it.",
+      "Check from c7 with the d6 bishop. The rook on h7 guards it across the rank.",
+      "The king moves to e8. Look at the diagonal from f5 through e6 to d7.",
+      "Check from d7 with the f5 bishop. It is the rook’s turn to protect this bishop now.",
+      "The king is forced to f8. Its own rook on g8 blocks the next step along the rank.",
+      "Return the c7 bishop to d6. It checks through e7, the bishop on d7 covers e8 and the rook guards f7 and g7."
+    ],
+    "goal": "The rook on h7"
+  }
+}

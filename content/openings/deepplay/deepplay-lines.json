@@ -1,0 +1,23 @@
+[
+  {
+    "eco": "C52",
+    "name": "Italian Game: Evans Gambit, Levenfish Variation",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Ba5 6. d4 d6 7. Qb3 Qd7 8. dxe5 dxe5 9. O-O Bb6 10. Ba3 Na5 11. Nxe5",
+    "title": "Answer a threat with a threat",
+    "plan": "When the knight attacks your queen on b3, look for a capture that attacks the black queen too."
+  },
+  {
+    "eco": "C52",
+    "name": "Italian Game: Evans Gambit, Compromised Defense, Main Line",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Ba5 6. d4 exd4 7. O-O dxc3 8. Qb3 Qf6 9. e5 Qg6 10. Nxc3 Nge7 11. Ba3",
+    "title": "Bring in the second bishop",
+    "plan": "After Black takes on c3, chase the queen and recover the pawn. Use the empty b2 square to develop the bishop through it."
+  },
+  {
+    "eco": "C52",
+    "name": "Italian Game: Evans Gambit, Compromised Defense, Potter Variation",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. b4 Bxb4 5. c3 Ba5 6. d4 exd4 7. O-O dxc3 8. Qb3 Qf6 9. e5 Qg6 10. Nxc3 Nge7 11. Rd1",
+    "title": "Put pressure on d7",
+    "plan": "After the queen retreats to g6, use the semi-open d-file. Count the defenders of d7 before thinking about a capture."
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "id": "0Rnfw",
+    "rating": "1043",
+    "themes": "crushing endgame long rookEndgame skewer",
+    "url": "https://lichess.org/game/p53js9qx/black#114",
+    "setup": {
+      "before": "R7/8/8/8/3k4/3p4/7r/2K5 b - - 3 57",
+      "after": "R7/8/8/8/3k3r/3p4/8/2K5 w - - 4 58",
+      "san": "Rh4",
+      "lan": "h2h4"
+    },
+    "moves": [
+      {
+        "before": "R7/8/8/8/3k3r/3p4/8/2K5 w - - 4 58",
+        "after": "8/8/8/8/R2k3r/3p4/8/2K5 b - - 5 58",
+        "san": "Ra4+",
+        "lan": "a8a4"
+      },
+      {
+        "before": "8/8/8/8/R2k3r/3p4/8/2K5 b - - 5 58",
+        "after": "8/8/8/8/R6r/2kp4/8/2K5 w - - 6 59",
+        "san": "Kc3",
+        "lan": "d4c3"
+      },
+      {
+        "before": "8/8/8/8/R6r/2kp4/8/2K5 w - - 6 59",
+        "after": "8/8/8/8/7R/2kp4/8/2K5 b - - 0 59",
+        "san": "Rxh4",
+        "lan": "a4h4"
+      },
+      {
+        "before": "8/8/8/8/7R/2kp4/8/2K5 b - - 0 59",
+        "after": "8/8/8/8/7R/2k5/3p4/2K5 w - - 0 60",
+        "san": "d2+",
+        "lan": "d3d2"
+      },
+      {
+        "before": "8/8/8/8/7R/2k5/3p4/2K5 w - - 0 60",
+        "after": "8/8/8/8/7R/2k5/3p4/3K4 b - - 1 60",
+        "san": "Kd1",
+        "lan": "c1d1"
+      }
+    ]
+  },
+  {
+    "id": "0Ui2q",
+    "rating": "1917",
+    "themes": "crushing endgame hangingPiece long rookEndgame",
+    "url": "https://lichess.org/game/5Y8JECTM#151",
+    "setup": {
+      "before": "8/3k2K1/8/5P2/8/8/4R2r/8 w - - 3 76",
+      "after": "8/3k2K1/5P2/8/8/8/4R2r/8 b - - 0 76",
+      "san": "f6",
+      "lan": "f5f6"
+    },
+    "moves": [
+      {
+        "before": "8/3k2K1/5P2/8/8/8/4R2r/8 b - - 0 76",
+        "after": "8/3k2K1/5P2/8/8/8/4r3/8 w - - 0 77",
+        "san": "Rxe2",
+        "lan": "h2e2"
+      },
+      {
+        "before": "8/3k2K1/5P2/8/8/8/4r3/8 w - - 0 77",
+        "after": "8/3k1PK1/8/8/8/8/4r3/8 b - - 0 77",
+        "san": "f7",
+        "lan": "f6f7"
+      },
+      {
+        "before": "8/3k1PK1/8/8/8/8/4r3/8 b - - 0 77",
+        "after": "8/3k1PK1/8/8/8/8/6r1/8 w - - 1 78",
+        "san": "Rg2+",
+        "lan": "e2g2"
+      },
+      {
+        "before": "8/3k1PK1/8/8/8/8/6r1/8 w - - 1 78",
+        "after": "8/3k1P2/5K2/8/8/8/6r1/8 b - - 2 78",
+        "san": "Kf6",
+        "lan": "g7f6"
+      },
+      {
+        "before": "8/3k1P2/5K2/8/8/8/6r1/8 b - - 2 78",
+        "after": "8/3k1P2/5K2/8/8/8/5r2/8 w - - 3 79",
+        "san": "Rf2+",
+        "lan": "g2f2"
+      }
+    ]
+  },
+  {
+    "id": "0ewtL",
+    "rating": "1928",
+    "themes": "crushing endgame hangingPiece long rookEndgame",
+    "url": "https://lichess.org/game/H0NDzYCf#177",
+    "setup": {
+      "before": "R7/K1k5/P7/8/8/8/8/1r6 w - - 3 89",
+      "after": "3R4/K1k5/P7/8/8/8/8/1r6 b - - 4 89",
+      "san": "Rd8",
+      "lan": "a8d8"
+    },
+    "moves": [
+      {
+        "before": "3R4/K1k5/P7/8/8/8/8/1r6 b - - 4 89",
+        "after": "3k4/K7/P7/8/8/8/8/1r6 w - - 0 90",
+        "san": "Kxd8",
+        "lan": "c7d8"
+      },
+      {
+        "before": "3k4/K7/P7/8/8/8/8/1r6 w - - 0 90",
+        "after": "K2k4/8/P7/8/8/8/8/1r6 b - - 1 90",
+        "san": "Ka8",
+        "lan": "a7a8"
+      },
+      {
+        "before": "K2k4/8/P7/8/8/8/8/1r6 b - - 1 90",
+        "after": "K7/2k5/P7/8/8/8/8/1r6 w - - 2 91",
+        "san": "Kc7",
+        "lan": "d8c7"
+      },
+      {
+        "before": "K7/2k5/P7/8/8/8/8/1r6 w - - 2 91",
+        "after": "K7/P1k5/8/8/8/8/8/1r6 b - - 0 91",
+        "san": "a7",
+        "lan": "a6a7"
+      },
+      {
+        "before": "K7/P1k5/8/8/8/8/8/1r6 b - - 0 91",
+        "after": "K7/P7/1k6/8/8/8/8/1r6 w - - 1 92",
+        "san": "Kb6",
+        "lan": "c7b6"
+      }
+    ]
+  }
+]

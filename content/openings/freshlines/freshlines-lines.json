@@ -1,0 +1,23 @@
+[
+  {
+    "eco": "C36",
+    "name": "King's Gambit Accepted: Modern Defense",
+    "pgn": "1. e4 e5 2. f4 exf4 3. Nf3 d5 4. exd5",
+    "title": "Accepted · guard h4",
+    "plan": "Control h4 before taking back a pawn in the center."
+  },
+  {
+    "eco": "C30",
+    "name": "King's Gambit Declined: Classical Variation",
+    "pgn": "1. e4 e5 2. f4 Bc5 3. Nf3 d6 4. c3",
+    "title": "Classical · prepare d4",
+    "plan": "Spot the bishop aiming at g1 and prepare to block its path with d4."
+  },
+  {
+    "eco": "C31",
+    "name": "King's Gambit Declined: Falkbeer Countergambit, Charousek Gambit",
+    "pgn": "1. e4 e5 2. f4 d5 3. exd5 e4 4. d3",
+    "title": "Falkbeer · challenge e4",
+    "plan": "Take on d5 first, then attack the pawn that stops your knight developing safely to f3."
+  }
+]

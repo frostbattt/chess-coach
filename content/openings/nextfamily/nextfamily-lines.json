@@ -1,0 +1,23 @@
+[
+  {
+    "eco": "C24",
+    "name": "Bishop's Opening: Vienna Hybrid",
+    "pgn": "1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nc3",
+    "title": "Vienna Hybrid",
+    "plan": "Meet the attack on e4 with d3, then bring the knight to c3 to guard d5."
+  },
+  {
+    "eco": "C23",
+    "name": "Bishop's Opening: Lewis Countergambit, Walker Variation",
+    "pgn": "1. e4 e5 2. Bc4 Bc5 3. c3 d5 4. Bxd5 Nf6 5. d4",
+    "title": "Walker Variation",
+    "plan": "Support d4 with c3. If Black strikes first, use d4 to attack the bishop on c5."
+  },
+  {
+    "eco": "C23",
+    "name": "Bishop's Opening: Lisitsyn Variation",
+    "pgn": "1. e4 e5 2. Bc4 c6 3. d4 d5 4. exd5 cxd5 5. Bb5+ Bd7 6. Bxd7+ Nxd7 7. dxe5 Nxe5 8. Ne2",
+    "title": "Lisitsyn Variation",
+    "plan": "Play d4 before Black gets in ...d5. Look for a check when the c-pawn leaves c6."
+  }
+]

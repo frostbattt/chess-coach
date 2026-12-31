@@ -1,0 +1,44 @@
+{
+  "05nKb": {
+    "title": "A bishop with no retreat",
+    "question": "What makes the bishop on b3 short of space?",
+    "answer": "A friendly pawn blocks a2 and Black controls the exits",
+    "trap": "Both long diagonals are clear",
+    "feedback": "White’s pawn on a2 closes one exit. Your b5 pawn watches a4 and c4, and your bishop covers c2.",
+    "lesson": "A piece can look active but have no safe retreat. Count the first square on each diagonal and check whether it can travel farther.",
+    "why": [
+      "Push to c4. The pawn attacks the bishop and blocks its long diagonal. Your b5 pawn covers both a4 and c4.",
+      "White takes the attacking pawn to get something back. Retreating to c2 would lose the bishop to your bishop on f5.",
+      "Recapture with the b-pawn. You have won a bishop for a pawn by controlling every escape."
+    ],
+    "goal": "A friendly pawn blocks a2 and Black controls the exits"
+  },
+  "01Lo7": {
+    "title": "Close the queen’s diagonal",
+    "question": "Which piece can support your bishop on h5?",
+    "answer": "The rook on h8",
+    "trap": "The queen on d8",
+    "feedback": "The h-file is clear between h8 and h5. That lets your bishop attack the queen from a protected square.",
+    "lesson": "A defended attacker can be worth giving up if a more valuable piece has no safe exit. Check the opponent’s forcing moves too.",
+    "why": [
+      "Move the bishop to h5. It attacks the queen and covers the retreat through f3 to e2. Your g5 pawn covers h4 and f4.",
+      "White takes the bishop. Even the check on g5 would fail because the f6 pawn could take the queen.",
+      "Move the rook from h8 to h5 to capture the queen. Your bishop drew her onto the rook’s line."
+    ],
+    "goal": "The rook on h8"
+  },
+  "01xk5": {
+    "title": "Seal the edge",
+    "question": "Which move would use both rooks against the queen on a2?",
+    "answer": "Put the d1 rook on a1",
+    "trap": "Leave both rooks where they are",
+    "feedback": "Look along the first rank. Once the d1 rook moves away, the h1 rook can protect it all the way across.",
+    "lesson": "When the queen invades near the edge, map the exits before chasing her. Pawns can guard the side exits while a rook controls the file.",
+    "why": [
+      "Attack from a1. The rook covers the a-file, the pawn on c2 covers b3 and the bishop on c3 protects b2.",
+      "Black takes the attacking rook. Slipping to b1 would also lose the queen because either rook could capture there.",
+      "Recapture from h1 along the cleared rank. The two rooks worked together to win the queen for one rook."
+    ],
+    "goal": "Put the d1 rook on a1"
+  }
+}

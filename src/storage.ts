@@ -176,6 +176,10 @@ export async function readBackup(file: File): Promise<Progress> {
 export function download(progress: Progress) {
   const backup = { version: 2, progress }
   decodeBackup(backup)
+  if(location.origin==='https://appassets.androidplatform.net'){
+    window.prompt('coach-backup',JSON.stringify(backup))
+    return
+  }
   const link = document.createElement('a')
   link.href = URL.createObjectURL(new Blob([JSON.stringify(backup)], { type: 'application/json' }))
   link.download = 'chess-progress-' + new Date().toISOString().slice(0, 10) + '.json'
@@ -227,6 +231,7 @@ let snapshot = initial
 let db: IDBDatabase | undefined
 let loading = false
 let pending: Update[] | undefined = []
+export const profileReady=()=>pending===undefined
 let revision = 0
 const listeners = new Set<() => void>()
 
