@@ -1,3 +1,4 @@
+import {tr} from './i18n/text'
 import {validStep,type Step} from './daily'
 import {validObservation,type Observation} from './observation'
 import {positions} from './phaseData'
@@ -243,7 +244,7 @@ function unavailable() {
   db?.close()
   db = undefined
   pending = undefined
-  window.alert('Automatic saving is unavailable. Export your progress before closing this page. If another tab is open, close it and reload.')
+  window.alert(tr('Automatic saving is unavailable. Export your progress before closing this page. If another tab is open, close it and reload.'))
 }
 
 function save(progress: Progress) {

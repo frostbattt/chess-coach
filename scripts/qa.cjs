@@ -1,5 +1,5 @@
 const fs=require('fs'),{fork}=require('child_process'),{hash,run,read,write}=require('./tasks.cjs')
-const suites=['qa','daily-qa','phase-qa','mate-qa','roadmap-qa','mixed-qa','review-qa','italian-qa','observation-qa','players-qa','decisions-qa']
+const suites=['qa','daily-qa','phase-qa','mate-qa','roadmap-qa','mixed-qa','review-qa','italian-qa','observation-qa','players-qa','decisions-qa','pt-qa']
 const cache='artifacts/cache/browser.json',prev=read(cache)
 const roots=['src','content','public','data/evaluations','scripts','tests','index.html','package.json','package-lock.json','analysis.cjs','serve.cjs','tsconfig.json']
 const files={}

@@ -1,3 +1,4 @@
+import {tr} from './i18n/text'
 import {useState} from 'react'
 import {Users,Upload} from 'lucide-react'
 import {activePlayer,blankPlayer,players,readBackup,switchPlayer} from './storage'
@@ -9,7 +10,7 @@ export default function Players({welcome=false}:{welcome?:boolean}){
  async function act(fn:()=>Promise<void>){
   if(busy)return
   working(true)
-  try{await fn()}catch(err){alert(err instanceof Error?err.message:'Could not open this profile.')}
+  try{await fn()}catch(err){alert(tr(err instanceof Error?err.message:'Could not open this profile.'))}
   finally{working(false)}
  }
  return <section className="card local-players">
@@ -21,14 +22,14 @@ export default function Players({welcome=false}:{welcome?:boolean}){
  if(file)await act(async()=>{
   const data=await readBackup(file)
   const who=data.displayName||'Imported player'
-  if(confirm('Open '+who+' with '+data.xp+' XP and '+data.attempts.length+' recorded attempts? Existing players will be kept.'))
+  if(confirm(tr('Open '+who+' with '+data.xp+' XP and '+data.attempts.length+' recorded attempts? Existing players will be kept.')))
    await switchPlayer(undefined,{...data,displayName:who})
  })
  }}/></label>
  <button className="secondary" disabled={busy} onClick={()=>act(async()=>list(rows?undefined:await players()))}>{rows?'Close players':'Switch or add player'}</button>
  </div>
  {rows&&<>
- {rows.map(x=><button key={x.id} className="lesson" disabled={busy||x.id===activePlayer} onClick={()=>act(()=>switchPlayer(x.id))}><span className="label">{x.name} · {x.xp} XP</span>{x.id===activePlayer?'Current':'Open'}</button>)}
+ {rows.map(x=><button key={x.id} className="lesson" disabled={busy||x.id===activePlayer} onClick={()=>act(()=>switchPlayer(x.id))}><span className="label"><span translate="no">{x.name}</span> · {x.xp} XP</span>{x.id===activePlayer?'Current':'Open'}</button>)}
  <form className="filters" onSubmit={e=>{e.preventDefault();if(name.trim())void act(()=>switchPlayer(undefined,blankPlayer(name.trim())))}}>
  <input aria-label="New player name" placeholder="New player name" maxLength={32} value={name} onChange={e=>setName(e.target.value)}/>
  <button className="primary" disabled={busy||!name.trim()}>Create player</button></form></>}

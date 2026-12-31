@@ -212,3 +212,10 @@ dialog.overlay::backdrop{background:transparent}
 .app .daily-card .daily-track .filled{background-color:#9af7ce}
 .app .daily-card .primary:focus-visible{outline:3px solid white;outline-offset:4px}
 .app .daily-card .primary:hover{color:#141c22}
+.lang-choice{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;background:var(--soft);border-radius:14px;padding:14px;margin:12px 0;font-weight:600}
+.lang-choice select{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px;max-width:100%}
+.lang-choice small,.lang-choice label:not([for]){grid-column:1/-1}
+.lang-choice small{font-weight:400}
+:lang(pt) .app button{overflow-wrap:anywhere}
+:lang(pt) .journey li{min-width:0;overflow-wrap:anywhere}
+@media(max-width:550px){.lang-choice{grid-template-columns:1fr}:lang(pt) .journey li{font-size:10px}:lang(pt) nav button{font-size:12px}}

@@ -1,4 +1,5 @@
 import {Journey,Reward} from './Journey'
+import {language,setLanguage,tr,type Language} from './i18n/text'
 import Scene from './Scene'
 import Coach,{CoachSettings} from './Coach'
 import {plan} from './daily'
@@ -205,6 +206,12 @@ function App(){
  <aside>{session}<section className="card"><h3><CalendarDays size={20}/> {p.streak} day streak</h3><p>{p.freeze} automatic streak freeze left</p><p>{total===25?'🏆 First steps complete':total?'★ First solve earned':'Solve an exercise for your first star.'}</p><button className="secondary" onClick={()=>configure(true)}>Settings &amp; backup</button></section></aside></div></>}
  </main>
  {settings&&<dialog role="dialog" ref={el=>{if(el && !el.open)el.showModal()}} aria-label="Settings" className="overlay" onCancel={()=>configure(false)} onClick={()=>configure(false)}><section className="card dialog" onClick={ev=>ev.stopPropagation()}><div className="line"><h3>Quick settings</h3><button className="icon" aria-label="Close" onClick={()=>configure(false)}><X/></button></div>
+ <div className="lang-choice"><label htmlFor="language">Language / Idioma</label>
+ <select id="language" value={language==='en'?'en':'pt'} onChange={ev=>{setLanguage(ev.target.value as Language);tick(n=>n+1)}}>
+ <option value="en" translate="no">English</option><option value="pt" translate="no">Português (Portugal)</option></select>
+ {language!=='en'&&<><label><input type="checkbox" checked={language==='pt-auto'} onChange={ev=>{setLanguage(ev.target.checked?'pt-auto':'pt');tick(n=>n+1)}}/> Traduzir também as explicações avançadas</label>
+ <small>Tradução automática opcional, guardada neste dispositivo. Pode conter erros. Desativa para ler os originais em inglês. Alguns textos continuam em inglês.</small></>}
+ </div>
  <CoachSettings/>
  <div className="preferences">
  <div>App theme</div>
@@ -214,7 +221,7 @@ function App(){
  {([['coordinates','Coordinates'],['legalMoves','Legal move indicators'],['sound','Move sounds'],['dark','Dark mode']] as const).map(([field,label])=><button key={field} role="switch" aria-checked={p[field]??true} onClick={()=>save(x=>({...x,[field]:!(x[field]??true)}))}>{label}<span/></button>)}
  </div>
  <h3>Daily goal</h3><div className="filters">{[10,20,30].map(n=><button key={n} className={p.minutes===n?'primary':'secondary'} onClick={()=>save(old=>({...old,minutes:n}))}>{n} min</button>)}</div><h3>Local backup</h3><p>Progress stays on this device. Export this player before switching devices. To keep both profiles, import a new player under Progress.</p><button className="secondary" onClick={()=>download(p)}><Download/>Export progress</button>
- <label className="secondary"><Upload/>Import backup<input type="file" accept=".json" onChange={async ev=>{const f=ev.target.files?.[0];ev.target.value='';if(!f)return;try{const data=await readBackup(f);if(confirm('Replace local progress with this backup?')){save(()=>data);navigate(0)}}catch{alert('Invalid backup. Your progress is unchanged.')}}}/></label>
+ <label className="secondary"><Upload/>Import backup<input type="file" accept=".json" onChange={async ev=>{const f=ev.target.files?.[0];ev.target.value='';if(!f)return;try{const data=await readBackup(f);if(confirm(tr('Replace local progress with this backup?'))){save(()=>data);navigate(0)}}catch{alert(tr('Invalid backup. Your progress is unchanged.'))}}}/></label>
  <a href="/notices.txt" target="_blank">Software credits</a></section></dialog>}
  </div>
 }
