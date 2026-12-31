@@ -3,7 +3,7 @@ import {ArrowRight,FileUp,ShieldCheck} from 'lucide-react'
 import Board from './Board'
 import {parseGame,explain,score,type Finding} from './review'
 import {desktopReview} from './desktopReview'
-const desktop=typeof location!=='undefined'&&location.hostname==='coach.invalid'
+const desktop=import.meta.env.MODE==='mobile'||typeof location!=='undefined'&&location.hostname==='coach.invalid'
 type Review=ReturnType<typeof explain>
 export default function GameReview({train,titles}:{train:(i:number)=>void,titles:string[]}){
  const [text,setText]=useState(''),[color,side]=useState<'w'|'b'>('w')
@@ -56,7 +56,7 @@ export default function GameReview({train,titles}:{train:(i:number)=>void,titles
  {error&&<p role="alert" className="error">{error}</p>}
  <button className="primary" disabled={!text.trim()} onClick={run}>Review game <ArrowRight size={18}/></button>
  </section><aside><section className="card"><h3>From Chess.com</h3><p>Open a finished game and use its share or download menu to copy or save the PGN. This is the text record of the moves.</p><p>Choose your side to find up to three moves where the engine sees the biggest drop in your chances.</p><small>Standard chess · Up to 150 moves</small></section>
- <section className="card"><h3><ShieldCheck/>On this computer</h3><p>{desktop?'Stockfish reviews your moves offline in this app.':'Keep the launcher running. Only moves and the result go to your local engine.'} The review clears when you reload.</p></section></aside></div>
+ <section className="card"><h3><ShieldCheck/>On this device</h3><p>{desktop?'Stockfish reviews your moves offline in this app.':'Keep the launcher running. Only moves and the result go to your local engine.'} The review clears when you reload.</p></section></aside></div>
  :!r?<section className="card center"><h2>No large drops found</h2><p>Stockfish found no loss above 0.80 pawns or missed or newly allowed forced mate for this side at depth 12. Smaller inaccuracies can still matter.</p></section>
  :<><div className="filters">{results.map((x,i)=><button key={x.ply} onClick={()=>{select(i);show(0)}} className={active===i?'primary':'secondary'}>Move {Math.ceil(x.ply/2)} · {x.played}</button>)}</div>
  <div className="study"><div>

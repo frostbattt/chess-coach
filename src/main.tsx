@@ -213,7 +213,28 @@ function App(){
  </div>
 }
 createRoot(document.getElementById('root')!).render(<App/>)
-if(location.hostname!=='coach.invalid'&&import.meta.env.PROD&&'serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js')
+if(location.hostname!=='coach.invalid'&&import.meta.env.PROD){
+ if(import.meta.env.MODE==='mobile'){
+  const status=document.createElement('div')
+  status.setAttribute('role','status')
+  status.style.cssText='position:fixed;bottom:calc(78px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#143c33;color:white;padding:10px 16px;border-radius:12px;z-index:9999;font:14px system-ui;width:max-content;max-width:85vw;pointer-events:none'
+  document.body.append(status)
+  status.textContent='Saving lessons and Stockfish for offline play…'
+  const failed=()=>{status.textContent='Offline setup incomplete. Reopen online using HTTPS or localhost.';setTimeout(()=>status.remove(),10000)}
+  if(!('serviceWorker' in navigator))failed()
+  else navigator.serviceWorker.register('/sw.js').then(async registration=>{
+   const installing=registration.installing
+   if(installing)await new Promise<void>((ok,fail)=>{
+    const check=()=>{if(installing.state==='redundant')fail();else if(['installed','activated','activating'].includes(installing.state))ok()}
+    installing.addEventListener('statechange',check);check()
+   })
+   await navigator.serviceWorker.ready
+   if(!(await caches.match('/engine/stockfish-19-lite-single.wasm')))throw Error()
+   status.textContent=registration.waiting?'Update saved. Close all Chess Coach windows and reopen.':'Ready offline'
+   setTimeout(()=>status.remove(),3500)
+  }).catch(failed)
+ }else if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js')
+}
 
 
 

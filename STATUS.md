@@ -10,3 +10,4 @@ Read this first. English, Windows computer, 20–30+ minutes daily. Beginner lea
 - Last full release passed 12 content checks, eleven browser suites, offline WebView2, ZIP integrity and unchanged personal profile fingerprints. Isolated automation fixture passed.
 
 - Daily plans use src/daily.ts and per-profile optional daily state. Learn starts a fixed 4/5/6-step path. Both builds use coach.png and expressions.png offline. Optional coachName is per profile, default Sheik. Keep original photos local.
+- Mobile PWA build and setup in docs/MOBILE.md. Test with node tests/mobile-offline.cjs. Mobile Stockfish runs inside a worker without the launcher.

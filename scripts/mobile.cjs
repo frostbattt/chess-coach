@@ -1,0 +1,10 @@
+const fs=require('node:fs'),{run}=require('./tasks.cjs')
+run('mobile-check',['scripts/pipeline.cjs','verify','--full'])
+run('mobile-types',['node_modules/typescript/bin/tsc'])
+run('mobile-build',['node_modules/vite/bin/vite.js','build','--mode','mobile','--outDir','artifacts/mobile/site'])
+run('mobile-cache',['scripts/postbuild.mjs','--mobile'])
+const root='artifacts/mobile/site'
+fs.cpSync('desktop/engine-source',root+'/licenses/engine-source',{recursive:true})
+fs.copyFileSync('node_modules/stockfish/Copying.txt',root+'/licenses/Stockfish-GPL.txt')
+fs.copyFileSync('docs/MOBILE.md','artifacts/mobile/START.txt')
+console.log('PASS mobile site, all chess checks and local engine')
