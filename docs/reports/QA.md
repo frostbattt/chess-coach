@@ -1,6 +1,6 @@
 # Browser checks
 
-2026-12-30T23:39:49.191Z · Headless Edge 159.0.4402.78 · production build on http://127.0.0.1:51428/
+2026-12-31T11:38:38.558Z · Headless Edge 159.0.4402.78 · production build on http://127.0.0.1:49628/
 
 Run node tests/qa.cjs with the production server running. Each run uses a temporary browser profile.
 

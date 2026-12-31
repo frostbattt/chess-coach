@@ -1,0 +1,14 @@
+{
+  "middlegame": [],
+  "endgame": [
+    {
+      "name": "Close the exits",
+      "goal": "Count the king’s escape squares before giving a rook check. Notice how the king, pawns and even enemy pieces help.",
+      "ids": [
+        "0mRia",
+        "01ZiW",
+        "0VJow"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "5k2/8/5K2/5p2/5r2/7R/8/8 w - - 0 63": [
+    {
+      "san": "Rh8#",
+      "score": 99999,
+      "depth": 14
+    },
+    {
+      "san": "Rh1",
+      "score": 11,
+      "depth": 14
+    },
+    {
+      "san": "Rc3",
+      "score": 9,
+      "depth": 14
+    },
+    {
+      "san": "Rh5",
+      "score": 7,
+      "depth": 14
+    },
+    {
+      "san": "Kg6",
+      "score": 5,
+      "depth": 14
+    },
+    {
+      "san": "Rb3",
+      "score": 5,
+      "depth": 14
+    },
+    {
+      "san": "Ra3",
+      "score": 4,
+      "depth": 14
+    },
+    {
+      "san": "Kg5",
+      "score": 4,
+      "depth": 14
+    },
+    {
+      "san": "Rh2",
+      "score": 3,
+      "depth": 14
+    },
+    {
+      "san": "Re3",
+      "score": 3,
+      "depth": 14
+    },
+    {
+      "san": "Rd3",
+      "score": 3,
+      "depth": 14
+    },
+    {
+      "san": "Rh7",
+      "score": 3,
+      "depth": 14
+    },
+    {
+      "san": "Rg3",
+      "score": 3,
+      "depth": 14
+    },
+    {
+      "san": "Rh6",
+      "score": 3,
+      "depth": 14
+    },
+    {
+      "san": "Ke5",
+      "score": 2,
+      "depth": 14
+    },
+    {
+      "san": "Ke6",
+      "score": 2,
+      "depth": 14
+    },
+    {
+      "san": "Rh4",
+      "score": -477,
+      "depth": 14
+    },
+    {
+      "san": "Rf3",
+      "score": -1202,
+      "depth": 14
+    }
+  ],
+  "8/R7/8/5k2/3r3p/6pP/6P1/6K1 b - - 5 70": [
+    {
+      "san": "Rd1#",
+      "score": 99999,
+      "depth": 14
+    },
+    {
+      "san": "Rd2",
+      "score": 22,
+      "depth": 14
+    },
+    {
+      "san": "Ke4",
+      "score": 21,
+      "depth": 14
+    },
+    {
+      "san": "Kf4",
+      "score": 20,
+      "depth": 14
+    },
+    {
+      "san": "Rb4",
+      "score": 19,
+      "depth": 14
+    },
+    {
+      "san": "Re4",
+      "score": 15,
+      "depth": 14
+    },
+    {
+      "san": "Rc4",
+      "score": 14,
+      "depth": 14
+    },
+    {
+      "san": "Rd8",
+      "score": 7,
+      "depth": 14
+    },
+    {
+      "san": "Kg5",
+      "score": 4,
+      "depth": 14
+    },
+    {
+      "san": "Rd5",
+      "score": 2,
+      "depth": 14
+    },
+    {
+      "san": "Ke5",
+      "score": 0,
+      "depth": 14
+    },
+    {
+      "san": "Rd3",
+      "score": 0,
+      "depth": 14
+    },
+    {
+      "san": "Rd6",
+      "score": 0,
+      "depth": 14
+    },
+    {
+      "san": "Ke6",
+      "score": 0,
+      "depth": 14
+    },
+    {
+      "san": "Kf6",
+      "score": 0,
+      "depth": 14
+    },
+    {
+      "san": "Rf4",
+      "score": 0,
+      "depth": 14
+    },
+    {
+      "san": "Kg6",
+      "score": 0,
+      "depth": 14
+    },
+    {
+      "san": "Rg4",
+      "score": -793,
+      "depth": 14
+    },
+    {
+      "san": "Rd7",
+      "score": -892,
+      "depth": 14
+    },
+    {
+      "san": "Ra4",
+      "score": -892,
+      "depth": 14
+    }
+  ],
+  "8/8/4r1k1/3R1p2/5Kp1/6P1/7P/8 b - - 7 58": [
+    {
+      "san": "Re4#",
+      "score": 99999,
+      "depth": 14
+    },
+    {
+      "san": "Ra6",
+      "score": 9,
+      "depth": 14
+    },
+    {
+      "san": "Rc6",
+      "score": 9,
+      "depth": 14
+    },
+    {
+      "san": "Rb6",
+      "score": 5,
+      "depth": 14
+    },
+    {
+      "san": "Re2",
+      "score": 0,
+      "depth": 14
+    },
+    {
+      "san": "Rf6",
+      "score": 0,
+      "depth": 14
+    },
+    {
+      "san": "Re1",
+      "score": 0,
+      "depth": 14
+    },
+    {
+      "san": "Re8",
+      "score": -10,
+      "depth": 14
+    },
+    {
+      "san": "Kh6",
+      "score": -16,
+      "depth": 14
+    },
+    {
+      "san": "Re7",
+      "score": -19,
+      "depth": 14
+    },
+    {
+      "san": "Kg7",
+      "score": -67,
+      "depth": 14
+    },
+    {
+      "san": "Kh5",
+      "score": -358,
+      "depth": 14
+    },
+    {
+      "san": "Kh7",
+      "score": -361,
+      "depth": 14
+    },
+    {
+      "san": "Kf7",
+      "score": -392,
+      "depth": 14
+    },
+    {
+      "san": "Kf6",
+      "score": -400,
+      "depth": 14
+    },
+    {
+      "san": "Re3",
+      "score": -846,
+      "depth": 14
+    },
+    {
+      "san": "Re5",
+      "score": -856,
+      "depth": 14
+    },
+    {
+      "san": "Rd6",
+      "score": -924,
+      "depth": 14
+    }
+  ]
+}

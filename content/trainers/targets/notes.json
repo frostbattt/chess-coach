@@ -1,0 +1,44 @@
+{
+  "0212o": {
+    "title": "Find the fork",
+    "question": "Which two white pieces can the knight attack together?",
+    "answer": "The king and queen",
+    "trap": "The king and rook",
+    "feedback": "Look at the king on g1 and queen on d2. Count a knight’s jump back from each to find their shared target square.",
+    "lesson": "A fork attacks two targets at once. A knight check cannot be blocked, so look for a checking square where the knight cannot be captured.",
+    "why": [
+      "From f3 the knight checks g1 and attacks d2. White must answer the check before saving the queen.",
+      "The king escapes to g2 and attacks the knight. It is too late to rescue the queen.",
+      "The knight takes the queen on d2 and leaves the king’s reach. White cannot immediately take it back."
+    ],
+    "goal": "The king and queen"
+  },
+  "0DDMy": {
+    "title": "Count the trade",
+    "question": "Which target is worth more after a knight check?",
+    "answer": "The rook on c8",
+    "trap": "The pawn on f5",
+    "feedback": "Compare what you can take after the king moves. A rook is usually worth more than a knight, even if your knight gets taken.",
+    "lesson": "Check the next capture too. Winning a rook for a knight is called winning the exchange. You can come out ahead without keeping the attacking piece.",
+    "why": [
+      "The knight jumps to d6, checking e8 and attacking the rook on c8. It also attacks f5, but that pawn is a smaller prize.",
+      "Black moves the king to e7. The rook on c8 is still under attack.",
+      "White takes the rook with another check. Black can recapture with the bishop from d7, but White has traded a knight for a rook."
+    ],
+    "goal": "The rook on c8"
+  },
+  "0sCy1": {
+    "title": "Look behind the bishop",
+    "question": "Can a bishop safely fork the king and queen if the queen can take it?",
+    "answer": "Yes, if a friendly piece can take the queen back",
+    "trap": "No, the checking piece must always escape",
+    "feedback": "Follow the diagonal from the white queen on c2 through d3 and e4 to f5. The bishop can move along that same line.",
+    "lesson": "When a checking piece can be captured, trace the line behind it. Here the bishop uncovers support from its own queen as it moves.",
+    "why": [
+      "From f5 the bishop checks the king on c8 and attacks the queen on h3. White’s queen now protects the bishop along the diagonal.",
+      "Black takes the bishop to end the check. The black queen has stepped onto the diagonal from c2.",
+      "White takes the queen with check. The bishop was worth giving up because the supporting queen could capture on f5."
+    ],
+    "goal": "Yes, if a friendly piece can take the queen back"
+  }
+}

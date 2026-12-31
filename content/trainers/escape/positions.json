@@ -1,0 +1,62 @@
+[
+  {
+    "id": "0mRia",
+    "rating": "399",
+    "themes": "endgame mate mateIn1 oneMove rookEndgame",
+    "url": "https://lichess.org/game/kqtXA7Og/black#124",
+    "setup": {
+      "before": "5k2/8/5K2/5p2/3r1P2/7R/8/8 b - - 0 62",
+      "after": "5k2/8/5K2/5p2/5r2/7R/8/8 w - - 0 63",
+      "san": "Rxf4",
+      "lan": "d4f4"
+    },
+    "moves": [
+      {
+        "before": "5k2/8/5K2/5p2/5r2/7R/8/8 w - - 0 63",
+        "after": "5k1R/8/5K2/5p2/5r2/8/8/8 b - - 1 63",
+        "san": "Rh8#",
+        "lan": "h3h8"
+      }
+    ]
+  },
+  {
+    "id": "01ZiW",
+    "rating": "400",
+    "themes": "endgame mate mateIn1 oneMove rookEndgame",
+    "url": "https://lichess.org/game/mfROm9c6#139",
+    "setup": {
+      "before": "8/8/R7/5k2/3r3p/6pP/6P1/6K1 w - - 4 70",
+      "after": "8/R7/8/5k2/3r3p/6pP/6P1/6K1 b - - 5 70",
+      "san": "Ra7",
+      "lan": "a6a7"
+    },
+    "moves": [
+      {
+        "before": "8/R7/8/5k2/3r3p/6pP/6P1/6K1 b - - 5 70",
+        "after": "8/R7/8/5k2/7p/6pP/6P1/3r2K1 w - - 6 71",
+        "san": "Rd1#",
+        "lan": "d4d1"
+      }
+    ]
+  },
+  {
+    "id": "0VJow",
+    "rating": "429",
+    "themes": "endgame master mate mateIn1 oneMove rookEndgame",
+    "url": "https://lichess.org/game/ujuCGDYm#115",
+    "setup": {
+      "before": "8/8/4r1k1/3R1p2/6p1/4K1P1/7P/8 w - - 6 58",
+      "after": "8/8/4r1k1/3R1p2/5Kp1/6P1/7P/8 b - - 7 58",
+      "san": "Kf4",
+      "lan": "e3f4"
+    },
+    "moves": [
+      {
+        "before": "8/8/4r1k1/3R1p2/5Kp1/6P1/7P/8 b - - 7 58",
+        "after": "8/8/6k1/3R1p2/4rKp1/6P1/7P/8 w - - 8 59",
+        "san": "Re4#",
+        "lan": "e6e4"
+      }
+    ]
+  }
+]

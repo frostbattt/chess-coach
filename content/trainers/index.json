@@ -42,5 +42,19 @@
       "liquidation/notes"
     ],
     "paths": "liquidation/paths"
+  },
+  {
+    "positions": "targets/positions",
+    "notes": [
+      "targets/notes"
+    ],
+    "paths": "targets/paths"
+  },
+  {
+    "positions": "escape/positions",
+    "notes": [
+      "escape/notes"
+    ],
+    "paths": "escape/paths"
   }
 ]

@@ -1,3 +1,4 @@
+import Scene from './Scene'
 import Coach,{CoachSettings} from './Coach'
 import {plan} from './daily'
 import type {Daily,Progress} from './storage'
@@ -176,7 +177,7 @@ function App(){
  <p>En passant lets a pawn capture an adjacent enemy pawn immediately after it advances two squares from home, as if it had advanced one. Your king must remain safe.</p>
  <p>A dead position is drawn if neither side can ever give mate by legal play. Only the player to move can claim a draw for three occurrences of the same position or 50 moves by each side without a pawn move or capture. The claim can also be made before playing a declared move that would reach either condition. Repetition requires the same side to move, piece placement and possible moves, including castling and en passant rights. Five occurrences or 75 such moves automatically draw the game, with checkmate on the last move taking precedence.</p>
  <a href="https://handbook.fide.com/chapter/E012023" target="_blank">General · FIDE articles 3, 5, 9 and Appendix C</a></details>
- </section></div></>:summary?<section className="card center"><Trophy size={48}/><h1>Session complete</h1><p>{total} of 25 exercises solved · {p.xp} XP earned so far</p><button className="primary" onClick={()=>navigate(0)}>Back to Learn</button></section>:page===0?<><section className="hero daily-card">
+ </section></div></>:summary?<section className="card center"><Trophy size={48}/><h1>Session complete</h1><p>{total} of 25 exercises solved · {p.xp} XP earned so far</p><button className="primary" onClick={()=>navigate(0)}>Back to Learn</button></section>:page===0?<><section className="hero daily-card"><Scene/>
  <Coach mood={!focus?'celebrate':focus.reason==='Scheduled review'?'thinking':today.index?'happy':'ready'}><b>{focus?focus.reason:'All '+today.steps.length+' steps finished'}</b>
  <h1>{focus?focus.title:'Daily path complete'}</h1>
  <p>{!focus?'You covered all three phases of the game. Take a break or explore Practice.':focus.kind==='opening'?'Let’s play your line together. I’ll handle the other side.':focus.kind==='puzzle'?(focus.reason==='Scheduled review'?'Let’s revisit this one. What changed after the last move?':'Start with one puzzle. I’ll guide you through the next steps.'):'Take a moment to find a plan before moving.'}</p></Coach>

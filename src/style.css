@@ -1,7 +1,7 @@
 ﻿*{box-sizing:border-box}
-.app{--bg:#f7f8f5;--paper:white;--ink:#172e29;--muted:#60716c;--primary:#1b674e;--line:#e4e9e3;--soft:#eaf4ea;--gold:#ffdf8d;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif;min-height:100vh;padding-bottom:50px}
-.dark{color-scheme:dark;--bg:#10221f;--paper:#1b312d;--ink:#eff8ed;--muted:#b3c5be;--primary:#92d8b3;--line:#324942;--soft:#274339}
-button,select,.secondary{font:inherit;cursor:pointer;color:inherit;background:none;border:0;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:600;transition:background .16s}
+.app{--bg:#e4ede8;--paper:white;--ink:#172e29;--muted:#435c53;--primary:#1b674e;--line:#c4d6ce;--soft:#dcefe4;--gold:#ffdf8d;background:var(--bg);color:var(--ink);font:16px/1.5 "Segoe UI",system-ui,sans-serif;min-height:100vh;padding-bottom:50px}
+.dark{color-scheme:dark;--bg:#081713;--paper:#1c352e;--ink:#eff8ed;--muted:#c9ded6;--primary:#92d8b3;--line:#426156;--soft:#254b3b}
+button,select,.secondary{font:inherit;cursor:pointer;color:inherit;background:none;border:0;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:600;transition:box-shadow .16s}
 button:hover,a:hover{color:var(--primary)}
 button:disabled{opacity:.55;cursor:default}
 a{color:var(--primary);font-size:14px}
@@ -43,7 +43,7 @@ small{font-size:14px;display:block}
 .secondary,select{background:var(--paper);border:1px solid var(--line)}
 .secondary:hover{background:var(--soft)}
 .layout{display:grid;grid-template-columns:1.9fr 1fr;gap:24px;align-items:start;margin-top:26px}
-.card{background:var(--paper);border-radius:19px;border:1px solid var(--line);padding:24px 26px;box-shadow:0 2px 5px #172e2904}
+.card{background:var(--paper);border-radius:19px;border:1px solid var(--line);padding:24px 26px;box-shadow:0 3px 9px #0f18270b,0 1px 2px #0f18270a}
 .path{padding:0 12px 12px}
 .path .line{padding:21px 14px 18px}
 .lesson{width:100%;padding:17px 14px;gap:16px;border-top:1px solid var(--line);text-align:left;justify-content:flex-start}
@@ -176,20 +176,19 @@ dialog.overlay::backdrop{background:transparent}
 [data-palette="Coast"]{--light-tile:#cce6ff;--dark-tile:#215b94}
 [data-palette="Plum"]{--light-tile:#eddbff;--dark-tile:#703b8a}
 .app[data-theme="Coast"]{
- --bg:#f4f8fc;--ink:#152f47;--muted:#526980;--primary:#205e99;--line:#dce7f0;--soft:#e5f1fd;
+ --bg:#e1ebf5;--ink:#152f47;--muted:#354f67;--primary:#205e99;--line:#bdcfe0;--soft:#d9eaff;
  --accent:#215b94;--deep:#143e66;--wash:#e4f3fc;--tint:#cce6ff;--caption:#345e7e;--rotation:65deg
 }
 .app.dark[data-theme="Coast"]{
- --bg:#101e2b;--paper:#1a3043;--ink:#e9f4ff;--muted:#b3cde1;--primary:#91d1ff;--line:#324d65;--soft:#253f59
+ --bg:#081522;--paper:#1b3450;--ink:#e9f4ff;--muted:#cbdff5;--primary:#91d1ff;--line:#405e7b;--soft:#244665
 }
 .app[data-theme="Plum"]{
- --bg:#faf6fc;--ink:#382140;--muted:#725d7d;--primary:#743d91;--line:#ecdfef;--soft:#f4e9fa;
- --accent:#703b8a;--deep:#4d2860;--wash:#f6ecfa;--tint:#eddbff;--caption:#664673;--rotation:130deg
+ --bg:#efe5f1;--ink:#382140;--muted:#5b4069;--primary:#743d91;--line:#d7c3df;--soft:#f4e9fa;
+ --accent:#703b8a;--deep:#4d2860;--wash:#f1e1f7;--tint:#eddbff;--caption:#664673;--rotation:130deg
 }
 .app.dark[data-theme="Plum"]{
- --bg:#211528;--paper:#34213d;--ink:#fbf0ff;--muted:#d2bddc;--primary:#e2b0fc;--line:#53395f;--soft:#482e53
+ --bg:#180e1f;--paper:#392344;--ink:#fbf0ff;--muted:#e6d3ee;--primary:#e2b0fc;--line:#684a77;--soft:#50305f
 }
-.app:not([data-theme="Forest"]) .hero{background:linear-gradient(105deg,var(--wash),var(--tint));color:var(--deep)}
 .scene{filter:hue-rotate(var(--rotation,0deg))}
 .copy p{color:var(--caption,#466557)}
 .badge,.eyebrow{background:var(--tint,#c9e4ce);color:var(--deep,#205d46)}
@@ -202,3 +201,14 @@ dialog.overlay::backdrop{background:transparent}
 .local-players input:not([type=file]){min-width:0;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
 .local-players .label{overflow-wrap:anywhere}
 .local-players input[type=file]{display:none}
+
+.app nav .selected{font-weight:700}
+.app .lesson.active,.app .stage-list .current{box-shadow:inset 4px 0 var(--primary)}
+.app .secondary,.app select,.app .dialog .coach-settings input{border-color:color-mix(in srgb,var(--muted) 65%,var(--paper))}
+.app .secondary[aria-pressed=true]{background:var(--soft);border-color:var(--primary);color:var(--primary)}
+.app .daily-card{box-shadow:0 6px 16px #09172521}
+.app .daily-card .daily-track span{background-color:#ffffff75}
+.app .daily-card .daily-track .here{background-color:#ffcd75}
+.app .daily-card .daily-track .filled{background-color:#9af7ce}
+.app .daily-card .primary:focus-visible{outline:3px solid white;outline-offset:4px}
+.app .daily-card .primary:hover{color:#141c22}

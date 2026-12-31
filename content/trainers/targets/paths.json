@@ -1,0 +1,14 @@
+{
+  "middlegame": [
+    {
+      "name": "Two targets",
+      "goal": "Look for a move that checks the king and attacks another piece. Before moving, ask what can take you back.",
+      "ids": [
+        "0212o",
+        "0DDMy",
+        "0sCy1"
+      ]
+    }
+  ],
+  "endgame": []
+}

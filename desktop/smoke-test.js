@@ -37,7 +37,7 @@
  click('Practice')
  await wait(()=>document.querySelector('.course-link'))
  click('Endgame')
- await wait(()=>document.querySelectorAll('.phase .stages button').length===11)
+ await wait(()=>document.querySelectorAll('.phase .stages button').length===12)
  document.querySelector(".phase-map summary").click()
  const stage=n=>document.querySelectorAll('.phase .stages button')[n-1].click()
  stage(9)

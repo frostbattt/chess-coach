@@ -1,0 +1,38 @@
+{
+  "0mRia": {
+    "title": "King and rook teamwork",
+    "question": "Who already covers the three squares just below the king on f8?",
+    "answer": "The white king",
+    "trap": "The white rook",
+    "feedback": "White’s king on f6 covers e7, f7 and g7. All the rook needs to do is check along the eighth rank.",
+    "lesson": "Let the pieces share the work. If your king takes away the next rank, a rook can seal off the edge from a distance.",
+    "why": [
+      "The rook checks along the eighth rank while the king covers every exit on the seventh. Black cannot block on g8 or capture the rook, so it is mate."
+    ],
+    "goal": "The white king"
+  },
+  "01ZiW": {
+    "title": "A pawn guards two exits",
+    "question": "What keeps the white king from escaping through f2 or h2?",
+    "answer": "The pawn on g3",
+    "trap": "The pawn on h4",
+    "feedback": "Black’s g3 pawn attacks both squares diagonally. White’s own pawn occupies g2, closing the last exit on that rank.",
+    "lesson": "Look at the enemy king’s own pawns too. A friendly pawn may give shelter, but it can also get in the way when the king needs to run.",
+    "why": [
+      "The rook checks along the first rank. White cannot escape to the second rank, and the distant rook on a7 cannot block or capture the attacker."
+    ],
+    "goal": "The pawn on g3"
+  },
+  "0VJow": {
+    "title": "Mate away from the edge",
+    "question": "Which piece would protect a rook on e4, right beside the white king?",
+    "answer": "The pawn on f5 protects e4",
+    "trap": "The king on g6 protects e4",
+    "feedback": "The f5 pawn guards e4 and g4. Black’s king protects f5 and g5, while the g4 pawn controls f3. White’s own pawn occupies g3.",
+    "lesson": "Even in the middle of the board, count all eight neighboring squares. A protected rook beside the king leaves no space to block.",
+    "why": [
+      "The rook checks from e4 and covers e3 and e5. The f5 pawn protects the rook, and the surrounding pawns and black king close every other exit."
+    ],
+    "goal": "The pawn on f5 protects e4"
+  }
+}

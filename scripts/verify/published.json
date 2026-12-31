@@ -65,7 +65,10 @@
     "content/trainers/core/phase-notes.json": "de7501b840a7e97458ccd9d3b675b502d387fc61e279194d7c9c630d9eca3138",
     "content/trainers/core/phase-paths.json": "de44b083f8abc976856c11f99bdcdc05c99a3998312b32f21a357f4a2593efbf",
     "content/trainers/core/phase-positions.json": "12b74d35243f65b121beb2426fba80a38cb7f30e7ab2f64546c6bb8b9ff986b5",
-    "content/trainers/index.json": "023ec75d9020b21f6acd1730e2c4ac86764e717657bebd2d8f351651d0c480ed",
+    "content/trainers/escape/notes.json": "6b4f4000655150ce39e68c82d42b244419a664a068d894115affba2fdbb33c08",
+    "content/trainers/escape/paths.json": "04c9e52225ae1c6a1f67e0cd60f2f44fc097938e929ff9018c0196a421dec377",
+    "content/trainers/escape/positions.json": "5cbced12f55a784bd4849398d6b57885b5e461ff3e3cb7bb0568ecc416fadcce",
+    "content/trainers/index.json": "3a4a3b3d98423c9206c576bda1623d8f55d9c20a50dd646af47ceafa35671b4e",
     "content/trainers/liquidation/notes.json": "921dba3aedbcf9f157d3b990972b1ffd992f5c8db1ccd5ef61bff8e03c5edbe2",
     "content/trainers/liquidation/paths.json": "5b9bb6e73272a3263b71a3376b67d70dce04161fd9c6171d3329103ceb03f2cc",
     "content/trainers/liquidation/positions.json": "90f05378eabae15910b26417d28fb42c6ae8ffc290de99b60f69dd136a952c71",
@@ -76,6 +79,9 @@
     "content/trainers/strategy/strategy-middle.json": "6cefbebf511cbb1081345b9f0223071fc1094f1e59a6f582561885058486558f",
     "content/trainers/strategy/strategy-paths.json": "8c521b883a40e8bbe956c2f4dcfb7dc376cb3b88163b9fcc6b68dc8149a7d4f7",
     "content/trainers/strategy/strategy-positions.json": "c00166aa675e5e8cd23d3659d8f921e00de39ecf08377fc6df9979152350d1ed",
+    "content/trainers/targets/notes.json": "0bc972624f88e537d1e9a89ccd37fd06073760da750864a495be5fa470d089e1",
+    "content/trainers/targets/paths.json": "f4e250924268c8761be02227db1b350594a5dd27fdae9b4db330923a913ab83c",
+    "content/trainers/targets/positions.json": "ffcae517a1aea92995503afc84753b2089e2ee0d50b31ce940de5029500f6478",
     "content/trainers/technique/end.json": "a7bb166ffe3e187f26c50a83f6201579484b586a2520485701fa3181b70fcaa7",
     "content/trainers/technique/middle.json": "c1a79e4afd7c39c825b6bf914b4f9adea9d4e91d578c54aea7c8c9200bfedc9a",
     "content/trainers/technique/paths.json": "da80d30361c2cbd67a104f45dfa553891fdfd3315d2bc46b02fb459c3c694756",
@@ -86,6 +92,7 @@
     "data/evaluations/branches-evals.json": "c4963abea65bad26685522219789122ed414aa8de16c1b15c5e3e057845e4712",
     "data/evaluations/decision-scores.json": "bdcef503af4912c59d2618c16461bf9ccbf215ad0308993cc311c2449baf6019",
     "data/evaluations/engine.json": "9815b40f14f404bd9759fc3eb54afeb92693433ab28e3a6a1bde6c816d241361",
+    "data/evaluations/escape-evals.json": "a099b3396d49bfdef6b3d450bfbe4570e038bb674f2d44efae855aac52336a67",
     "data/evaluations/expanded-evals.json": "bc73d841f6b95c355635ec006593f837e51d61366b389b52b7d89ccbec68a396",
     "data/evaluations/liquidation-evals.json": "512e7a30c22c86ef32d8c6031478767bff3e6feea94243a820d84c3f2d892267",
     "data/evaluations/more-evals.json": "1107c49ae6aca8c2da026724938d95d0ebed9b8b0ab9b66ab0e4a26845a14325",
@@ -95,6 +102,7 @@
     "data/evaluations/philidor-evals.json": "3b0798482186c6e9748786228557353e05920fc983df19ac746655faaaa7dd09",
     "data/evaluations/repertoire-evals.json": "1a4d7eca04d85727257f5c680c8a4f457572a35f5ef2680cfd32b0065cb4d293",
     "data/evaluations/strategy-evals.json": "9c669dfba1c316c2072bf0e007bfdac2306b1e718bc911567f5642ec1b8cdc75",
+    "data/evaluations/targets-evals.json": "98eecabbf284120638b2cce4e706d9620c8e6e261407e3fa1c7c0d630b01f739",
     "data/evaluations/tarrasch-evals.json": "57262a426611b3b101629409ef11742d49bab6d3d374f1401d79d4cb25c8fd73",
     "data/evaluations/technique-evals.json": "23721a181d1e43c00646134d2dd54b727bea78f854f4b41c584500c9c161faac",
     "data/sources/opening-b.tsv": "1caf6e1d6c95bb98a146d2fbd762aec8509941bc690629a7b32a97a236d7f6e1",
@@ -238,6 +246,52 @@
         "findings": "All three source lines and legal moves match. Supplied tablebases show eight unique winning decisions. 0VuhW teaches equal push counts with Black first. In corrected 0r2vA both pawns need three pushes after a5 and Kd1 covers e2 and e1. In 0obvo both f4 and f3 lose just as Ke2 does at each flagged reply. Only c8=Q wins. The contrast between tempo and king coverage suits improvers."
       },
       "digest": "9985229b4aae277e983e010644cb3275751e6f60697f5e9d0894d052ad085193"
+    },
+    {
+      "kind": "puzzles",
+      "key": "targets",
+      "ids": [
+        "0212o",
+        "0DDMy",
+        "0sCy1"
+      ],
+      "author": "Coach editor",
+      "level": "Beginner",
+      "objective": "Look for a move that checks the king and attacks another piece. Before moving, ask what can take you back.",
+      "review": {
+        "digest": "42219ea11ee22eb40b20629b5e2f67978dea6f857e74f6cf33d6db73bd0b6e46",
+        "reviewer": "Codex independent verifier A",
+        "reasoning": true,
+        "practicalValue": true,
+        "levelFit": true,
+        "alternatives": true,
+        "sources": true,
+        "findings": "All 12 plies and metadata match the three sources. All nine analyzed moves rank first. Verified no immediate recapture on d2 in 0212o. In 0DDMy Nxf5+ is legal but Nxc8+ wins the exchange even after Bxc8 or Rxc8. In 0sCy1 the c2 queen supports f5 through d3 and e4. Beginners practice comparing targets and counting recaptures."
+      },
+      "digest": "42219ea11ee22eb40b20629b5e2f67978dea6f857e74f6cf33d6db73bd0b6e46"
+    },
+    {
+      "kind": "puzzles",
+      "key": "escape",
+      "ids": [
+        "0mRia",
+        "01ZiW",
+        "0VJow"
+      ],
+      "author": "Coach editor",
+      "level": "Beginner",
+      "objective": "Count the king’s escape squares before giving a rook check. Notice how the king, pawns and even enemy pieces help.",
+      "review": {
+        "digest": "3b8835df9528f7d7f2d5c96aa70b43421226812cc403225a5a65893e65dcb578",
+        "reviewer": "Independent chess verifier 2",
+        "reasoning": true,
+        "practicalValue": true,
+        "levelFit": true,
+        "alternatives": true,
+        "sources": true,
+        "findings": "All setup and mating moves match the three source records. Across 56 legal choices each puzzle has one immediate mate. In 0mRia Kf6 seals e7 through g7 for Rh8#. In 01ZiW g3 guards f2 and h2 while White blocks g2 for Rd1#. In 0VJow f5 protects Re4# and g4, with all eight exits covered or occupied. The progression from edge to central mate gives beginners practice identifying support before checking."
+      },
+      "digest": "3b8835df9528f7d7f2d5c96aa70b43421226812cc403225a5a65893e65dcb578"
     }
   ]
 }
