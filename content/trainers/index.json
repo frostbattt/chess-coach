@@ -147,5 +147,19 @@
       "matesweep/notes"
     ],
     "paths": "matesweep/paths"
+  },
+  {
+    "positions": "skewerplay/positions",
+    "notes": [
+      "skewerplay/notes"
+    ],
+    "paths": "skewerplay/paths"
+  },
+  {
+    "positions": "defendplay/positions",
+    "notes": [
+      "defendplay/notes"
+    ],
+    "paths": "defendplay/paths"
   }
 ]

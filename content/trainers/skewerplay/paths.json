@@ -1,0 +1,14 @@
+{
+  "middlegame": [],
+  "endgame": [
+    {
+      "name": "Set up a rook skewer",
+      "goal": "Line up the enemy king and rook. Learn when to check immediately and when to improve your position first.",
+      "ids": [
+        "0k3Au",
+        "12Ory",
+        "0qUPV"
+      ]
+    }
+  ]
+}

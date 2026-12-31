@@ -1,0 +1,314 @@
+{
+  "0k3Au": {
+    "title": "Drive the king onto a rank",
+    "question": "Which rank would put the black king in line with its rook?",
+    "answer": "The sixth rank",
+    "trap": "The fourth rank",
+    "feedback": "The rook sits on h6. Check which squares your king on e3 and the black pawn on c4 take away.",
+    "lesson": "In a skewer, a check forces the king to move and exposes a piece behind it. Sometimes you can force the alignment first.",
+    "why": [
+      "Check from a5. Your king guards d4 and e4, and Black’s pawn occupies c4. Every escape takes the king onto the sixth rank.",
+      "Black moves to c6, lining up with the rook. Stockfish prefers Ke6 at depth 14, but the tablebase confirms that both replies lose.",
+      "Check along the sixth rank. The king stands between the rooks and must move out of the way. Moving your king to d2 instead only draws.",
+      "The king steps toward its pawn. There is now a clear path from a6 to h6.",
+      "Take the rook. Moving to a7 instead leaves Black with a winning rook and pawn ending."
+    ],
+    "goal": "The sixth rank",
+    "tablebase": {
+      "8/8/7r/3k4/2p5/4K3/R7/8 w - - 0 49": {
+        "result": "win",
+        "after": {
+          "a2a5": "loss",
+          "a2a1": "draw",
+          "a2c2": "draw",
+          "a2d2": "draw",
+          "a2e2": "draw",
+          "a2f2": "draw",
+          "a2g2": "draw",
+          "a2a4": "draw",
+          "a2a7": "draw",
+          "a2a8": "draw",
+          "e3f3": "win",
+          "a2b2": "win",
+          "e3f4": "win",
+          "e3e2": "win",
+          "e3f2": "win",
+          "a2a3": "win",
+          "e3d2": "win",
+          "a2h2": "win",
+          "a2a6": "win"
+        }
+      },
+      "8/8/7r/R2k4/2p5/4K3/8/8 b - - 1 49": {
+        "result": "loss",
+        "after": {
+          "d5c6": "win",
+          "d5d6": "win",
+          "d5e6": "win"
+        }
+      },
+      "8/8/2k4r/R7/2p5/4K3/8/8 w - - 2 50": {
+        "result": "win",
+        "after": {
+          "a5a6": "loss",
+          "a5a1": "draw",
+          "a5a2": "draw",
+          "a5e5": "draw",
+          "a5f5": "draw",
+          "a5g5": "draw",
+          "a5a7": "draw",
+          "a5a8": "draw",
+          "e3d2": "draw",
+          "e3e2": "draw",
+          "e3f2": "draw",
+          "e3f3": "draw",
+          "e3d4": "draw",
+          "e3e4": "draw",
+          "e3f4": "win",
+          "a5a4": "win",
+          "a5a3": "win",
+          "a5h5": "win",
+          "a5b5": "win",
+          "a5c5": "win",
+          "a5d5": "win"
+        }
+      },
+      "8/8/R1k4r/8/2p5/4K3/8/8 b - - 3 50": {
+        "result": "loss",
+        "after": {
+          "c6b5": "win",
+          "c6c5": "win",
+          "c6d5": "win",
+          "c6b7": "win",
+          "c6c7": "win",
+          "c6d7": "win"
+        }
+      },
+      "8/8/R6r/2k5/2p5/4K3/8/8 w - - 4 51": {
+        "result": "win",
+        "after": {
+          "a6h6": "loss",
+          "a6a7": "win",
+          "a6a8": "win",
+          "a6a1": "win",
+          "a6a5": "win",
+          "a6a4": "win",
+          "a6a2": "win",
+          "a6a3": "win",
+          "a6b6": "win",
+          "a6c6": "win",
+          "a6f6": "win",
+          "a6g6": "win",
+          "e3d2": "win",
+          "e3e2": "win",
+          "e3f2": "win",
+          "e3f3": "win",
+          "e3e4": "win",
+          "e3f4": "win",
+          "a6d6": "win",
+          "a6e6": "win"
+        }
+      }
+    }
+  },
+  "12Ory": {
+    "title": "Use the king as a barrier",
+    "question": "Which squares could your king cover from b3?",
+    "answer": "a2, b2 and c2",
+    "trap": "a1, b1 and c1",
+    "feedback": "Control the second rank so the white king cannot easily run away from a check along the first.",
+    "lesson": "A king can help its rook from two ranks away. Look at escape squares before choosing between a check and a quiet move.",
+    "why": [
+      "Step to b3 to cover the three squares just above the white king. Taking the e4 pawn immediately would leave a drawn rook ending.",
+      "White moves along the first rank to c1. The king now stands between the rook on a1 and your checking square on e1.",
+      "Check from e1. Your king cuts off b2 and c2, leaving only d2. Taking the pawn here would still draw.",
+      "White has to step off the first rank. The rook on a1 is exposed.",
+      "Capture the rook first. The pawn can wait because the white king and pawn alone cannot save this ending."
+    ],
+    "goal": "a2, b2 and c2",
+    "tablebase": {
+      "8/8/8/8/1k2P3/8/4r3/RK6 b - - 6 56": {
+        "result": "win",
+        "after": {
+          "b4b3": "loss",
+          "e2e4": "draw",
+          "e2e1": "draw",
+          "e2d2": "draw",
+          "e2f2": "draw",
+          "e2g2": "draw",
+          "e2h2": "draw",
+          "e2e3": "draw",
+          "b4c3": "draw",
+          "b4c4": "draw",
+          "b4b5": "draw",
+          "b4c5": "draw",
+          "e2a2": "win",
+          "e2b2": "win",
+          "e2c2": "win"
+        }
+      },
+      "8/8/8/8/4P3/1k6/4r3/RK6 w - - 7 57": {
+        "result": "loss",
+        "after": {
+          "b1c1": "win",
+          "a1a3": "win",
+          "a1a2": "win",
+          "a1a4": "win",
+          "a1a5": "win",
+          "a1a6": "win",
+          "a1a7": "win",
+          "a1a8": "win",
+          "e4e5": "win"
+        }
+      },
+      "8/8/8/8/4P3/1k6/4r3/R1K5 b - - 8 57": {
+        "result": "win",
+        "after": {
+          "e2e1": "loss",
+          "e2e4": "draw",
+          "e2b2": "draw",
+          "e2c2": "draw",
+          "e2f2": "draw",
+          "e2g2": "draw",
+          "e2h2": "draw",
+          "e2e3": "draw",
+          "b3c3": "draw",
+          "b3b4": "draw",
+          "b3c4": "draw",
+          "e2a2": "win",
+          "e2d2": "win"
+        }
+      },
+      "8/8/8/8/4P3/1k6/8/R1K1r3 w - - 9 58": {
+        "result": "loss",
+        "after": {
+          "c1d2": "win"
+        }
+      },
+      "8/8/8/8/4P3/1k6/3K4/R3r3 b - - 10 58": {
+        "result": "win",
+        "after": {
+          "e1a1": "loss",
+          "e1e4": "draw",
+          "e1b1": "win",
+          "e1f1": "win",
+          "e1g1": "win",
+          "e1h1": "win",
+          "e1e2": "win",
+          "e1d1": "win",
+          "e1e3": "win",
+          "b3b2": "win",
+          "b3b4": "win",
+          "b3c4": "win",
+          "e1c1": "win"
+        }
+      }
+    }
+  },
+  "0qUPV": {
+    "title": "Leave room for the check",
+    "question": "Which file contains both the black king and rook?",
+    "answer": "The h-file",
+    "trap": "The g-file",
+    "feedback": "The king is on h4 and the rook on h5. Look for a way to check from below them without putting your rook within reach.",
+    "lesson": "When the pieces already line up, plan the checking square first. A long rook move can prepare a short sideways check.",
+    "why": [
+      "Drop the rook to g1 to prepare a check from h1. Stopping one square sooner on g2 only draws according to the tablebase.",
+      "Black moves the rook up to h7. It is farther away, but the king still stands in front of it on the same file.",
+      "Check from h1. Your king guards g3 and g4, leaving only g5. Returning to g8 would give up the win.",
+      "The king must move to g5. Your rook now has a clear path to h7.",
+      "Take the rook before it can escape. Checking again from g1 would leave a draw instead."
+    ],
+    "goal": "The h-file",
+    "tablebase": {
+      "6R1/8/8/5p1r/7k/5K2/8/8 w - - 22 61": {
+        "result": "win",
+        "after": {
+          "g8g1": "loss",
+          "g8g2": "draw",
+          "g8g3": "draw",
+          "g8g6": "draw",
+          "g8g7": "draw",
+          "g8a8": "draw",
+          "g8b8": "draw",
+          "g8c8": "draw",
+          "g8d8": "draw",
+          "g8e8": "draw",
+          "g8f8": "draw",
+          "f3e2": "draw",
+          "f3f2": "draw",
+          "f3g2": "draw",
+          "f3e3": "draw",
+          "f3f4": "draw",
+          "g8h8": "win",
+          "g8g5": "win",
+          "g8g4": "win"
+        }
+      },
+      "8/8/8/5p1r/7k/5K2/8/6R1 b - - 23 61": {
+        "result": "loss",
+        "after": {
+          "h5h7": "win",
+          "h5h8": "win",
+          "h5h6": "win",
+          "f5f4": "win",
+          "h5g5": "win",
+          "h4h3": "win"
+        }
+      },
+      "8/7r/8/5p2/7k/5K2/8/6R1 w - - 24 62": {
+        "result": "win",
+        "after": {
+          "g1h1": "loss",
+          "g1a1": "draw",
+          "g1b1": "draw",
+          "g1c1": "draw",
+          "g1d1": "draw",
+          "g1e1": "draw",
+          "g1f1": "draw",
+          "g1g2": "draw",
+          "g1g3": "draw",
+          "g1g6": "draw",
+          "g1g8": "draw",
+          "f3e2": "draw",
+          "f3f2": "draw",
+          "f3e3": "draw",
+          "f3f4": "draw",
+          "f3g2": "win",
+          "g1g7": "win",
+          "g1g5": "win",
+          "g1g4": "win"
+        }
+      },
+      "8/7r/8/5p2/7k/5K2/8/7R b - - 25 62": {
+        "result": "loss",
+        "after": {
+          "h4g5": "win"
+        }
+      },
+      "8/7r/8/5pk1/8/5K2/8/7R w - - 26 63": {
+        "result": "win",
+        "after": {
+          "h1h7": "loss",
+          "h1a1": "draw",
+          "h1b1": "draw",
+          "h1c1": "draw",
+          "h1d1": "draw",
+          "h1e1": "draw",
+          "h1f1": "draw",
+          "h1g1": "draw",
+          "f3g2": "win",
+          "h1h2": "win",
+          "f3e2": "win",
+          "f3f2": "win",
+          "f3e3": "win",
+          "h1h4": "win",
+          "h1h5": "win",
+          "h1h6": "win",
+          "f3g3": "win",
+          "h1h3": "win"
+        }
+      }
+    }
+  }
+}

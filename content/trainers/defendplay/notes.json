@@ -1,0 +1,44 @@
+{
+  "03jgY": {
+    "title": "Block and attack",
+    "question": "Which of your pieces protects c1?",
+    "answer": "The queen on d2",
+    "trap": "The rook on g1",
+    "feedback": "Your king on e1 is in the way of the g1 rook. The queen has a clear diagonal to c1.",
+    "lesson": "Before moving a checked king, look for a protected blocking square. A piece there might also attack the checker.",
+    "why": [
+      "Bring your rook from c7 to c1. It blocks the check and attacks the queen on a1. Blocking with the queen on d1 would miss this chance to win material.",
+      "Black takes your rook with check. The queen has landed on the square your queen was guarding.",
+      "Recapture on c1. You have traded a rook for a queen. Moving the king to e2 instead would let Black keep the queen."
+    ],
+    "goal": "The queen on d2"
+  },
+  "03mei": {
+    "title": "Step toward the invaders",
+    "question": "Which two pieces could your king attack from e2?",
+    "answer": "The knight on d1 and bishop on f2",
+    "trap": "The knight on d1 and rook on e8",
+    "feedback": "The king attacks adjacent squares. Your pawn on e3 blocks the black rook’s line to e2.",
+    "lesson": "A central king can be useful when the queens are gone. First check whether the enemy can drive it back.",
+    "why": [
+      "Move to e2 to attack both invading pieces. Playing the bishop to f3 immediately would miss this double attack.",
+      "Black develops the c8 bishop with check to drive your king away. Stockfish prefers Re6 at depth 14, but the puzzle line tests how to meet the check.",
+      "Block with the bishop on f3. Your king guards it and still attacks both invaders. Retreating to f1 would give up that pressure."
+    ],
+    "goal": "The knight on d1 and bishop on f2"
+  },
+  "01OYe": {
+    "title": "Cut the queen’s support",
+    "question": "If a white rook reaches h7, which square could interrupt the queen’s support from d7?",
+    "answer": "f7",
+    "trap": "f6",
+    "feedback": "Trace d7, e7, f7, g7 and h7. A defender on f7 would stop the queen before she reaches your king.",
+    "lesson": "A block can do two jobs. Stop the check and separate the attackers so that a second check can be captured safely.",
+    "why": [
+      "Block with the knight on f7. Your king protects it, and the knight cuts the queen off from h7. Simply stepping to f8 leaves White a winning position.",
+      "White checks along the seventh rank with the rook. The knight on f7 is still between the queen and the rook.",
+      "Take the rook with your king. The queen cannot protect it through the knight. Moving to g8 instead allows the queen to capture on f7 with mate."
+    ],
+    "goal": "f7"
+  }
+}

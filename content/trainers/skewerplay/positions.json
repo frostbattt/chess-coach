@@ -1,0 +1,134 @@
+[
+  {
+    "id": "0k3Au",
+    "rating": "1514",
+    "themes": "crushing endgame long rookEndgame skewer",
+    "url": "https://lichess.org/game/Atf3Av9w/black#96",
+    "setup": {
+      "before": "8/8/7r/2pk4/8/4K3/R7/8 b - - 4 48",
+      "after": "8/8/7r/3k4/2p5/4K3/R7/8 w - - 0 49",
+      "san": "c4",
+      "lan": "c5c4"
+    },
+    "moves": [
+      {
+        "before": "8/8/7r/3k4/2p5/4K3/R7/8 w - - 0 49",
+        "after": "8/8/7r/R2k4/2p5/4K3/8/8 b - - 1 49",
+        "san": "Ra5+",
+        "lan": "a2a5"
+      },
+      {
+        "before": "8/8/7r/R2k4/2p5/4K3/8/8 b - - 1 49",
+        "after": "8/8/2k4r/R7/2p5/4K3/8/8 w - - 2 50",
+        "san": "Kc6",
+        "lan": "d5c6"
+      },
+      {
+        "before": "8/8/2k4r/R7/2p5/4K3/8/8 w - - 2 50",
+        "after": "8/8/R1k4r/8/2p5/4K3/8/8 b - - 3 50",
+        "san": "Ra6+",
+        "lan": "a5a6"
+      },
+      {
+        "before": "8/8/R1k4r/8/2p5/4K3/8/8 b - - 3 50",
+        "after": "8/8/R6r/2k5/2p5/4K3/8/8 w - - 4 51",
+        "san": "Kc5",
+        "lan": "c6c5"
+      },
+      {
+        "before": "8/8/R6r/2k5/2p5/4K3/8/8 w - - 4 51",
+        "after": "8/8/7R/2k5/2p5/4K3/8/8 b - - 0 51",
+        "san": "Rxh6",
+        "lan": "a6h6"
+      }
+    ]
+  },
+  {
+    "id": "12Ory",
+    "rating": "1540",
+    "themes": "crushing endgame exposedKing long master rookEndgame skewer",
+    "url": "https://lichess.org/game/6zRkMlAo#111",
+    "setup": {
+      "before": "8/8/8/8/1k2P3/8/1K2r3/R7 w - - 5 56",
+      "after": "8/8/8/8/1k2P3/8/4r3/RK6 b - - 6 56",
+      "san": "Kb1",
+      "lan": "b2b1"
+    },
+    "moves": [
+      {
+        "before": "8/8/8/8/1k2P3/8/4r3/RK6 b - - 6 56",
+        "after": "8/8/8/8/4P3/1k6/4r3/RK6 w - - 7 57",
+        "san": "Kb3",
+        "lan": "b4b3"
+      },
+      {
+        "before": "8/8/8/8/4P3/1k6/4r3/RK6 w - - 7 57",
+        "after": "8/8/8/8/4P3/1k6/4r3/R1K5 b - - 8 57",
+        "san": "Kc1",
+        "lan": "b1c1"
+      },
+      {
+        "before": "8/8/8/8/4P3/1k6/4r3/R1K5 b - - 8 57",
+        "after": "8/8/8/8/4P3/1k6/8/R1K1r3 w - - 9 58",
+        "san": "Re1+",
+        "lan": "e2e1"
+      },
+      {
+        "before": "8/8/8/8/4P3/1k6/8/R1K1r3 w - - 9 58",
+        "after": "8/8/8/8/4P3/1k6/3K4/R3r3 b - - 10 58",
+        "san": "Kd2",
+        "lan": "c1d2"
+      },
+      {
+        "before": "8/8/8/8/4P3/1k6/3K4/R3r3 b - - 10 58",
+        "after": "8/8/8/8/4P3/1k6/3K4/r7 w - - 0 59",
+        "san": "Rxa1",
+        "lan": "e1a1"
+      }
+    ]
+  },
+  {
+    "id": "0qUPV",
+    "rating": "1932",
+    "themes": "crushing endgame long quietMove rookEndgame skewer",
+    "url": "https://lichess.org/game/FeWZOQh5/black#120",
+    "setup": {
+      "before": "6R1/8/8/5pkr/8/5K2/8/8 b - - 21 60",
+      "after": "6R1/8/8/5p1r/7k/5K2/8/8 w - - 22 61",
+      "san": "Kh4",
+      "lan": "g5h4"
+    },
+    "moves": [
+      {
+        "before": "6R1/8/8/5p1r/7k/5K2/8/8 w - - 22 61",
+        "after": "8/8/8/5p1r/7k/5K2/8/6R1 b - - 23 61",
+        "san": "Rg1",
+        "lan": "g8g1"
+      },
+      {
+        "before": "8/8/8/5p1r/7k/5K2/8/6R1 b - - 23 61",
+        "after": "8/7r/8/5p2/7k/5K2/8/6R1 w - - 24 62",
+        "san": "Rh7",
+        "lan": "h5h7"
+      },
+      {
+        "before": "8/7r/8/5p2/7k/5K2/8/6R1 w - - 24 62",
+        "after": "8/7r/8/5p2/7k/5K2/8/7R b - - 25 62",
+        "san": "Rh1+",
+        "lan": "g1h1"
+      },
+      {
+        "before": "8/7r/8/5p2/7k/5K2/8/7R b - - 25 62",
+        "after": "8/7r/8/5pk1/8/5K2/8/7R w - - 26 63",
+        "san": "Kg5",
+        "lan": "h4g5"
+      },
+      {
+        "before": "8/7r/8/5pk1/8/5K2/8/7R w - - 26 63",
+        "after": "8/7R/8/5pk1/8/5K2/8/8 b - - 0 63",
+        "san": "Rxh7",
+        "lan": "h1h7"
+      }
+    ]
+  }
+]

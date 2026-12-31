@@ -83,6 +83,9 @@
     "content/trainers/core/phase-notes.json": "de7501b840a7e97458ccd9d3b675b502d387fc61e279194d7c9c630d9eca3138",
     "content/trainers/core/phase-paths.json": "de44b083f8abc976856c11f99bdcdc05c99a3998312b32f21a357f4a2593efbf",
     "content/trainers/core/phase-positions.json": "12b74d35243f65b121beb2426fba80a38cb7f30e7ab2f64546c6bb8b9ff986b5",
+    "content/trainers/defendplay/notes.json": "9d20da3cc6611f29337788d7636483e3d2d2b8b035905f1a6bf777202a591ba0",
+    "content/trainers/defendplay/paths.json": "b7e970f9d2ac4c471a2f9b5e159c71b87b79fc1dd81f3119340b41927f702f45",
+    "content/trainers/defendplay/positions.json": "c2020c9fb657dba1c4a7c599bccd65ff20d0d0cdf357f9adbbb0bd07578810c0",
     "content/trainers/escape/notes.json": "6b4f4000655150ce39e68c82d42b244419a664a068d894115affba2fdbb33c08",
     "content/trainers/escape/paths.json": "04c9e52225ae1c6a1f67e0cd60f2f44fc097938e929ff9018c0196a421dec377",
     "content/trainers/escape/positions.json": "5cbced12f55a784bd4849398d6b57885b5e461ff3e3cb7bb0568ecc416fadcce",
@@ -92,7 +95,7 @@
     "content/trainers/foursteps/notes.json": "8cd62beadc5e7cd96e19d199889693d372966e624ff084a64465ec4c692642db",
     "content/trainers/foursteps/paths.json": "af57bc208cd80fa251fa91d258d6155029d532a315dd0426e7623664a54aad0f",
     "content/trainers/foursteps/positions.json": "f460db26de7b3754fe88a84d8379c1788ee4f3a43bfbd81f24f96484b0e553e3",
-    "content/trainers/index.json": "32411b2382af4e0703d01677c777c1ec41430781a794c68b529f23a2acc3bb80",
+    "content/trainers/index.json": "529f35fab873e4f3267d994d79d1fab11f89ae66ec02d5c713614f4e31050da1",
     "content/trainers/liquidation/notes.json": "921dba3aedbcf9f157d3b990972b1ffd992f5c8db1ccd5ef61bff8e03c5edbe2",
     "content/trainers/liquidation/paths.json": "5b9bb6e73272a3263b71a3376b67d70dce04161fd9c6171d3329103ceb03f2cc",
     "content/trainers/liquidation/positions.json": "90f05378eabae15910b26417d28fb42c6ae8ffc290de99b60f69dd136a952c71",
@@ -129,6 +132,9 @@
     "content/trainers/rookstudy/notes.json": "4ac8476a4e3bff6d92239dba062bcebdd0d04bb3a6424f0cfc060bfb0bc12fa7",
     "content/trainers/rookstudy/paths.json": "d07f5139505ad1e32c8a618949e29d727ef1b3db8c3dc0d3d7066644cc9f60b9",
     "content/trainers/rookstudy/positions.json": "b9d48785c57823cc4606c607105244a97be8d7f092bcf54b06f179b5bd718d02",
+    "content/trainers/skewerplay/notes.json": "693cb66b606dfab75a287f201186d71134b9d7360770e02268343d3bffb9ea88",
+    "content/trainers/skewerplay/paths.json": "161c4c19282522fab558b87d30ae3c14a846698cababc17f4aa33a920b49cca1",
+    "content/trainers/skewerplay/positions.json": "d13fda9ae302c854b124b13aec00f9eb62e141fe94107940438d77e75d327873",
     "content/trainers/strategy/strategy-end.json": "c923cb070da750f991d6c1917eca593b12257d9d0ed076fb3942484251405dee",
     "content/trainers/strategy/strategy-middle.json": "6cefbebf511cbb1081345b9f0223071fc1094f1e59a6f582561885058486558f",
     "content/trainers/strategy/strategy-paths.json": "8c521b883a40e8bbe956c2f4dcfb7dc376cb3b88163b9fcc6b68dc8149a7d4f7",
@@ -149,6 +155,7 @@
     "data/evaluations/branches-evals.json": "c4963abea65bad26685522219789122ed414aa8de16c1b15c5e3e057845e4712",
     "data/evaluations/decision-scores.json": "bdcef503af4912c59d2618c16461bf9ccbf215ad0308993cc311c2449baf6019",
     "data/evaluations/deepplay-evals.json": "1c89fff85b7ec61fa9e1ae414f9640918c58baa5bdf578a7c384966593123875",
+    "data/evaluations/defendplay-evals.json": "256e36628cb1b5802fa2358f7004b494dc4a3916fd855605c730f2d7fd1ea0b8",
     "data/evaluations/engine.json": "9815b40f14f404bd9759fc3eb54afeb92693433ab28e3a6a1bde6c816d241361",
     "data/evaluations/escape-evals.json": "a099b3396d49bfdef6b3d450bfbe4570e038bb674f2d44efae855aac52336a67",
     "data/evaluations/expanded-evals.json": "bc73d841f6b95c355635ec006593f837e51d61366b389b52b7d89ccbec68a396",
@@ -178,6 +185,7 @@
     "data/evaluations/restrict-evals.json": "cb0a32f67a0854b820a48cf00723361df600e9bd9606132c48abd290ba4836f7",
     "data/evaluations/rookrace-evals.json": "a2f991a7dee53047fc8ba580075c3c483c7cdfde39cd31f63ec258bec27a4ef1",
     "data/evaluations/rookstudy-evals.json": "09a755701746df08b6df8f2b7e246a355ea6a8e17178238f32ae5bb14d14f074",
+    "data/evaluations/skewerplay-evals.json": "27bddccd05c10d8175caeb9e70ad71636440cbdbe3839dc35788afff2c8c45e7",
     "data/evaluations/strategy-evals.json": "9c669dfba1c316c2072bf0e007bfdac2306b1e718bc911567f5642ec1b8cdc75",
     "data/evaluations/targets-evals.json": "98eecabbf284120638b2cce4e706d9620c8e6e261407e3fa1c7c0d630b01f739",
     "data/evaluations/tarrasch-evals.json": "57262a426611b3b101629409ef11742d49bab6d3d374f1401d79d4cb25c8fd73",
@@ -195,7 +203,8 @@
     "data/sources/raw.csv": "e13e9517258c612aa2df363e8cace1e280a86480a66da57378aa5661d498d953",
     "data/sources/space.csv": "1456d4b82f8d8baa858e301e5f0e93a4fe893209202e1b94acd688bdf38a5e99",
     "data/sources/study.csv": "edcaa9032fa58deec9b0c92898d1c2b7c569cad810fc306623ec9bf2be5d985e",
-    "data/sources/technique.csv": "399ca2e9910f70fb6f229d078928bb4105c5e9bf188114c210afe37c5e568449"
+    "data/sources/technique.csv": "399ca2e9910f70fb6f229d078928bb4105c5e9bf188114c210afe37c5e568449",
+    "data/sources/techniqueplay.csv": "318bad32db36a5aaab34a21263a0117ec5a1ef5357b423a5a7c27ad7cbe9b853"
   },
   "packs": [
     {
@@ -878,6 +887,52 @@
         "findings": "C:360 and C:351 match packet names, ECO and PGNs. chess.js verified all 31 plies, note keys, resulting positions and candidate legality. Qe2 doubles pressure on e4 while keeping the g4-f3-e2 pin. Qh5 threatens mate and Nd6 defends f7 with tempo. The 45 cp preference for Qxe5+ is explicit and Bb3 preserves bishop pressure. Qe7 drops c7, enabling the fork. The guarded exits c7 and b6 and the conditional bishop attack give advanced beginners practical reasons to count escape squares."
       },
       "digest": "65aa6b2840078973d8a429e06e95f69a26bc106cd174a2da0f26f3d4e4fc6e7c"
+    },
+    {
+      "kind": "puzzles",
+      "key": "skewerplay",
+      "ids": [
+        "0k3Au",
+        "12Ory",
+        "0qUPV"
+      ],
+      "author": "Coach editor",
+      "level": "Improver",
+      "objective": "Line up the enemy king and rook. Learn when to check immediately and when to improve your position first.",
+      "review": {
+        "digest": "b51fcc04550a320c37e18611a0d63bd909cb620df7ca58ad8041374055c70355",
+        "reviewer": "Independent skewer reviewer",
+        "reasoning": true,
+        "practicalValue": true,
+        "levelFit": true,
+        "alternatives": true,
+        "sources": true,
+        "findings": "All three packet sources match. Replayed all 18 plies with chess.js and checked legal move coverage in all 15 supplied tablebase positions. All nine learner moves uniquely win. In 0k3Au Kc6 and the engine preference Ke6 both lose to the sixth-rank skewer. In 12Ory taking e4 draws, while Kb3 prepares Re1+ with only Kd2. In 0qUPV Rg2 draws and Rh1+ forces Kg5 in the given line. Short sequences build from checks to quiet preparation, with a challenging final exercise for improvers."
+      },
+      "digest": "b51fcc04550a320c37e18611a0d63bd909cb620df7ca58ad8041374055c70355"
+    },
+    {
+      "kind": "puzzles",
+      "key": "defendplay",
+      "ids": [
+        "03jgY",
+        "03mei",
+        "01OYe"
+      ],
+      "author": "Coach editor",
+      "level": "Improver",
+      "objective": "When your king is under pressure, look for a defensive move that attacks, protects a second piece or cuts an enemy line.",
+      "review": {
+        "digest": "71c2b79e81e387821d5b9061036ab5620bcd9b00396f671462e281a26f9fc8fc",
+        "reviewer": "Independent chess reviewer (defendreview)",
+        "reasoning": true,
+        "practicalValue": true,
+        "levelFit": true,
+        "alternatives": true,
+        "sources": true,
+        "findings": "All three Lichess records match packet metadata and setup. chess.js reproduced all 12 plies and FENs. In 03jgY Qd2 guards c1 so Rc1 attacks the queen with a protected block. In 03mei Ke2 forks d1 and f2 behind e3. The 39 cp preference for Re6 at depth 14 is disclosed and Bg4+ tests Bf3 while retaining the fork. In 01OYe Nf7 interrupts support for Rh7+, allowing Kxh7. Verified Kg8 Qxf7# and Kf8 at -762 cp. Two learner moves per line make these defensive patterns practical for improvers."
+      },
+      "digest": "71c2b79e81e387821d5b9061036ab5620bcd9b00396f671462e281a26f9fc8fc"
     }
   ]
 }

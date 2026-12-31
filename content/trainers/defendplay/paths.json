@@ -1,0 +1,14 @@
+{
+  "middlegame": [
+    {
+      "name": "Defend with a purpose",
+      "goal": "When your king is under pressure, look for a defensive move that attacks, protects a second piece or cuts an enemy line.",
+      "ids": [
+        "03jgY",
+        "03mei",
+        "01OYe"
+      ]
+    }
+  ],
+  "endgame": []
+}
