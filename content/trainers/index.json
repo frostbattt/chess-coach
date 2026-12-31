@@ -56,5 +56,26 @@
       "escape/notes"
     ],
     "paths": "escape/paths"
+  },
+  {
+    "positions": "lure/positions",
+    "notes": [
+      "lure/notes"
+    ],
+    "paths": "lure/paths"
+  },
+  {
+    "positions": "pursuit/positions",
+    "notes": [
+      "pursuit/notes"
+    ],
+    "paths": "pursuit/paths"
+  },
+  {
+    "positions": "nets/positions",
+    "notes": [
+      "nets/notes"
+    ],
+    "paths": "nets/paths"
   }
 ]

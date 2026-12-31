@@ -1,0 +1,56 @@
+{
+  "09Ouj": {
+    "title": "A distant guard",
+    "question": "Which piece can protect a queen that lands on g7?",
+    "answer": "The bishop on b2",
+    "trap": "The rook on c2",
+    "feedback": "Look from b2 through c3, d4, e5 and f6. Start with a rook check to force the king onto the h-file.",
+    "lesson": "A long diagonal matters even when its bishop never moves. Identify which checking piece can safely stand next to the king.",
+    "why": [
+      "The rook runs to c8, checking across the back rank. The king has only h7.",
+      "Black steps to h7. A rook check on h8 can now pull the king back to the last rank.",
+      "The rook checks beside the king. It gives itself up to put the king on the queen’s next checking line.",
+      "Black must take. The rook has drawn the king to h8.",
+      "White’s queen checks across the eighth rank. The black pawn on g7 blocks the b2 bishop for now.",
+      "The king goes to h7. Its own pawn on g7 is now a target beside it.",
+      "White takes that pawn with check. The bishop protects the queen, which controls the king’s remaining exits."
+    ],
+    "goal": "The bishop on b2"
+  },
+  "0GiLf": {
+    "title": "Two rooks in line",
+    "question": "Which file already has two white attackers lined up?",
+    "answer": "The h-file",
+    "trap": "The g-file",
+    "feedback": "The rooks on h2 and h3 can support each other. First force the king onto their file with the queen.",
+    "lesson": "Name the rear rook before moving the front one. When both can reach the same checking square, choose the one that leaves the escape rank covered.",
+    "why": [
+      "White gives up the queen on h8 to lure the king onto the rook file. The king on g8 blocks its own rook’s path to h8.",
+      "Black must take the queen. The h7 pawn now stands between the king and both white rooks.",
+      "The front rook captures h7 with check. The rook on h2 protects it from the king.",
+      "Black retreats to g8. The rook on h7 still has support all the way up the file.",
+      "The front rook checks on h8. Its partner guards it, so the king has to leave the last rank.",
+      "Black steps to g7. White must keep the eighth rank covered.",
+      "The rook from the second rank checks on h7. The rook on h8 protects it and seals the eighth rank, while the white pawn on g5 covers f6."
+    ],
+    "goal": "The h-file"
+  },
+  "062e9": {
+    "title": "The disappearing pawn",
+    "question": "What unusual capture might reopen a diagonal blocked by a two-square pawn push?",
+    "answer": "En passant on the very next turn",
+    "trap": "Wait a turn before capturing en passant",
+    "feedback": "A pawn on f5 can capture a pawn that just advanced from g7 to g5 as if it had stopped on g6. Look for a check that forces the push.",
+    "lesson": "En passant removes a pawn from a different square than the one the capturing pawn lands on. Here it removes the blocker on g5 while the white pawn lands off the checking diagonal.",
+    "why": [
+      "The pawn checks from f5 with support from g4. The king must go to h6.",
+      "The king steps onto the diagonal from e3 to h6. White can exploit it with the bishop.",
+      "The bishop checks along f4 and g5. Black must block the diagonal with a pawn.",
+      "The pawn advances two squares from g7 to g5. This creates a one-turn opportunity for en passant.",
+      "White captures en passant on g6, removing the pawn on g5. The bishop on e3 gives check again along the cleared diagonal.",
+      "Black takes the pawn on g6. The king has returned to the starting square, but the bishop now guards f4 and g5.",
+      "The h-pawn checks, guarded by g4. The rook on e7 covers f7 and g7, and the black pawns on f6 and h7 obstruct their own king."
+    ],
+    "goal": "En passant on the very next turn"
+  }
+}

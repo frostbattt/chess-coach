@@ -1,0 +1,50 @@
+{
+  "00NHK": {
+    "title": "Invite the king",
+    "question": "Which square would let the queen join the attack with check from h5?",
+    "answer": "Draw the king to h8",
+    "trap": "Keep the king on g8",
+    "feedback": "The h-file is clear. A rook can bring the king onto that file, and the queen can then follow.",
+    "lesson": "A sacrifice buys time when each new piece joins with check. Check the pawn on g6 before choosing the final square.",
+    "why": [
+      "The rook checks from h8 and forces the king onto the h-file. Giving up the rook makes the next queen move a check.",
+      "The king must take the rook. The queen has a clear diagonal from d1 to h5.",
+      "The queen swings over with check. The g6 pawn controls h7, leaving just one escape.",
+      "Black returns to g8. Now the queen can approach the king without being taken.",
+      "The queen checks along the diagonal and seals the h-file. The g6 pawn guards h7 and the black rook occupies f8."
+    ],
+    "goal": "Draw the king to h8"
+  },
+  "007en": {
+    "title": "Clear the second rank",
+    "question": "Which white pawn blocks a queen move from c2 to a2?",
+    "answer": "The b2 pawn",
+    "trap": "The a3 pawn",
+    "feedback": "The b2 pawn blocks the route but can be forced off it. Start by driving the king into the corner.",
+    "lesson": "After Ka1, taking on b2 directly would lose the queen. Sacrifice the rook to draw the pawn off the second rank instead.",
+    "why": [
+      "The queen checks from c2, protected by b3. White has to move into the corner.",
+      "The king reaches a1. The b2 pawn still prevents the queen from sliding across to a2.",
+      "The rook takes on a3 with check. White cannot leave the a-file, so the pawn on b2 must take.",
+      "The pawn captures the rook and clears b2. That opens the second rank for the queen.",
+      "The queen slides to a2. The b3 pawn protects it and the queen covers both b1 and b2."
+    ],
+    "goal": "The b2 pawn"
+  },
+  "01B5q": {
+    "title": "Unmask the bishop",
+    "question": "Which move after a queen sacrifice can give two checks at once?",
+    "answer": "Move the knight off d4 to f5",
+    "trap": "Move the knight off d4 to b5",
+    "feedback": "Trace the b2 bishop’s diagonal through d4 to g7. Both knight moves uncover it, but only f5 attacks g7 too.",
+    "lesson": "For a double check the king must move. Count the escape squares before giving up the queen, and look down the g-file for a pin.",
+    "why": [
+      "The queen checks on g7, a square the bishop will reach once the knight moves. The king is forced to capture.",
+      "Black takes the queen. The king now sits on the bishop’s diagonal behind the white knight.",
+      "The knight checks from f5 and uncovers a second check from b2. Black cannot answer both by taking the knight.",
+      "The king returns to g8. The rook on g2 now pins the g6 pawn, so it cannot take the knight on f5 without exposing the king.",
+      "The knight checks from h6 and guards f7. The bishop covers h8 and g7, while Black’s rook on f8 and pawns on f7 and h7 box in the king."
+    ],
+    "goal": "Move the knight off d4 to f5"
+  }
+}

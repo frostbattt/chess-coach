@@ -1,5 +1,5 @@
 const fs=require('fs'),{fork}=require('child_process'),{hash,run,read,write}=require('./tasks.cjs')
-const suites=['qa','daily-qa','phase-qa','roadmap-qa','mixed-qa','review-qa','italian-qa','observation-qa','players-qa','decisions-qa']
+const suites=['qa','daily-qa','phase-qa','mate-qa','roadmap-qa','mixed-qa','review-qa','italian-qa','observation-qa','players-qa','decisions-qa']
 const cache='artifacts/cache/browser.json',prev=read(cache)
 const roots=['src','content','public','data/evaluations','scripts','tests','index.html','package.json','package-lock.json','analysis.cjs','serve.cjs','tsconfig.json']
 const files={}
@@ -16,7 +16,7 @@ function affected(f){
  }
  if(/^tests\/.*qa\.cjs$/.test(f))return suites.filter(x=>f==='tests/'+x+'.cjs')
  if(/^content\/openings\/|^src\/(Italian|italian|Roadmap|roadmap)/.test(f))return ['daily-qa','italian-qa','mixed-qa','roadmap-qa','players-qa']
- if(/^content\/trainers\/|^src\/(PhaseTrainer|phaseData|phases|spar)/.test(f))return ['daily-qa','phase-qa','players-qa','decisions-qa']
+ if(/^content\/trainers\/|^src\/(PhaseTrainer|phaseData|phases|spar)/.test(f))return ['daily-qa','phase-qa','mate-qa','players-qa','decisions-qa']
  if(/^content\/decisions\/|^src\/BestMove/.test(f))return ['decisions-qa','players-qa']
  if(/^src\/(Observation|observation)/.test(f))return ['observation-qa','players-qa']
  if(/^src\/(GameReview|review)|^analysis.cjs|^tests\/fixtures/.test(f))return ['review-qa']

@@ -34,3 +34,9 @@
 .decision .filters{justify-content:center;gap:6px}
 .decision .filters button{padding:9px 12px}
 .decision .filters button[aria-pressed=true]{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--primary)}
+.phase .mate-picker .stages{grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));margin-bottom:28px}
+.phase .mate-picker .stages button{padding:16px}
+.phase .mate-picker .stages button[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--primary)}
+.phase .mate-nav{margin-top:12px;justify-content:space-between;gap:8px}
+.phase .mate-nav button{padding:10px;font-size:14px;gap:4px}
+@media(max-width:480px){.phase .mate-picker .stages{grid-template-columns:repeat(2,1fr)}.phase .mate-picker .stages button{flex-direction:column;padding:10px}.phase .mate-picker .stages button small{margin:0}.phase .mate-nav button{padding:8px;font-size:13px}}

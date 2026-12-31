@@ -1,0 +1,14 @@
+{
+  "middlegame": [
+    {
+      "name": "Forced sacrifices",
+      "goal": "Calculate three moves ahead. Choose the king’s destination before deciding what to sacrifice.",
+      "ids": [
+        "00NHK",
+        "007en",
+        "01B5q"
+      ]
+    }
+  ],
+  "endgame": []
+}

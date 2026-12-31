@@ -22,5 +22,8 @@
   "philidor": "philidor/philidor",
   "petrov": "petrov/petrov",
   "accelerated": "accelerated/accelerated",
-  "tarrasch": "tarrasch/tarrasch"
+  "tarrasch": "tarrasch/tarrasch",
+  "knights": "knights/knights",
+  "philidorext": "philidorext/philidorext",
+  "petrovext": "petrovext/petrovext"
 }

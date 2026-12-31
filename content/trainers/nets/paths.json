@@ -1,0 +1,14 @@
+{
+  "middlegame": [
+    {
+      "name": "Trap the queen",
+      "goal": "Track the queen’s escape squares before chasing it. Look for a move that attacks and changes another line.",
+      "ids": [
+        "00BM8",
+        "02nYL",
+        "05nh4"
+      ]
+    }
+  ],
+  "endgame": []
+}

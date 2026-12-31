@@ -1,0 +1,134 @@
+[
+  {
+    "id": "00NHK",
+    "rating": "1675",
+    "themes": "attraction fork long mate mateIn3 middlegame sacrifice",
+    "url": "https://lichess.org/game/YWzSZGeb/black#34",
+    "setup": {
+      "before": "r1b2rk1/1p2b1p1/pqn1p1P1/3pP3/1P1P4/P1N1P3/6P1/R2QK2R b KQ - 0 17",
+      "after": "r1b2rk1/1p2b1p1/pq2p1P1/3pn3/1P1P4/P1N1P3/6P1/R2QK2R w KQ - 0 18",
+      "san": "Nxe5",
+      "lan": "c6e5"
+    },
+    "moves": [
+      {
+        "before": "r1b2rk1/1p2b1p1/pq2p1P1/3pn3/1P1P4/P1N1P3/6P1/R2QK2R w KQ - 0 18",
+        "after": "r1b2rkR/1p2b1p1/pq2p1P1/3pn3/1P1P4/P1N1P3/6P1/R2QK3 b Q - 1 18",
+        "san": "Rh8+",
+        "lan": "h1h8"
+      },
+      {
+        "before": "r1b2rkR/1p2b1p1/pq2p1P1/3pn3/1P1P4/P1N1P3/6P1/R2QK3 b Q - 1 18",
+        "after": "r1b2r1k/1p2b1p1/pq2p1P1/3pn3/1P1P4/P1N1P3/6P1/R2QK3 w Q - 0 19",
+        "san": "Kxh8",
+        "lan": "g8h8"
+      },
+      {
+        "before": "r1b2r1k/1p2b1p1/pq2p1P1/3pn3/1P1P4/P1N1P3/6P1/R2QK3 w Q - 0 19",
+        "after": "r1b2r1k/1p2b1p1/pq2p1P1/3pn2Q/1P1P4/P1N1P3/6P1/R3K3 b Q - 1 19",
+        "san": "Qh5+",
+        "lan": "d1h5"
+      },
+      {
+        "before": "r1b2r1k/1p2b1p1/pq2p1P1/3pn2Q/1P1P4/P1N1P3/6P1/R3K3 b Q - 1 19",
+        "after": "r1b2rk1/1p2b1p1/pq2p1P1/3pn2Q/1P1P4/P1N1P3/6P1/R3K3 w Q - 2 20",
+        "san": "Kg8",
+        "lan": "h8g8"
+      },
+      {
+        "before": "r1b2rk1/1p2b1p1/pq2p1P1/3pn2Q/1P1P4/P1N1P3/6P1/R3K3 w Q - 2 20",
+        "after": "r1b2rk1/1p2b1pQ/pq2p1P1/3pn3/1P1P4/P1N1P3/6P1/R3K3 b Q - 3 20",
+        "san": "Qh7#",
+        "lan": "h5h7"
+      }
+    ]
+  },
+  {
+    "id": "007en",
+    "rating": "1862",
+    "themes": "long mate mateIn3 middlegame queensideAttack sacrifice",
+    "url": "https://lichess.org/game/jzE2yKAk#39",
+    "setup": {
+      "before": "rn3rk1/4pp1p/3p2pB/2q4P/3bP1b1/Pp2Q3/1P2B3/1K1R2NR w - - 0 20",
+      "after": "rn3rk1/4pp1p/3p2pB/2q4P/3QP1b1/Pp6/1P2B3/1K1R2NR b - - 0 20",
+      "san": "Qxd4",
+      "lan": "e3d4"
+    },
+    "moves": [
+      {
+        "before": "rn3rk1/4pp1p/3p2pB/2q4P/3QP1b1/Pp6/1P2B3/1K1R2NR b - - 0 20",
+        "after": "rn3rk1/4pp1p/3p2pB/7P/3QP1b1/Pp6/1Pq1B3/1K1R2NR w - - 1 21",
+        "san": "Qc2+",
+        "lan": "c5c2"
+      },
+      {
+        "before": "rn3rk1/4pp1p/3p2pB/7P/3QP1b1/Pp6/1Pq1B3/1K1R2NR w - - 1 21",
+        "after": "rn3rk1/4pp1p/3p2pB/7P/3QP1b1/Pp6/1Pq1B3/K2R2NR b - - 2 21",
+        "san": "Ka1",
+        "lan": "b1a1"
+      },
+      {
+        "before": "rn3rk1/4pp1p/3p2pB/7P/3QP1b1/Pp6/1Pq1B3/K2R2NR b - - 2 21",
+        "after": "1n3rk1/4pp1p/3p2pB/7P/3QP1b1/rp6/1Pq1B3/K2R2NR w - - 0 22",
+        "san": "Rxa3+",
+        "lan": "a8a3"
+      },
+      {
+        "before": "1n3rk1/4pp1p/3p2pB/7P/3QP1b1/rp6/1Pq1B3/K2R2NR w - - 0 22",
+        "after": "1n3rk1/4pp1p/3p2pB/7P/3QP1b1/Pp6/2q1B3/K2R2NR b - - 0 22",
+        "san": "bxa3",
+        "lan": "b2a3"
+      },
+      {
+        "before": "1n3rk1/4pp1p/3p2pB/7P/3QP1b1/Pp6/2q1B3/K2R2NR b - - 0 22",
+        "after": "1n3rk1/4pp1p/3p2pB/7P/3QP1b1/Pp6/q3B3/K2R2NR w - - 1 23",
+        "san": "Qa2#",
+        "lan": "c2a2"
+      }
+    ]
+  },
+  {
+    "id": "01B5q",
+    "rating": "2171",
+    "themes": "attraction discoveredCheck doubleCheck long mate mateIn3 middlegame pin sacrifice",
+    "url": "https://lichess.org/game/seEUcuvw/black#72",
+    "setup": {
+      "before": "r4rk1/1pp1np1p/p4Qp1/3P3P/P2Nq3/8/1B4R1/5B1K b - - 0 36",
+      "after": "r4rk1/1pp2p1p/p4Qp1/3n3P/P2Nq3/8/1B4R1/5B1K w - - 0 37",
+      "san": "Nxd5",
+      "lan": "e7d5"
+    },
+    "moves": [
+      {
+        "before": "r4rk1/1pp2p1p/p4Qp1/3n3P/P2Nq3/8/1B4R1/5B1K w - - 0 37",
+        "after": "r4rk1/1pp2pQp/p5p1/3n3P/P2Nq3/8/1B4R1/5B1K b - - 1 37",
+        "san": "Qg7+",
+        "lan": "f6g7"
+      },
+      {
+        "before": "r4rk1/1pp2pQp/p5p1/3n3P/P2Nq3/8/1B4R1/5B1K b - - 1 37",
+        "after": "r4r2/1pp2pkp/p5p1/3n3P/P2Nq3/8/1B4R1/5B1K w - - 0 38",
+        "san": "Kxg7",
+        "lan": "g8g7"
+      },
+      {
+        "before": "r4r2/1pp2pkp/p5p1/3n3P/P2Nq3/8/1B4R1/5B1K w - - 0 38",
+        "after": "r4r2/1pp2pkp/p5p1/3n1N1P/P3q3/8/1B4R1/5B1K b - - 1 38",
+        "san": "Nf5+",
+        "lan": "d4f5"
+      },
+      {
+        "before": "r4r2/1pp2pkp/p5p1/3n1N1P/P3q3/8/1B4R1/5B1K b - - 1 38",
+        "after": "r4rk1/1pp2p1p/p5p1/3n1N1P/P3q3/8/1B4R1/5B1K w - - 2 39",
+        "san": "Kg8",
+        "lan": "g7g8"
+      },
+      {
+        "before": "r4rk1/1pp2p1p/p5p1/3n1N1P/P3q3/8/1B4R1/5B1K w - - 2 39",
+        "after": "r4rk1/1pp2p1p/p5pN/3n3P/P3q3/8/1B4R1/5B1K b - - 3 39",
+        "san": "Nh6#",
+        "lan": "f5h6"
+      }
+    ]
+  }
+]

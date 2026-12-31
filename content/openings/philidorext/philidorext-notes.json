@@ -1,0 +1,13 @@
+{
+  "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1 e4": "White takes central space, controls d5 and opens the diagonal for the bishop on f1.",
+  "rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1 e5": "Black matches White in the center. The pawn controls d4 and clears a path for the bishop on f8.",
+  "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2 Nf3": "White develops a knight with a threat against the e5 pawn. The knight also helps control d4.",
+  "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2 d6": "Black protects e5 with a pawn. This leaves the c8 bishop a way out but blocks the f8 bishop’s long diagonal.",
+  "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3 d4": "White adds a second attack on e5. Black must decide whether to exchange pawns or keep the tension.",
+  "rnbqkbnr/ppp2ppp/3p4/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R b KQkq - 0 3 Nf6": "Black attacks e4 while developing the knight. Unlike exchanging on d4, this leaves both black central pawns in place.",
+  "rnbqkb1r/ppp2ppp/3p1n2/4p3/3PP3/5N2/PPP2PPP/RNBQKB1R w KQkq - 1 4 Nc3": "The knight answers the attack on e4 and controls d5. White keeps the option to exchange on e5.",
+  "rnbqkb1r/ppp2ppp/3p1n2/4p3/3PP3/2N2N2/PPP2PPP/R1BQKB1R b KQkq - 2 4 Nbd7": "The b8 knight joins the d6 pawn in defending e5. For now it blocks the bishop on c8.",
+  "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 3 Bc4": "White develops toward f7, a pawn defended only by the king. White can now castle kingside.",
+  "rnbqkbnr/ppp2ppp/3p4/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 1 3 Be7": "Black moves the bishop off f8. Only the knight on g8 still stands between the king and rook.",
+  "rnbqk1nr/ppp1bppp/3p4/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 2 4 c3": "White prepares d4 so a pawn can take back after ...exd4. The engine prefers d4 immediately, leaving c3 free for the knight."
+}

@@ -1,0 +1,9 @@
+[
+  {
+    "eco": "C43",
+    "name": "Petrov's Defense: Modern Attack, Bardeleben Variation",
+    "pgn": "1. e4 e5 2. Nf3 Nf6 3. d4 exd4 4. e5 Ne4 5. Qe2 Nc5 6. Nxd4 Nc6",
+    "title": "Petrov: Bardeleben",
+    "plan": "Chase the f6 knight with e5, then use the queen to drive it off e4 before taking back on d4."
+  }
+]

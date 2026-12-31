@@ -10,26 +10,32 @@ import {evaluations as engine} from './evaluations'
 import './phases.css'
 const table:Record<string,{result:string,after:Record<string,string>}>=exact
 const score=(n:number)=>Math.abs(n)>90000?(n>0?'Mate in ':'Opponent mates in ')+(100000-Math.abs(n)):(n>0?'+':'')+(n/100).toFixed(2)
-type Props={dailyNext?:React.ReactNode,dailyId?:string,phase:'middlegame'|'endgame',p:Progress,save:(fn:(old:Progress)=>Progress)=>void,exit:()=>void,paused:boolean}
+type Props={dailyNext?:React.ReactNode,dailyId?:string,matePractice?:boolean,phase?:'middlegame'|'endgame',p:Progress,save:(fn:(old:Progress)=>Progress)=>void,exit:()=>void,paused:boolean}
 const empty:Drill={ply:0,hints:0}
 const key=(id:string)=>'drill-'+id
 
-export default function PhaseTrainer({dailyNext,dailyId,phase,p,save,exit,paused}:Props){
- const path=paths[phase]
+const mates=[1,2,3,4].map(n=>({
+ name:'Mate in '+n,goal:'',
+ ids:positions.filter(x=>x.themes.split(' ').includes('mateIn'+n)).sort((a,b)=>Number(a.rating)-Number(b.rating)).map(x=>x.id)
+})).filter(s=>s.ids.length)
+
+export default function PhaseTrainer({dailyNext,dailyId,matePractice,phase='middlegame',p,save,exit,paused}:Props){
+ const path=matePractice?mates:paths[phase]
+ const [browse,setBrowse]=useState<string>()
  const list=path.flatMap(s=>s.ids.map(x=>positions.find(pos=>pos.id===x)!))
  const [selected,preview]=useState<number|null>(null)
  const primary=useRef<HTMLButtonElement>(null)
- const title=phase==='middlegame'?'Middlegame':'Endgame'
+ const title=matePractice?'Checkmate':phase==='middlegame'?'Middlegame':'Endgame'
  const [index,select]=useState(()=>dailyId?list.findIndex(x=>x.id===dailyId):-1),[feedback,report]=useState(''),[animation,animate]=useState('')
  const pos=list[Math.max(0,index)],{id,setup,moves}=pos
  const {goal,why,title:name}=notes[id]
  const drill=p.drills?.[id]??empty
  const {ply,hints,played}=drill
  const free=played!==undefined
- const lesson=lessons[id]
+ const lesson=matePractice?undefined:lessons[id]
  const planning=!!lesson&&!free&&!ply&&!drill.recall&&drill.plan!=='ready'
  function choose(choice:string){
-  const correct=choice===lesson.answer
+  const correct=choice===lesson?.answer
   if(!correct&&p.sound!==false)retrySound()
   update({...drill,plan:correct?'ready':'retry'})
  }
@@ -58,7 +64,7 @@ export default function PhaseTrainer({dailyNext,dailyId,phase,p,save,exit,paused
  const recommended=resume??list[pending]?.id??list.find(x=>!recalled(x.id))?.id??list[0].id
  const stageOf=(x:string)=>path.findIndex(s=>s.ids.includes(x))
  const active=stageOf(recommended)
- const stage=selected??active,section=path[stage]
+ const stage=index>=0?stageOf(id):selected??active,section=path[stage]
  const target=stage===active?recommended:section.ids.find(x=>!doneId(x)&&started(x))??section.ids.find(x=>!doneId(x))??section.ids.find(x=>!recalled(x))??section.ids[0]
  const complete=(x:string)=>p.drills?.[x]?.ply===list[number(x)].moves.length&&!p.drills[x].played
  const action=(x:string)=>complete(x)?'Replay from memory':p.drills?.[x]?.played?'Resume free play':started(x)?'Resume position':'Continue training'
@@ -67,7 +73,7 @@ export default function PhaseTrainer({dailyNext,dailyId,phase,p,save,exit,paused
   enter(number(x))
  }
  function enter(n:number){
-  preview(null)
+  if(matePractice){preview(stageOf(list[n]?.id??id));setBrowse(undefined)}else preview(null)
   if(p.sound!==false)prepareAudio()
   report('');animate('');select(n);window.scrollTo(0,0)
  }
@@ -88,12 +94,16 @@ export default function PhaseTrainer({dailyNext,dailyId,phase,p,save,exit,paused
   const rows=free?[]:engine[next.before]
   const cp=rows.find(x=>x.san===m.san)?.score
   const outcome=free?undefined:table[next.before]?.after[lan]
-  const alternative=!correct&&(outcome?outcome==='loss':cp!==undefined&&rows[0].score-cp<=30)
+  const mateDistance=matePractice&&cp!==undefined&&cp>90000?100000-cp:undefined
+  const slower=mateDistance!==undefined&&mateDistance>Math.ceil((moves.length-ply)/2)
+  const alternative=!correct&&(matePractice?mateDistance!==undefined&&!slower:outcome?outcome==='loss':cp!==undefined&&rows[0].score-cp<=30)
   if(correct){
    sound(lan);animate(computer?lan:'');report('')
   }else{
    if(!alternative&&p.sound!==false)retrySound()
-   if(outcome&&!alternative){
+   if(matePractice){
+    report(m.san+(slower?' forces mate in '+mateDistance+', but you can mate sooner.':alternative?' is also strong. Stockfish sees mate in '+mateDistance+'. Try another move to follow the puzzle line.':' · Try again. Can the king escape, block or capture?'))
+   }else if(outcome&&!alternative){
     const consequence=outcome==='draw'?'allows a draw':'gives your opponent a win'
     report(m.san+' '+consequence+' with best play. Look for a move that keeps the win.')
    }else report(m.san+(alternative?' is also strong. You can play it out against the computer or try the puzzle line.':' · Try again. '+(drill.recall?'':goal)))
@@ -121,6 +131,24 @@ export default function PhaseTrainer({dailyNext,dailyId,phase,p,save,exit,paused
   worker.postMessage(game.fen())
   return ()=>worker.terminate()
  },[index,opponent,paused,free,game,p.sound])
+ const current=matePractice&&index<0?browse??target:id
+ const ordinal=section.ids.indexOf(current)
+ const navigation=matePractice&&<div className="line mate-nav">
+  <button className="secondary" disabled={!ordinal} onClick={()=>index<0?setBrowse(section.ids[ordinal-1]):launch(section.ids[ordinal-1])}><ArrowLeft size={16}/>Previous puzzle</button>
+  <button className="secondary" disabled={ordinal===section.ids.length-1} onClick={()=>index<0?setBrowse(section.ids[ordinal+1]):launch(section.ids[ordinal+1])}>Next puzzle<ArrowRight size={16}/></button>
+ </div>
+ if(matePractice&&index<0)return <div className="phase">
+ <button className="back" onClick={exit}><ArrowLeft size={17}/> Practice</button>
+ <div className="line"><h1>Checkmate</h1><span className="badge">{list.filter(solved).length} / {list.length} solved</span></div>
+ <section className="card mate-picker">
+ <div className="stages">{path.map((group,i)=><button key={group.name} aria-label={group.name} aria-pressed={i===stage} onClick={()=>{preview(i);setBrowse(undefined)}}>
+ <b>{group.name}</b><small>{group.ids.filter(doneId).length} / {group.ids.length} solved</small></button>)}</div>
+ <small className="eyebrow">{current===target?'Recommended':'Puzzle'} · {ordinal+1} of {section.ids.length}{doneId(current)?' · Solved':''}</small>
+ <h2>{section.name} · {side(current)} to move</h2>
+ <p>Puzzle rating {list[number(current)].rating} · Only your moves count. Your opponent replies automatically.</p>
+ <button className="primary" data-drill={current} onClick={()=>launch(current)}>{action(current)} <ArrowRight size={17}/></button>
+ {navigation}
+ </section></div>
  if(index<0)return <div className="phase">
  <button className="back" onClick={exit}><ArrowLeft size={17}/> Practice</button>
  <div className="line"><h1>{title} trainer</h1><span className="badge">{list.filter(solved).length} / {list.length} solved</span></div>
@@ -162,7 +190,7 @@ export default function PhaseTrainer({dailyNext,dailyId,phase,p,save,exit,paused
  const nextIndex=later<0?pending:later
  const nextStage=nextIndex>=0?stageOf(list[nextIndex].id):-1
  const result=game.isCheckmate()?(game.turn()===(flip?'b':'w')?'Computer wins by checkmate':'You win by checkmate'):game.isStalemate()?'Draw by stalemate':game.isInsufficientMaterial()?'Draw by insufficient material':game.isThreefoldRepetition()?'Draw by repetition':game.isDraw()?'Draw by the 50-move rule':'Practice limit reached'
- return <div className="phase"><div className="line top"><button onClick={()=>dailyNext?exit():enter(-1)}><ArrowLeft size={16}/> {dailyNext?'Pause':title}</button><b>{drill.recall&&!finished?'Memory practice':name}</b><small>{index+1} / {list.length}</small></div>
+ return <div className="phase"><div className="line top"><button onClick={()=>dailyNext?exit():enter(-1)}><ArrowLeft size={16}/> {dailyNext?'Pause':title}</button><b>{matePractice?section.name+' · Puzzle rating '+pos.rating:drill.recall&&!finished?'Memory practice':name}</b><small>{matePractice?ordinal+1:index+1} / {matePractice?section.ids.length:list.length}</small></div>
  <div className="study"><div>
  <Board fen={game.fen()} flip={flip} onMove={lan=>play(lan)} disabled={planning||opponent||finished||over} animate={animation}
   highlight={!free&&!finished&&hints?next.lan.slice(0,2):undefined} arrow={!free&&!finished&&hints===2?next.lan.slice(0,4):undefined}/>
@@ -170,9 +198,9 @@ export default function PhaseTrainer({dailyNext,dailyId,phase,p,save,exit,paused
  <div className="line controls">
  <button onClick={()=>update(free?{...drill,played:[]}:empty)}><RotateCcw size={15}/>Restart</button>
  {free&&<button disabled={!played.length} onClick={()=>update({...drill,played:played.slice(0,played.length%2?-1:-2)})}>Take back</button>}
- </div></div>
+ </div>{navigation}</div>
  <section className="card notes"><span className="eyebrow">{free?'Free play':finished?'Solved':planning?'Choose a plan':lesson?'Apply your plan':'Puzzle'} · {opponent?'Opponent to move':over||finished?color:color+' to move'}</span>
- <h2>{free?(over?result:'Play against the computer'):finished?'Line complete':planning?lesson.question:drill.recall?'Find the strongest continuation':goal}</h2>
+ <h2>{free?(over?result:'Play against the computer'):finished?matePractice?'Checkmate!':'Line complete':matePractice?'Find the forced checkmate':planning?lesson.question:drill.recall?'Find the strongest continuation':goal}</h2>
  {planning?<div className="plan-quiz">
  <Coach mood={drill.plan==='retry'?'retry':'thinking'}>Study the board first. What changed after {setup.san}?</Coach>
  {(index%3===0||index%5===0?[lesson.answer,lesson.trap]:[lesson.trap,lesson.answer]).map(choice=>
@@ -186,13 +214,13 @@ export default function PhaseTrainer({dailyNext,dailyId,phase,p,save,exit,paused
   const k=ply-arr.length+j,rows=engine[m.before],alt=k===moves.length-1&&drill.mate,san=alt||m.san,v=rows.find(r=>r.san===san)!
   return <div className={k%2?'reply':'reason'} key={k}><b>{k%2?'Puzzle reply':'Why?'} · {san}</b><Coach mood={k%2?'ready':finished&&drill.recall&&!drill.missed?'celebrate':'happy'}>{alt?'Checkmate. The king cannot escape, capture the checking piece or block the check. The puzzle also gives '+m.san+'.':why[k]}</Coach>
   {table[m.before]&&k%2===0&&<small>Endgame tablebase · Only move that keeps the win</small>}
-  <small>Stockfish 19 Lite · depth {v.depth} · {score(v.score)} for the mover</small>
-  {rows[0].score-v.score>30&&<small>Stockfish prefers {rows[0].san} here.</small>}</div>
+  {v&&<small>Stockfish 19 Lite · depth {v.depth} · {score(v.score)} for the mover</small>}
+  {v&&rows[0].score-v.score>30&&<small>Stockfish prefers {rows[0].san} here.</small>}</div>
  })}
  {finished&&<>
  {drill.recall&&<p>{drill.missed?'Try again for a clean recall.':'Recalled without hints.'}</p>}
- {dailyNext??<>{nextStage>=0&&stageOf(id)!==nextStage&&<p>Up next · Stage {nextStage+1} · {path[nextStage].name}</p>}
- <button className="primary" onClick={()=>enter(nextIndex)}>{pending<0?'View roadmap':'Next position'} <ArrowRight size={18}/></button>
+ {dailyNext??<>{nextStage>=0&&stageOf(id)!==nextStage&&<p>Up next · {!matePractice&&'Stage '+(nextStage+1)+' · '}{path[nextStage].name}</p>}
+ <button className="primary" onClick={()=>enter(nextIndex)}>{pending<0?matePractice?'Choose a distance':'View roadmap':'Next position'} <ArrowRight size={18}/></button>
  <button className="secondary" onClick={()=>update({...empty,recall:true})}>Replay from memory</button></>}</>}
  {!finished&&!opponent&&drill.recall&&<button className="secondary" onClick={()=>update(empty)}>Return to guided practice</button>}
  {!finished&&!opponent&&!drill.recall&&<><button className="secondary" disabled={hints>=2} onClick={()=>update({...drill,hints:hints+1})}><Lightbulb/>{hints?'Show the move':'Get a hint'}</button>

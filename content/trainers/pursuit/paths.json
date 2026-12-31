@@ -1,0 +1,14 @@
+{
+  "middlegame": [],
+  "endgame": [
+    {
+      "name": "Four moves to mate",
+      "goal": "Calculate a forcing sequence to the end. Account for every king move, block and capture.",
+      "ids": [
+        "09Ouj",
+        "0GiLf",
+        "062e9"
+      ]
+    }
+  ]
+}

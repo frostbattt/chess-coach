@@ -9,6 +9,7 @@ export const courses=[
  {"name":"London System","root":"1.d4  2.Nf3  3.Bf4","indexes":[39,40,41],"groups":[{"title":"London setup","move":"1...d5 / Nf6","routes":[39,40]},{"title":"Kingside fianchetto","move":"1...g6","routes":[41]}]},
  {"name":"Scotch Game","root":"1.e4 e5  2.Nf3 Nc6  3.d4","indexes":[43,44],"groups":[{"title":"Classical","move":"4...Bc5","routes":[43]},{"title":"Mieses","move":"4...Nf6","routes":[44]}]},
  {"name":"Scandinavian Defense","root":"1.e4 d5  2.exd5","indexes":[45,46,47],"groups":[{"title":"Queen recapture","move":"2...Qxd5","routes":[45,46]},{"title":"Knight development","move":"2...Nf6","routes":[47]}]},
- {"name":"Philidor Defense","root":"1.e4 e5  2.Nf3 d6","indexes":[54,55,56],"groups":[{"title":"White’s third move","move":"3.Bc4 or 3.d4","routes":[54,55,56]}]},
- {"name":"Petrov Defense","root":"1.e4 e5  2.Nf3 Nf6","indexes":[57,58,59],"groups":[{"title":"Central counterattack","move":"3.Nxe5 or 3.d4","routes":[57,58,59]}]}
+ {"name":"Philidor Defense","root":"1.e4 e5  2.Nf3 d6","indexes":[54,55,56,65,66],"groups":[{"title":"White’s third move","move":"3.Bc4 or 3.d4","routes":[54,55,56,65,66]}]},
+ {"name":"Petrov Defense","root":"1.e4 e5  2.Nf3 Nf6","indexes":[57,58,59,67],"groups":[{"title":"Central counterattack","move":"3.Nxe5 or 3.d4","routes":[57,58,59,67]}]},
+ {"name":"Four Knights Game","root":"1.e4 e5  2.Nf3 Nc6  3.Nc3 Nf6","indexes":[62,63,64],"groups":[{"title":"White’s fourth move","move":"4.d4 or 4.Bb5","routes":[62,63,64]}]}
 ]

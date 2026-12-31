@@ -49,8 +49,9 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),{Che
   await p.locator('.opening-picker summary').click()
   await click('Stage '+(stages.indexOf(stage)+1)+' · '+stage.name)
   await click('Start guided line')
-  await p.locator('.reply').waitFor()
-  await p.getByText('Black to move',{exact:false}).first().waitFor()
+  const black=stage.name!=='Four Knights Game'
+  if(black)await p.locator('.reply').waitFor()
+  await p.getByText(black?'Black to move':'White to move',{exact:false}).first().waitFor()
   await click('Roadmap')
   await p.locator('.stage-heading').getByText(stage.name,{exact:false}).or(p.locator('.stage-heading').filter({hasText:stage.name})).first().waitFor()
  }

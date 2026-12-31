@@ -1,0 +1,98 @@
+[
+  {
+    "id": "00BM8",
+    "rating": "1574",
+    "themes": "advantage master middlegame short trappedPiece",
+    "url": "https://lichess.org/game/IBbaWSo7/black#32",
+    "setup": {
+      "before": "r4rk1/pp2bppp/2ppnn2/8/N1P1P3/q1P4P/P2N2PB/R2Q1R1K b - - 0 16",
+      "after": "3r1rk1/pp2bppp/2ppnn2/8/N1P1P3/q1P4P/P2N2PB/R2Q1R1K w - - 1 17",
+      "san": "Rad8",
+      "lan": "a8d8"
+    },
+    "moves": [
+      {
+        "before": "3r1rk1/pp2bppp/2ppnn2/8/N1P1P3/q1P4P/P2N2PB/R2Q1R1K w - - 1 17",
+        "after": "3r1rk1/pp2bppp/2ppnn2/8/N1P1P3/q1P4P/P5PB/RN1Q1R1K b - - 2 17",
+        "san": "Nb1",
+        "lan": "d2b1"
+      },
+      {
+        "before": "3r1rk1/pp2bppp/2ppnn2/8/N1P1P3/q1P4P/P5PB/RN1Q1R1K b - - 2 17",
+        "after": "3r1rk1/pp2bppp/2ppnn2/8/q1P1P3/2P4P/P5PB/RN1Q1R1K w - - 0 18",
+        "san": "Qxa4",
+        "lan": "a3a4"
+      },
+      {
+        "before": "3r1rk1/pp2bppp/2ppnn2/8/q1P1P3/2P4P/P5PB/RN1Q1R1K w - - 0 18",
+        "after": "3r1rk1/pp2bppp/2ppnn2/8/Q1P1P3/2P4P/P5PB/RN3R1K b - - 0 18",
+        "san": "Qxa4",
+        "lan": "d1a4"
+      }
+    ]
+  },
+  {
+    "id": "02nYL",
+    "rating": "1559",
+    "themes": "crushing middlegame short trappedPiece",
+    "url": "https://lichess.org/game/AfePgsY0#25",
+    "setup": {
+      "before": "r2qk2r/1p2bp1p/p1n1b3/3pPpp1/3P4/PQN2N2/1P3PPP/R1B2RK1 w kq - 0 13",
+      "after": "r2qk2r/1Q2bp1p/p1n1b3/3pPpp1/3P4/P1N2N2/1P3PPP/R1B2RK1 b kq - 0 13",
+      "san": "Qxb7",
+      "lan": "b3b7"
+    },
+    "moves": [
+      {
+        "before": "r2qk2r/1Q2bp1p/p1n1b3/3pPpp1/3P4/P1N2N2/1P3PPP/R1B2RK1 b kq - 0 13",
+        "after": "r2qk2r/1Q2bp1p/p3b3/n2pPpp1/3P4/P1N2N2/1P3PPP/R1B2RK1 w kq - 1 14",
+        "san": "Na5",
+        "lan": "c6a5"
+      },
+      {
+        "before": "r2qk2r/1Q2bp1p/p3b3/n2pPpp1/3P4/P1N2N2/1P3PPP/R1B2RK1 w kq - 1 14",
+        "after": "Q2qk2r/4bp1p/p3b3/n2pPpp1/3P4/P1N2N2/1P3PPP/R1B2RK1 b k - 0 14",
+        "san": "Qxa8",
+        "lan": "b7a8"
+      },
+      {
+        "before": "Q2qk2r/4bp1p/p3b3/n2pPpp1/3P4/P1N2N2/1P3PPP/R1B2RK1 b k - 0 14",
+        "after": "q3k2r/4bp1p/p3b3/n2pPpp1/3P4/P1N2N2/1P3PPP/R1B2RK1 w k - 0 15",
+        "san": "Qxa8",
+        "lan": "d8a8"
+      }
+    ]
+  },
+  {
+    "id": "05nh4",
+    "rating": "1618",
+    "themes": "advantage middlegame short trappedPiece",
+    "url": "https://lichess.org/game/Erit95FI#31",
+    "setup": {
+      "before": "1r3rk1/1ppq1pbp/3p1np1/1P2p3/2P5/2NPPQPb/3B1PBP/1R3RK1 w - - 1 16",
+      "after": "1r3rk1/1ppq1pbp/3p1np1/1P2p3/2P5/2NPPQPb/3B1PBP/1R2R1K1 b - - 2 16",
+      "san": "Rfe1",
+      "lan": "f1e1"
+    },
+    "moves": [
+      {
+        "before": "1r3rk1/1ppq1pbp/3p1np1/1P2p3/2P5/2NPPQPb/3B1PBP/1R2R1K1 b - - 2 16",
+        "after": "1r3rk1/1ppq1pbp/3p1np1/1P2p3/2P3b1/2NPPQP1/3B1PBP/1R2R1K1 w - - 3 17",
+        "san": "Bg4",
+        "lan": "h3g4"
+      },
+      {
+        "before": "1r3rk1/1ppq1pbp/3p1np1/1P2p3/2P3b1/2NPPQP1/3B1PBP/1R2R1K1 w - - 3 17",
+        "after": "1r3rk1/1Qpq1pbp/3p1np1/1P2p3/2P3b1/2NPP1P1/3B1PBP/1R2R1K1 b - - 0 17",
+        "san": "Qxb7",
+        "lan": "f3b7"
+      },
+      {
+        "before": "1r3rk1/1Qpq1pbp/3p1np1/1P2p3/2P3b1/2NPP1P1/3B1PBP/1R2R1K1 b - - 0 17",
+        "after": "5rk1/1rpq1pbp/3p1np1/1P2p3/2P3b1/2NPP1P1/3B1PBP/1R2R1K1 w - - 0 18",
+        "san": "Rxb7",
+        "lan": "b8b7"
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "eco": "C41",
+    "name": "Philidor Defense: Lion Variation",
+    "pgn": "1. e4 e5 2. Nf3 d6 3. d4 Nf6 4. Nc3 Nbd7",
+    "title": "Philidor: Lion",
+    "plan": "Play d4 first and put the knight on c3 to guard e4."
+  },
+  {
+    "eco": "C41",
+    "name": "Philidor Defense: Steinitz Variation",
+    "pgn": "1. e4 e5 2. Nf3 d6 3. Bc4 Be7 4. c3",
+    "title": "Philidor: Steinitz",
+    "plan": "Develop the bishop first and use the c-pawn to support a later d4."
+  }
+]

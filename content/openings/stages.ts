@@ -9,5 +9,7 @@ export const stages=[
  {"name":"Longer branches","goal":"Follow familiar positions beyond the first exchanges. Before each new move, check who controls the center and where each king can shelter.","ids":[48,49,50,51,52,53]},
  {"name":"Hold the center","goal":"Defend e5 with a pawn. Compare developing quietly with trading in the center.","ids":[54,55,56]},
  {"name":"Counterattack","goal":"Attack e4 instead of defending e5. Learn when to chase a knight before taking a pawn.","ids":[57,58,59]},
- {"name":"Beyond the exchange","goal":"Revisit the Sicilian and French. Look for the pawn or square that needs attention after development.","ids":[60,61]}
+ {"name":"Beyond the exchange","goal":"Revisit the Sicilian and French. Look for the pawn or square that needs attention after development.","ids":[60,61]},
+ {"name":"Four Knights Game","goal":"Compare attacking e5 directly with attacking the knight that protects it.","ids":[62,63,64]},
+ {"name":"Timing the d4 break","goal":"Compare an immediate d4 with preparing it first, then track the knights after an exchange.","ids":[65,66,67]}
 ]

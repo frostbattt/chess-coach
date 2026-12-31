@@ -1,0 +1,44 @@
+{
+  "00BM8": {
+    "title": "Retreat with a threat",
+    "question": "Which retreat attacks a3 and guards c3 at the same time?",
+    "answer": "Retreat to b1",
+    "trap": "Jump to f3",
+    "feedback": "From b1 the knight attacks a3 and guards c3. The queen on d1 already protects the knight on a4 through c2 and b3.",
+    "lesson": "A retreat can be an attacking move. After the knight moves, count how many of the enemy queen’s captures are covered.",
+    "why": [
+      "The knight attacks a3 from b1, a square guarded by both the rook and queen. It also guards c3.",
+      "Black takes the knight on a4 to recover material. The queen is now on the diagonal from d1.",
+      "White takes the queen. The knight on a4 was a smaller loss than the queen White wins."
+    ],
+    "goal": "Retreat to b1"
+  },
+  "02nYL": {
+    "title": "Clear the back rank",
+    "question": "How can the knight chase the queen and let its own queen defend a8?",
+    "answer": "Move from c6 to a5",
+    "trap": "Move from c6 to b8",
+    "feedback": "The knight on a5 attacks b7. The b8 square must stay clear so the queen on d8 can reach a8.",
+    "lesson": "Before attacking, check which piece the queen might take as it escapes. Here the rook is worth offering because its square is guarded.",
+    "why": [
+      "The knight attacks the queen on b7. From a5 it is defended by the queen on d8 along the diagonal through c7 and b6.",
+      "White takes the rook on a8 to get material back. Black’s queen can still reach it along the eighth rank.",
+      "Black takes the queen for a rook. The open squares on c8 and b8 make the recapture possible."
+    ],
+    "goal": "Move from c6 to a5"
+  },
+  "05nh4": {
+    "title": "A defended chase",
+    "question": "Which square lets the bishop attack the queen with two defenders behind it?",
+    "answer": "g4, guarded by knight and queen",
+    "trap": "g2, guarded by the rook on b8",
+    "feedback": "The knight on f6 and queen on d7 both protect g4. Follow the white queen’s long diagonal to b7 before playing.",
+    "lesson": "An attacked queen may try to take a pawn and win a rook on the way out. Calculate both recaptures instead of stopping at the first one.",
+    "why": [
+      "The bishop attacks f3 from g4. Taking that bishop would cost White the queen because the knight and queen defend it.",
+      "The queen takes b7 along the diagonal from f3. The bishop on g2 now supports the queen there.",
+      "Black’s rook takes the queen. Even if the bishop takes the rook, Black has traded a rook and pawn for a queen."
+    ],
+    "goal": "g4, guarded by knight and queen"
+  }
+}

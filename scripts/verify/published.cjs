@@ -4,6 +4,19 @@ const ledger=read('scripts/verify/published.json')
 assert.deepEqual(inputs(),ledger.files,'Published files changed. Check review and source records.')
 const {Chess}=require('chess.js')
 const evals=engine()
+// Check the announced distance against both the recorded line and Stockfish's best defense.
+for(const p of require('../catalog.cjs').positions){
+ const mate=p.themes.match(/\bmateIn([1-4])\b/)
+ if(!mate)continue
+ assert.equal(p.moves.length,2*Number(mate[1])-1,p.id)
+ assert(new Chess(p.moves.at(-1).after).isCheckmate(),p.id)
+ p.moves.forEach((m,i)=>{
+  const rows=evals[m.before]
+  const expected=(i%2?-1:1)*(100000-Math.ceil((p.moves.length-i)/2))
+  assert.equal(rows[0].score,expected,p.id+' best play at '+i)
+  assert.equal(rows.find(r=>r.san===m.san).score,expected,p.id+' recorded play at '+i)
+ })
+}
 for(const pack of ledger.packs){
  const {kind,key,author,review,digest,ids}=pack
  approved(review,author,digest)
