@@ -1,0 +1,16 @@
+[
+  {
+    "eco": "C47",
+    "name": "Four Knights Game: Glek System",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. g3 d5 5. exd5 Nxd5 6. Bg2 Nxc3 7. bxc3",
+    "title": "Glek · Support d4",
+    "plan": "Prepare Bg2 and watch how exchanging knights gives White a new pawn to support d4."
+  },
+  {
+    "eco": "C47",
+    "name": "Four Knights Game: Scotch Variation Accepted, Main Line",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. Nc3 Nf6 4. d4 exd4 5. Nxd4 Bb4 6. Nxc6 bxc6 7. Bd3 d5 8. exd5 O-O 9. O-O",
+    "title": "Scotch · Support d5",
+    "plan": "Notice how a pin weakens e4. After the knights trade, use the new c6 pawn to support Black’s central break."
+  }
+]

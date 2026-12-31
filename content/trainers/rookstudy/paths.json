@@ -1,0 +1,14 @@
+{
+  "middlegame": [],
+  "endgame": [
+    {
+      "name": "Rook versus passer",
+      "goal": "Use king activity and checks to win before the passed pawn can decide the race.",
+      "ids": [
+        "0s1Fp",
+        "0qWib",
+        "02Yx1"
+      ]
+    }
+  ]
+}

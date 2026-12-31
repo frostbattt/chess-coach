@@ -1,0 +1,44 @@
+{
+  "00HEh": {
+    "title": "Clear the back rank",
+    "question": "Which piece can follow the queen up the e-file?",
+    "answer": "The rook on e1",
+    "trap": "The bishop on c4",
+    "feedback": "Look past the queen. Your rook has a clear path once the queen moves.",
+    "lesson": "When pawns block the king’s escape, two heavy pieces can take turns checking along the back rank.",
+    "why": [
+      "Give up the queen with check on e8. The rook behind her makes the sacrifice work because the king is boxed in by its pawns.",
+      "The rook must take the queen. It lands on the very square your rook can reach.",
+      "Capture the last defender on e8. The king cannot escape through its pawns and nothing can block the check."
+    ],
+    "goal": "The rook on e1"
+  },
+  "00M92": {
+    "title": "Open the h-file",
+    "question": "What needs to move before the rook can give check from h4?",
+    "answer": "Both the knight and the h7 pawn",
+    "trap": "Only the h7 pawn",
+    "feedback": "Trace the h-file from h4 to h8. One knight check can clear both obstacles.",
+    "lesson": "A sacrifice can open a file by moving your piece away and pulling a pawn off the same file.",
+    "why": [
+      "The knight leaves h4 with check and draws the h-pawn away. The rook cannot use h4 while its own knight is there.",
+      "The pawn has to take the knight. The queen on b3 covers g8 so the king cannot slip out there.",
+      "Slide the rook across to h4. The open file delivers mate while the queen still guards g8."
+    ],
+    "goal": "Both the knight and the h7 pawn"
+  },
+  "00Sz9": {
+    "title": "Guard the finish",
+    "question": "What would protect a queen on h2?",
+    "answer": "A knight on f3",
+    "trap": "A knight on g5",
+    "feedback": "Count two files and one rank from f3. That square lets the knight check and cover h2.",
+    "lesson": "A knight can prepare a close-range queen mate by checking from the right square.",
+    "why": [
+      "Take on f3 with check. The knight now guards h2, where the queen would have been unprotected before.",
+      "The king has only h1. The queen covers f1 along the diagonal through g2.",
+      "Take the pawn with the queen. The knight prevents the king from capturing her, and the queen seals g1 and g2."
+    ],
+    "goal": "A knight on f3"
+  }
+}

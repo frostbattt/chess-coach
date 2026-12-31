@@ -1,0 +1,14 @@
+{
+  "middlegame": [
+    {
+      "name": "Coordinate your pieces",
+      "goal": "Improve one piece so a teammate can threaten a trapped queen or an exposed king.",
+      "ids": [
+        "01gA2",
+        "0idSV",
+        "11wtA"
+      ]
+    }
+  ],
+  "endgame": []
+}

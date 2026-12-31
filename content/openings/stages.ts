@@ -11,5 +11,7 @@ export const stages=[
  {"name":"Counterattack","goal":"Attack e4 instead of defending e5. Learn when to chase a knight before taking a pawn.","ids":[57,58,59]},
  {"name":"Beyond the exchange","goal":"Revisit the Sicilian and French. Look for the pawn or square that needs attention after development.","ids":[60,61]},
  {"name":"Four Knights Game","goal":"Compare attacking e5 directly with attacking the knight that protects it.","ids":[62,63,64]},
- {"name":"Timing the d4 break","goal":"Compare an immediate d4 with preparing it first, then track the knights after an exchange.","ids":[65,66,67]}
+ {"name":"Timing the d4 break","goal":"Compare an immediate d4 with preparing it first, then track the knights after an exchange.","ids":[65,66,67]},
+ {"name":"Ponziani Opening","goal":"After c3, compare two ways to defend e4 and see when the queen can pin a knight.","ids":[68,69,70]},
+ {"name":"Four Knights exchanges","goal":"Track which side gets doubled c-pawns and how the new pawn helps a central advance.","ids":[71,72]}
 ]

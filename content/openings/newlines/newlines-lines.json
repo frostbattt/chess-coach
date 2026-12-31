@@ -1,0 +1,23 @@
+[
+  {
+    "eco": "C44",
+    "name": "Ponziani Opening: Jaenisch Counterattack",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. c3 Nf6 4. d3 d5 5. Nbd2",
+    "title": "Jaenisch · Reinforce e4",
+    "plan": "Use d3 to protect e4, then find a square for the b1 knight with c3 occupied."
+  },
+  {
+    "eco": "C44",
+    "name": "Ponziani Opening: Caro Gambit",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. c3 d5 4. Qa4 Bd7",
+    "title": "Caro · Break the pin",
+    "plan": "Follow the diagonal from a4 to e8. Find how Black can free the c6 knight while developing."
+  },
+  {
+    "eco": "C44",
+    "name": "Ponziani Opening: Leonhardt Variation",
+    "pgn": "1. e4 e5 2. Nf3 Nc6 3. c3 d5 4. Qa4 Nf6",
+    "title": "Leonhardt · Add an attacker",
+    "plan": "Count the attacks on e4 when Black leaves the knight pinned and brings out another piece."
+  }
+]

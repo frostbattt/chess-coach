@@ -1,0 +1,14 @@
+{
+  "middlegame": [
+    {
+      "name": "Mate in two",
+      "goal": "Name the finishing square, then find the check that makes it possible.",
+      "ids": [
+        "00HEh",
+        "00M92",
+        "00Sz9"
+      ]
+    }
+  ],
+  "endgame": []
+}

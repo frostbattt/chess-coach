@@ -49,7 +49,7 @@ const {chromium}=require('playwright'),assert=require('node:assert/strict'),{Che
   await p.locator('.opening-picker summary').click()
   await click('Stage '+(stages.indexOf(stage)+1)+' · '+stage.name)
   await click('Start guided line')
-  const black=stage.name!=='Four Knights Game'
+  const black=[54,57,60,65].includes(stage.ids[0]) // Defense lines start with an automatic White move.
   if(black)await p.locator('.reply').waitFor()
   await p.getByText(black?'Black to move':'White to move',{exact:false}).first().waitFor()
   await click('Roadmap')

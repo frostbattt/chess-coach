@@ -1,0 +1,228 @@
+{
+  "0s1Fp": {
+    "title": "Cut off the king",
+    "question": "What makes the black king vulnerable?",
+    "answer": "The rook fences off the g-file",
+    "trap": "The pawn blocks the h-file",
+    "feedback": "The rook keeps the king on the edge. Bring your king closer to take away escape squares.",
+    "lesson": "Use the threat of mate to win material, even with a pawn near promotion.",
+    "why": [
+      "The king attacks e7 and covers g5, g6 and g7, preparing a rook mate on the h-file. An immediate rook check on h2 only draws.",
+      "Black steps away from the mating net. Retreating the rook to e8 would allow mate on h2.",
+      "Take the exposed rook now. Your remaining rook can help stop the e-pawn, while delaying with Re2 lets the win slip."
+    ],
+    "goal": "The rook fences off the g-file",
+    "tablebase": {
+      "8/4r3/7k/5K2/8/4p3/6R1/8 w - - 0 76": {
+        "result": "win",
+        "after": {
+          "f5f6": "loss",
+          "g2g1": "draw",
+          "g2e2": "draw",
+          "g2h2": "draw",
+          "g2g6": "draw",
+          "g2a2": "win",
+          "g2b2": "win",
+          "g2c2": "win",
+          "g2g3": "win",
+          "g2g4": "win",
+          "g2g5": "win",
+          "g2g8": "win",
+          "f5f4": "win",
+          "f5g4": "win",
+          "g2g7": "win",
+          "g2d2": "win",
+          "g2f2": "win"
+        }
+      },
+      "8/4r3/5K1k/8/8/4p3/6R1/8 b - - 1 76": {
+        "result": "loss",
+        "after": {
+          "h6h5": "win",
+          "e7f7": "win",
+          "h6h7": "win",
+          "e7e5": "win",
+          "e7e6": "win",
+          "e7e4": "win",
+          "e7a7": "win",
+          "e7b7": "win",
+          "e7c7": "win",
+          "e7d7": "win",
+          "e7g7": "win",
+          "e7h7": "win",
+          "e7e8": "win",
+          "e3e2": "win"
+        }
+      },
+      "8/4r3/5K2/7k/8/4p3/6R1/8 w - - 2 77": {
+        "result": "win",
+        "after": {
+          "f6e7": "loss",
+          "g2g1": "draw",
+          "g2e2": "draw",
+          "g2h2": "draw",
+          "f6f5": "draw",
+          "g2g5": "win",
+          "g2g8": "win",
+          "g2a2": "win",
+          "g2b2": "win",
+          "g2c2": "win",
+          "g2g3": "win",
+          "g2g6": "win",
+          "g2g4": "win",
+          "g2f2": "win",
+          "g2g7": "win",
+          "g2d2": "win"
+        }
+      }
+    }
+  },
+  "0qWib": {
+    "title": "Check into a skewer",
+    "question": "Which white pieces could line up on a rank?",
+    "answer": "The king and rook",
+    "trap": "The pawn and rook",
+    "feedback": "Look for a check that makes the king step onto the rank of its rook.",
+    "lesson": "A skewer attacks the king first and reaches the piece behind it when the king moves.",
+    "why": [
+      "Check along the seventh rank to push the king away. Taking the pawn right away only draws.",
+      "The king stays close to the pawn but lands on the same rank as the rook on f6.",
+      "Check again on the sixth rank. The king must move off the line, exposing the rook behind it."
+    ],
+    "goal": "The king and rook",
+    "tablebase": {
+      "8/4K3/5R2/r4Pk1/8/8/8/8 b - - 10 67": {
+        "result": "win",
+        "after": {
+          "a5a7": "loss",
+          "a5f5": "draw",
+          "a5a1": "draw",
+          "a5a2": "draw",
+          "a5a3": "draw",
+          "a5a4": "draw",
+          "a5b5": "draw",
+          "a5c5": "draw",
+          "a5d5": "draw",
+          "a5e5": "draw",
+          "a5a8": "draw",
+          "g5f4": "draw",
+          "g5g4": "draw",
+          "g5h4": "draw",
+          "g5h5": "draw",
+          "a5a6": "win"
+        }
+      },
+      "8/r3K3/5R2/5Pk1/8/8/8/8 w - - 11 68": {
+        "result": "loss",
+        "after": {
+          "e7e6": "win",
+          "e7d6": "win",
+          "e7d8": "win",
+          "e7e8": "win",
+          "e7f8": "win"
+        }
+      },
+      "8/r7/4KR2/5Pk1/8/8/8/8 b - - 12 68": {
+        "result": "win",
+        "after": {
+          "a7a6": "loss",
+          "a7a1": "draw",
+          "a7a2": "draw",
+          "a7a3": "draw",
+          "a7a4": "draw",
+          "a7a5": "draw",
+          "a7b7": "draw",
+          "a7c7": "draw",
+          "a7g7": "draw",
+          "a7a8": "draw",
+          "g5f4": "draw",
+          "g5g4": "draw",
+          "g5h4": "draw",
+          "g5h5": "draw",
+          "a7h7": "win",
+          "a7d7": "win",
+          "a7e7": "win",
+          "a7f7": "win"
+        }
+      }
+    }
+  },
+  "02Yx1": {
+    "title": "Catch the b-pawn",
+    "question": "What will Black need after capturing the rook?",
+    "answer": "A king close enough to help",
+    "trap": "A rook as far away as possible",
+    "feedback": "The white king can shelter its pawn. Count how quickly your king can get across.",
+    "lesson": "Recalculate after winning material. A supported passed pawn can still save the game.",
+    "why": [
+      "Take the undefended rook while the e-file is open. Moving sideways to g5 instead leaves White the extra pawn and the win.",
+      "White brings the king in front of the pawn to support its advance and shield it from checks.",
+      "Step toward the pawn with the king while the rook guards e5. A rook move to e1 wastes the tempo and allows a draw."
+    ],
+    "goal": "A king close enough to help",
+    "tablebase": {
+      "4R3/8/K7/1P2r3/5k2/8/8/8 b - - 2 65": {
+        "result": "win",
+        "after": {
+          "e5e8": "loss",
+          "e5g5": "win",
+          "e5h5": "win",
+          "e5c5": "win",
+          "e5d5": "win",
+          "e5f5": "win",
+          "e5e3": "win",
+          "e5e4": "win",
+          "f4e4": "win",
+          "f4f5": "win",
+          "e5b5": "win",
+          "e5e2": "win",
+          "e5e6": "win",
+          "e5e7": "win",
+          "f4e3": "win",
+          "f4f3": "win",
+          "f4g3": "win",
+          "f4g4": "win",
+          "f4g5": "win",
+          "e5e1": "win"
+        }
+      },
+      "4r3/8/K7/1P6/5k2/8/8/8 w - - 0 66": {
+        "result": "loss",
+        "after": {
+          "a6b6": "win",
+          "a6b7": "win",
+          "b5b6": "win",
+          "a6a5": "win",
+          "a6a7": "win"
+        }
+      },
+      "4r3/8/1K6/1P6/5k2/8/8/8 b - - 1 66": {
+        "result": "win",
+        "after": {
+          "f4e5": "loss",
+          "e8e1": "draw",
+          "e8e2": "draw",
+          "e8e3": "draw",
+          "e8e4": "draw",
+          "e8e5": "draw",
+          "e8e6": "draw",
+          "e8e7": "draw",
+          "e8a8": "draw",
+          "e8b8": "draw",
+          "e8c8": "draw",
+          "e8d8": "draw",
+          "e8f8": "draw",
+          "e8g8": "draw",
+          "e8h8": "draw",
+          "f4e3": "draw",
+          "f4f3": "draw",
+          "f4g3": "draw",
+          "f4e4": "draw",
+          "f4g4": "draw",
+          "f4f5": "draw",
+          "f4g5": "draw"
+        }
+      }
+    }
+  }
+}

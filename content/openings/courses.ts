@@ -11,5 +11,6 @@ export const courses=[
  {"name":"Scandinavian Defense","root":"1.e4 d5  2.exd5","indexes":[45,46,47],"groups":[{"title":"Queen recapture","move":"2...Qxd5","routes":[45,46]},{"title":"Knight development","move":"2...Nf6","routes":[47]}]},
  {"name":"Philidor Defense","root":"1.e4 e5  2.Nf3 d6","indexes":[54,55,56,65,66],"groups":[{"title":"White’s third move","move":"3.Bc4 or 3.d4","routes":[54,55,56,65,66]}]},
  {"name":"Petrov Defense","root":"1.e4 e5  2.Nf3 Nf6","indexes":[57,58,59,67],"groups":[{"title":"Central counterattack","move":"3.Nxe5 or 3.d4","routes":[57,58,59,67]}]},
- {"name":"Four Knights Game","root":"1.e4 e5  2.Nf3 Nc6  3.Nc3 Nf6","indexes":[62,63,64],"groups":[{"title":"White’s fourth move","move":"4.d4 or 4.Bb5","routes":[62,63,64]}]}
+ {"name":"Four Knights Game","root":"1.e4 e5  2.Nf3 Nc6  3.Nc3 Nf6","indexes":[62,63,64,71,72],"groups":[{"title":"White’s fourth move","move":"4.d4 or 4.Bb5","routes":[62,63,64]},{"title":"Central exchanges","move":"4.g3 or 4.d4","routes":[71,72]}]},
+ {"name":"Ponziani Opening","root":"1.e4 e5  2.Nf3 Nc6  3.c3","indexes":[68,69,70],"groups":[{"title":"Pressure on e4","move":"3...Nf6 or 3...d5","routes":[68,69,70]}]}
 ]

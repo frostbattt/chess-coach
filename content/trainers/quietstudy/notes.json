@@ -1,0 +1,44 @@
+{
+  "01gA2": {
+    "title": "Close the exit",
+    "question": "What stands between the d8 rook and the h-file?",
+    "answer": "Your knight on f8",
+    "trap": "The white queen on g8 alone",
+    "feedback": "The knight blocks the rook. Find a new square where it uncovers an attack on the queen and protects h8.",
+    "lesson": "Before chasing a queen, check how your pieces will cover its next square.",
+    "why": [
+      "The knight clears f8 so the rook attacks the queen and the knight covers h8. Taking the knight would cost White the queen because the f7 pawn guards it.",
+      "White slips to h7, off the rook’s rank but close to the edge of the board.",
+      "The rook crosses to h8 and attacks the queen. If she takes the rook with check, the knight can recapture."
+    ],
+    "goal": "Your knight on f8"
+  },
+  "0idSV": {
+    "title": "Build a diagonal",
+    "question": "Which square beside the king can the queen reach from e5?",
+    "answer": "h2",
+    "trap": "g2",
+    "feedback": "Follow the diagonal through f4 and g3. The queen needs support when it lands beside the king.",
+    "lesson": "A bishop behind a queen can protect the square where the queen ends its journey.",
+    "why": [
+      "The bishop joins the queen on the d6 to h2 diagonal. Ignoring the threat with a3 would allow mate on h2.",
+      "The rook removes the bishop so the queen would no longer be protected on h2. That defense costs material.",
+      "Recapture on d6 to win a rook for a bishop. The queen still looks down the diagonal but no longer has the bishop behind it."
+    ],
+    "goal": "h2"
+  },
+  "11wtA": {
+    "title": "Invade the second rank",
+    "question": "Where can the rook support the queen near the white king?",
+    "answer": "On the second rank",
+    "trap": "On the eighth rank",
+    "feedback": "A rook behind the queen can defend it all the way across an open rank.",
+    "lesson": "Check for threats near the king before worrying about a loose piece on h5.",
+    "why": [
+      "The rook slides behind the queen and supports an invasion on g2 or h2. Grabbing the bishop on h5 now would allow mate on g2.",
+      "White gives up the queen to break up the attack. The rook on d2 was protected by its partner on e2.",
+      "Take back on d2 to win a queen for a rook. The queen remains active on the second rank."
+    ],
+    "goal": "On the second rank"
+  }
+}

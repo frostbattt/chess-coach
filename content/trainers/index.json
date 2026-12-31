@@ -77,5 +77,40 @@
       "nets/notes"
     ],
     "paths": "nets/paths"
+  },
+  {
+    "positions": "quietstudy/positions",
+    "notes": [
+      "quietstudy/notes"
+    ],
+    "paths": "quietstudy/paths"
+  },
+  {
+    "positions": "rookstudy/positions",
+    "notes": [
+      "rookstudy/notes"
+    ],
+    "paths": "rookstudy/paths"
+  },
+  {
+    "positions": "pairmates/positions",
+    "notes": [
+      "pairmates/notes"
+    ],
+    "paths": "pairmates/paths"
+  },
+  {
+    "positions": "threesteps/positions",
+    "notes": [
+      "threesteps/notes"
+    ],
+    "paths": "threesteps/paths"
+  },
+  {
+    "positions": "foursteps/positions",
+    "notes": [
+      "foursteps/notes"
+    ],
+    "paths": "foursteps/paths"
   }
 ]

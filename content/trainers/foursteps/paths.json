@@ -1,0 +1,14 @@
+{
+  "middlegame": [],
+  "endgame": [
+    {
+      "name": "Mate in four",
+      "goal": "Calculate four checks in a row. Track the squares your smaller pieces cover as the king moves.",
+      "ids": [
+        "042fY",
+        "01oPU",
+        "08QBB"
+      ]
+    }
+  ]
+}

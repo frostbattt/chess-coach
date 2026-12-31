@@ -1,0 +1,56 @@
+{
+  "042fY": {
+    "title": "Clear the first rank",
+    "question": "Which piece stops a rook check from c1?",
+    "answer": "The rook on f1",
+    "trap": "The pawn on f2",
+    "feedback": "The rook on f1 stands between c1 and the king. Pull it away before sending in your rook.",
+    "lesson": "A knight can keep an escape square covered while its partner draws a defender away.",
+    "why": [
+      "Check from e2 with the d4 knight. It covers g1 even after the king leaves.",
+      "The king has to hide on h1. The rook on f1 still blocks the first rank.",
+      "Use the other knight to take f2 with check. This forces the rook off f1.",
+      "The rook captures the knight because the king cannot escape to g1. The first rank is open.",
+      "Bring your rook down to c1 with check. The knight on e2 protects it and still watches g1.",
+      "The rook returns to f1 to block. Now it is exposed to your rook.",
+      "Take the last blocker. The king is trapped by its own pawns and cannot cross the first rank."
+    ],
+    "goal": "The rook on f1"
+  },
+  "01oPU": {
+    "title": "The pawn holds the key",
+    "question": "Which black piece guards g2?",
+    "answer": "The pawn on f3",
+    "trap": "The bishop on f6",
+    "feedback": "The pawn gives your queen a safe landing square beside the king. First remove the rook from h1.",
+    "lesson": "An advanced pawn can be more valuable as a guard than as a runner.",
+    "why": [
+      "Check along the h-file. The queen on g4 covers h3, so the king has to step back.",
+      "The king retreats to g1. Its rook now sits between your rook and the corner.",
+      "Capture the rook with check. Giving up your own rook draws the king onto h1 and clears the file for your queen.",
+      "The king has to take. Your pawn on f3 still guards g2.",
+      "Check from h3 to drive the king back to g1. Taking the g3 pawn instead would abandon this direct route.",
+      "The king returns to g1. The f3 pawn prevents it from taking a queen on g2.",
+      "Move the queen next to the king. The pawn protects her and the queen seals the escape squares on the first rank."
+    ],
+    "goal": "The pawn on f3"
+  },
+  "08QBB": {
+    "title": "Past two queens",
+    "question": "How can Black attack without giving White time to use either queen?",
+    "answer": "Keep checking the king",
+    "trap": "Pause to attack a queen",
+    "feedback": "Each check must force the king farther from its defenders. Follow the knight’s reach after the first move.",
+    "lesson": "When the opponent has more material, calculate the full sequence before taking time to capture anything.",
+    "why": [
+      "The knight jumps from c1 to e2 with check, opening the first rank for your queen and covering g1.",
+      "The king goes to h2. The knight already guards g3, cutting off a possible escape.",
+      "Slide the queen to g1 with check. The knight protects her there.",
+      "The king steps up to h3. The knight still bars g3.",
+      "Check from h1. The knight covers g3, so the king has to head diagonally toward g4.",
+      "The king lands on g4. Look along the diagonal from your bishop on f7 before choosing the last check.",
+      "Check on h5 where the bishop protects the queen. The knight covers f4 and g3, shutting the last gaps."
+    ],
+    "goal": "Keep checking the king"
+  }
+}

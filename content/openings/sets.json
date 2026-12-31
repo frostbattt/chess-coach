@@ -25,5 +25,7 @@
   "tarrasch": "tarrasch/tarrasch",
   "knights": "knights/knights",
   "philidorext": "philidorext/philidorext",
-  "petrovext": "petrovext/petrovext"
+  "petrovext": "petrovext/petrovext",
+  "newlines": "newlines/newlines",
+  "knightdepth": "knightdepth/knightdepth"
 }

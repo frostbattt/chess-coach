@@ -1,0 +1,98 @@
+[
+  {
+    "id": "01gA2",
+    "rating": "1457",
+    "themes": "advantage clearance middlegame quietMove short",
+    "url": "https://lichess.org/game/COyuMP7G#29",
+    "setup": {
+      "before": "2kr1nQ1/ppp2p2/2n1pq2/3p4/3P4/4P3/PPPN1PPP/R4RK1 w - - 5 15",
+      "after": "2kr1nQ1/ppp2p2/2n1pq2/3p4/2PP4/4P3/PP1N1PPP/R4RK1 b - - 0 15",
+      "san": "c4",
+      "lan": "c2c4"
+    },
+    "moves": [
+      {
+        "before": "2kr1nQ1/ppp2p2/2n1pq2/3p4/2PP4/4P3/PP1N1PPP/R4RK1 b - - 0 15",
+        "after": "2kr2Q1/ppp2p2/2n1pqn1/3p4/2PP4/4P3/PP1N1PPP/R4RK1 w - - 1 16",
+        "san": "Ng6",
+        "lan": "f8g6"
+      },
+      {
+        "before": "2kr2Q1/ppp2p2/2n1pqn1/3p4/2PP4/4P3/PP1N1PPP/R4RK1 w - - 1 16",
+        "after": "2kr4/ppp2p1Q/2n1pqn1/3p4/2PP4/4P3/PP1N1PPP/R4RK1 b - - 2 16",
+        "san": "Qh7",
+        "lan": "g8h7"
+      },
+      {
+        "before": "2kr4/ppp2p1Q/2n1pqn1/3p4/2PP4/4P3/PP1N1PPP/R4RK1 b - - 2 16",
+        "after": "2k4r/ppp2p1Q/2n1pqn1/3p4/2PP4/4P3/PP1N1PPP/R4RK1 w - - 3 17",
+        "san": "Rh8",
+        "lan": "d8h8"
+      }
+    ]
+  },
+  {
+    "id": "0idSV",
+    "rating": "1401",
+    "themes": "advantage master masterVsMaster middlegame quietMove short",
+    "url": "https://lichess.org/game/iyZ3SJ4F#57",
+    "setup": {
+      "before": "r2r1bk1/pp1B1p2/6p1/4q3/6P1/2PQ1p2/PP3P2/3R1RK1 w - - 2 29",
+      "after": "r2r1bk1/pp1B1p2/6p1/4q3/6P1/2P2Q2/PP3P2/3R1RK1 b - - 0 29",
+      "san": "Qxf3",
+      "lan": "d3f3"
+    },
+    "moves": [
+      {
+        "before": "r2r1bk1/pp1B1p2/6p1/4q3/6P1/2P2Q2/PP3P2/3R1RK1 b - - 0 29",
+        "after": "r2r2k1/pp1B1p2/3b2p1/4q3/6P1/2P2Q2/PP3P2/3R1RK1 w - - 1 30",
+        "san": "Bd6",
+        "lan": "f8d6"
+      },
+      {
+        "before": "r2r2k1/pp1B1p2/3b2p1/4q3/6P1/2P2Q2/PP3P2/3R1RK1 w - - 1 30",
+        "after": "r2r2k1/pp1B1p2/3R2p1/4q3/6P1/2P2Q2/PP3P2/5RK1 b - - 0 30",
+        "san": "Rxd6",
+        "lan": "d1d6"
+      },
+      {
+        "before": "r2r2k1/pp1B1p2/3R2p1/4q3/6P1/2P2Q2/PP3P2/5RK1 b - - 0 30",
+        "after": "r2r2k1/pp1B1p2/3q2p1/8/6P1/2P2Q2/PP3P2/5RK1 w - - 0 31",
+        "san": "Qxd6",
+        "lan": "e5d6"
+      }
+    ]
+  },
+  {
+    "id": "11wtA",
+    "rating": "1472",
+    "themes": "advantage middlegame quietMove short",
+    "url": "https://lichess.org/game/MVmBFtOe#69",
+    "setup": {
+      "before": "3r1r1k/5pp1/7p/4N2b/p3P3/P4PPP/4q3/R1Q2R1K w - - 1 35",
+      "after": "3r1r1k/5pp1/7p/4N2b/p3P1P1/P4P1P/4q3/R1Q2R1K b - - 0 35",
+      "san": "g4",
+      "lan": "g3g4"
+    },
+    "moves": [
+      {
+        "before": "3r1r1k/5pp1/7p/4N2b/p3P1P1/P4P1P/4q3/R1Q2R1K b - - 0 35",
+        "after": "5r1k/5pp1/7p/4N2b/p3P1P1/P4P1P/3rq3/R1Q2R1K w - - 1 36",
+        "san": "Rd2",
+        "lan": "d8d2"
+      },
+      {
+        "before": "5r1k/5pp1/7p/4N2b/p3P1P1/P4P1P/3rq3/R1Q2R1K w - - 1 36",
+        "after": "5r1k/5pp1/7p/4N2b/p3P1P1/P4P1P/3Qq3/R4R1K b - - 0 36",
+        "san": "Qxd2",
+        "lan": "c1d2"
+      },
+      {
+        "before": "5r1k/5pp1/7p/4N2b/p3P1P1/P4P1P/3Qq3/R4R1K b - - 0 36",
+        "after": "5r1k/5pp1/7p/4N2b/p3P1P1/P4P1P/3q4/R4R1K w - - 0 37",
+        "san": "Qxd2",
+        "lan": "e2d2"
+      }
+    ]
+  }
+]

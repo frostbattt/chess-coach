@@ -1,0 +1,50 @@
+{
+  "00O9a": {
+    "title": "Follow the queen",
+    "question": "What supports a queen landing on f2?",
+    "answer": "The rook on f8",
+    "trap": "The rook on g7",
+    "feedback": "The f-file is clear down to the pawn. Trace where the rook can follow after the queen moves.",
+    "lesson": "Look behind the piece you sacrifice. A second attacker can use the same path.",
+    "why": [
+      "Take the f2 pawn with check. The rook on f8 protects the queen, so the king cannot take her.",
+      "The king retreats to the corner. The rook on a1 is still defending the first rank.",
+      "Offer the queen on f1 with check to lure that rook onto the open file. Taking g2 instead would leave the rook on a1.",
+      "The rook must capture the queen. It now stands directly below your rook.",
+      "Take the rook with check. The g2 and h2 pawns block the king’s escape and no piece can come between."
+    ],
+    "goal": "The rook on f8"
+  },
+  "00BrZ": {
+    "title": "A second wave",
+    "question": "How can the rook on a8 join in?",
+    "answer": "Bring it along the eighth rank",
+    "trap": "Keep it on the a-file",
+    "feedback": "The other rook can vacate h8 and draw the king onto an open file.",
+    "lesson": "When you give up a rook, check which escape squares the rest of your army covers.",
+    "why": [
+      "Take the h2 pawn with check. This opens the file and makes room for the second rook on h8.",
+      "The king must capture. The bishop on d4 covers g1, so the king cannot escape that way.",
+      "Bring the other rook across with check. The king is boxed in by the bishop and its own g-pawns.",
+      "The queen can only block on h6. She has no support there.",
+      "Capture the blocker with the rook. The king still has no exit and White cannot block again."
+    ],
+    "goal": "Bring it along the eighth rank"
+  },
+  "016rF": {
+    "title": "Chase into the centre",
+    "question": "Which piece can protect a queen on h7?",
+    "answer": "The knight on g5",
+    "trap": "The knight on c3",
+    "feedback": "The g5 knight helps the queen start the chase. Save the other knight for the finish.",
+    "lesson": "After every check, look again for a new attacker. The queen does not have to deliver mate herself.",
+    "why": [
+      "Check on h7, where the knight guards your queen. The king must leave g8.",
+      "The king steps to f8. It stays on the back rank, where the queen can check again.",
+      "Check along the eighth rank. This forces the king toward your other knight instead of spending a move collecting material.",
+      "The king steps to e7. Its own queen on f6 and bishop on d7 occupy two potential exits.",
+      "Jump from c3 to d5. The knight checks e7 and covers f6, while the queen on h8 cuts off the back rank."
+    ],
+    "goal": "The knight on g5"
+  }
+}
